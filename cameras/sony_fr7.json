@@ -1,0 +1,485 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_fr7",
+  "manufacturer": "Sony",
+  "model": "FR7",
+  "name": "Sony FR7 Cinema Line Full-frame PTZ Camera (ILME-FR7)",
+  "type": "digital_cinema_ptz",
+  "releaseYear": 2022,
+  "status": "current",
+  "sensor": {
+   "format": "35mm Full Frame",
+   "widthMm": 35.6,
+   "heightMm": 23.8,
+   "diagonalMm": 42.82,
+   "photosites": [
+    null,
+    null
+   ],
+   "pixelPitchUm": null,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "ILME-FR7 Specifications | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/camcorders-and-video-cameras-interchangeable-lens-camcorders/ilme-fr7/specifications",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "FR7 | Cinema Line Full-frame PTZ camera | ILME-FR7",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/lr/interchangeable-lens-cameras/products/ilme-fr7",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Selecting the Audio Input Device",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000669598.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Locking the Timecode to Other Devices",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000673478.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Connecting External Monitors and Recording Devices",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000673472.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Using AC Power",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000669525.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Using PoE++ Power",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000669526.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Usage Precautions",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000669805.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony launches the FR7, the world's first PTZ camera to combine a full-frame image sensor, lens interchangeability, and remote shooting functionality",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/presscentre/fr7-ptz-camera-combine-full-frame-image-sensor-lens",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 System Software (Firmware) Update Ver. 4.00 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/interchangeable-lens-camcorders-ilme-series/ilme-fr7/software/00294438",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Interchangeable Lens Digital Camera ILME-FR7 / ILME-FR7K Help Guide",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/index.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "XAVC-I DCI 4K",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 240,
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "XAVC-I QFHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "XAVC-I HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     223
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 112,
+     "50": 223,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   },
+   {
+    "mode": "XAVC-L QFHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 50",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 35",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC Proxy",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC Proxy",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     9,
+     9
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External RAW output",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "RAW",
+    "bitDepth": 16,
+    "chroma": "RAW",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-I HD (S35)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     223
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 112,
+     "50": 223,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   },
+   {
+    "mode": "XAVC-L HD 50 (S35)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 35 (S35)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_fr7",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

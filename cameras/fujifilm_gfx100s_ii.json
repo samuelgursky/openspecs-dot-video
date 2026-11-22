@@ -1,0 +1,259 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "fujifilm_gfx100s_ii",
+  "manufacturer": "Fujifilm",
+  "model": "GFX100S II",
+  "name": "FUJIFILM GFX100S II",
+  "type": "mirrorless",
+  "releaseYear": 2024,
+  "status": "current",
+  "sensor": {
+   "format": "Fujifilm G Format large format / 55 mm diagonal class",
+   "widthMm": 43.8,
+   "heightMm": 32.9,
+   "diagonalMm": 54.78,
+   "photosites": [
+    11648,
+    8736
+   ],
+   "pixelPitchUm": 3.76,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "FUJIFILM GFX100S II specifications page",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx100s-ii/specifications/",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "FUJIFILM GFX100S II product page",
+    "publisher": "Fujifilm",
+    "url": "http://www.fujifilm-x.com/en-us/products/cameras/gfx100s-ii/",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "Lightweight, High Speed: Fujifilm Introduces FUJIFILM GFX100S II Mirrorless Digital Camera (US)",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm.com/us/en/news/digital-cameras/fujifilm-introduces-gfx100sii-mirrorless-digital-camera",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "GFX100S II Firmware update",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support/download/firmware/cameras/gfx100s-ii/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Fujifilm GFX System catalogue (G Mount geometry)",
+    "publisher": "Fujifilm",
+    "url": "https://dl.fujifilm-x.com/global/products/cameras/gfx-50s/pdf/gfx_catalogue_01.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM GFX100S II Owner's Manual (BL00005287-202 EN, PDF; HTML edition https://fujifilm-dsc.com/en/manual/gfx100s-ii/)",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/gfx100s-ii/gfx100s-ii_manual_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "GFX100S II New Features Guide Version 1.20 (BL00005438-200 EN)",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/gfx100s-ii/gfx100s-ii_nfg_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Fujifilm F-Log2 Data Sheet Ver.1.1",
+    "publisher": "Fujifilm",
+    "url": "https://dl.fujifilm-x.com/technical-data/F-Log2_DataSheet_E_Ver.1.1.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Fujifilm Launches Mirrorless Digital Camera \"FUJIFILM GFX100S II\" (Tokyo HQ, May 16, 2024)",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm.com/jp/en/news/hq/11350",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices - Netflix Partner Help Center",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "DCI4K 17:9 internal (ProRes / H.265 / H.264)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 HQ/422/LT (external SSD), HEVC/H.265, or MPEG-4 AVC/H.264 (container-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9 internal (ProRes / H.265 / H.264)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ/422/LT (external SSD), HEVC/H.265, or MPEG-4 AVC/H.264 (container-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full HD 17:9 internal (ProRes / H.265 / H.264)",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 HQ/422/LT (external SSD), HEVC/H.265, or MPEG-4 AVC/H.264 (container-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full HD 16:9 internal (ProRes / H.265 / H.264)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ/422/LT (external SSD), HEVC/H.265, or MPEG-4 AVC/H.264 (container-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output to an external recorder",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/fujifilm_gfx100s_ii",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

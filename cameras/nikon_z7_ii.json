@@ -1,0 +1,190 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "nikon_z7_ii",
+  "manufacturer": "Nikon",
+  "model": "Z7II",
+  "name": "Nikon Z7II",
+  "type": "mirrorless",
+  "releaseYear": 2020,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.9,
+   "heightMm": 23.9,
+   "diagonalMm": 43.13,
+   "photosites": [
+    8256,
+    5504
+   ],
+   "pixelPitchUm": 4.35,
+   "readout": "BSI CMOS (Nikon: back-side illumination FX-format CMOS); readout architecture not published by Nikon; no stacked-sensor or global-shutter claim"
+  },
+  "slowAndQuick": null,
+  "maxFps": 119.88,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Nikon Z 7II / Z 6II Online Manual - Specifications",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/15_technical_notes_08.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Z 7II / Z 6II Online Manual - Frame Size and Rate / Image Quality",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/07_the_i_menu_03.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Z 7II / Z 6II Online Manual - Frame Size/Frame Rate menu",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/09_menu_guide_04_05.html",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "Nikon Z 7II product page",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/p/z-7ii/1653/overview",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "The Next Chapter of Z Is Here: Nikon Delivers More of Everything with the New Z 7II and Z 6II",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/press-room/z7ii-z6ii",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon releases the Z 7II full-frame mirrorless camera",
+    "publisher": "Nikon",
+    "url": "https://www.nikon.com/company/news/2020/1014_mirrorless_01/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Download Center - Z 7II",
+    "publisher": "Nikon",
+    "url": "https://downloadcenter.nikonimglib.com/en/products/558/Z_7II.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Download Center - Z 7II Firmware",
+    "publisher": "Nikon",
+    "url": "https://downloadcenter.nikonimglib.com/en/download/fw/561.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Z Series: Z Mount System",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/nikon-z-series-z-mount-system",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Z 7II / Z 6II Online Manual - Connecting to HDMI Devices",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/11_connecting_to_computers_and_hdmi_devices_02.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Nikon Z 7II / Z 6II Online Manual - Approved Memory Cards",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/15_technical_notes_09.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "H.264/AVC 4K UHD (MOV/MP4)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     144,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 144,
+     "50": 360,
+     "23.976": 144,
+     "29.97": 144,
+     "59.94": 360
+    }
+   },
+   {
+    "mode": "H.264/AVC Full HD and slow motion (MOV/MP4)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     14,
+     144
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/nikon_z7_ii",
+  "timecode": {
+   "tcIn": null,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_fx2",
+  "manufacturer": "Sony",
+  "model": "FX2",
+  "name": "Sony FX2 (ILME-FX2 / ILME-FX2B)",
+  "type": "digital_cinema",
+  "releaseYear": 2025,
+  "status": "current",
+  "sensor": {
+   "format": "35mm Full Frame",
+   "widthMm": 35.9,
+   "heightMm": 23.9,
+   "diagonalMm": 43.13,
+   "photosites": [
+    7008,
+    4672
+   ],
+   "pixelPitchUm": 5.12,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 119.88,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Sony ILME-FX2B Specifications",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/camcorders-and-video-cameras-interchangeable-lens-camcorders/ilme-fx2b/specifications",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2/ILME-FX2B Help Guide - Specifications",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/251h_specifications_ilc2530.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "ILME-FX2/ILME-FX2B Help Guide - FPS",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/251h_fps.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Cinema Line FX2 Full-frame Cinema Camera with XLR Handle Unit",
+    "publisher": "Sony",
+    "url": "https://electronics.sony.com/imaging/interchangeable-lens-cameras/all-interchangeable-lens-cameras/p/ilmefx2",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2/ILME-FX2B Help Guide - HDMI Output Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/201h_HDMI_output_setting.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2 Specifications | Sony AP",
+    "publisher": "Sony",
+    "url": "https://www.sony-asia.com/electronics/support/camcorders-and-video-cameras-interchangeable-lens-camcorders/ilme-fx2/specifications",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "ILME-FX2/ILME-FX2B Help Guide - Matching the time code with other devices",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/211h_match_TC_other_device.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2 System Software (Firmware) Update Ver. 1.01 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/interchangeable-lens-camcorders-ilme-series/ilme-fx2/software/00368377",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2/FX2B Help Guide - Base ISO",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/211h_base_iso.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2/FX2B Help Guide - Exposure Index",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/211h_exposure_index.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX2/ILME-FX2B Help Guide - Movie Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2530/v1/en/contents/0412B_movie_setting.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "UHD 4K XAVC HS 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC HS 4:2:0 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC S 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC S 4:2:0 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XAVC S 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XAVC S 4:2:0 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     16,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC S-I 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "HD XAVC S-I 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     222
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 93,
+     "50": 185,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   },
+   {
+    "mode": "DCI 4K XAVC S-I 4:2:2 10-bit",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "1.90:1",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 240,
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_fx2",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

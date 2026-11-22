@@ -1,0 +1,527 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_venice_2_8k",
+  "manufacturer": "Sony",
+  "model": "VENICE 2 8K",
+  "name": "Sony VENICE 2 8K",
+  "type": "digital_cinema",
+  "releaseYear": 2022,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame 8.6K",
+   "widthMm": 36,
+   "heightMm": 24,
+   "diagonalMm": 43.27,
+   "photosites": [
+    8640,
+    5760
+   ],
+   "pixelPitchUm": 4.17,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Sony VENICE 2 (MPC-3628/MPC-3626) Operating Instructions 5-037-217-17(1), Firmware Version 5.0 - Location and Function of Parts, p.12 (AUDIO IN connector)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/res/manuals/5037/380521b096766b82849287ab158a9c02/50372171M.pdf",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Sony Official Specifications",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/digital-cinema-cameras/venice2",
+    "accessed": "2026-10-17"
+   },
+   {
+    "title": "Sony Support MPC-3628 / VENICE 2",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/professional-cameras-digital-cinema-cameras/mpc-3628",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Cine VENICE 2 Technical Data",
+    "publisher": "Sony",
+    "url": "https://sony-cinematography.com/venice2/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony VENICE 2 MPC-3628/MPC-3626 Operating Instructions, Firmware Version 1.0, 5-037-217-11 (1)",
+    "publisher": "Sony",
+    "url": "http://web.archive.org/web/20220516011145id_/https://pro.sony/support/res/manuals/5037/380521b096766b82849287ab158a9c02/50372171M.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Sony VENICE 2 Brochure / Recording Format Tables",
+    "publisher": "Sony",
+    "url": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "VENICE 2 Media Requirement Table - Resolution / Frame Rate / Codec Record Times",
+    "publisher": "Sony",
+    "url": "https://sony-cinematography.com/articles/venice-2-media-requirement-table-resolution-frame-rate-codec-record-times/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony X-OCN Recording Format Technology",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/technology/recording-formats/technology-xocn",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony AXS-A1TS66 AXS Memory Card",
+    "publisher": "Sony",
+    "url": "https://pro.sony/en_CI/products/axs-memory-cards/axs-a1ts66",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Drivers and Software updates for MPC-3628 | Sony UK",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/mpc-3628/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony VENICE 2 MPC-3628/MPC-3626 Operating Instructions, Firmware version 3.0, 5-037-217-44 (1)",
+    "publisher": "Sony",
+    "url": "http://web.archive.org/web/20250504041053id_/https://pro.sony/support/res/manuals/5037/1405945ac718a0e62b844a486f3daf6f/50372174M.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Netflix Partner Help - Cameras and Image Capture Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "8.6K 3:2 Full Frame",
+    "width": 8640,
+    "height": 5760,
+    "areaMm": [
+     35.9,
+     24
+    ],
+    "aspect": "3:2",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     797,
+     5345
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "8.6K 17:9 Full Frame",
+    "width": 8640,
+    "height": 4556,
+    "areaMm": [
+     35.9,
+     19
+    ],
+    "aspect": "17:9",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     849,
+     4233
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "8.2K 17:9 Full Frame",
+    "width": 8192,
+    "height": 4320,
+    "areaMm": [
+     34.1,
+     18
+    ],
+    "aspect": "17:9",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     849,
+     6606
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "8.2K 2.39:1 Full Frame",
+    "width": 8192,
+    "height": 3432,
+    "areaMm": [
+     34.1,
+     14.3
+    ],
+    "aspect": "2.39:1",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 72,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     849,
+     5268
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94,
+     66,
+     72
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "8.1K 16:9 Full Frame",
+    "width": 8100,
+    "height": 4556,
+    "areaMm": [
+     33.7,
+     19
+    ],
+    "aspect": "16:9",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     797,
+     4233
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "7.6K 16:9 Full Frame",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": [
+     31.9,
+     18
+    ],
+    "aspect": "16:9",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     797,
+     6606
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.8K 6:5 Anamorphic",
+    "width": 5792,
+    "height": 4854,
+    "areaMm": [
+     24.1,
+     20.2
+    ],
+    "aspect": "6:5",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     797,
+     3040
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.8K 4:3 Anamorphic",
+    "width": 5792,
+    "height": 4276,
+    "areaMm": [
+     24.1,
+     17.8
+    ],
+    "aspect": "4:3",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     797,
+     6691
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.8K 17:9 Super 35",
+    "width": 5792,
+    "height": 3056,
+    "areaMm": [
+     24.1,
+     12.7
+    ],
+    "aspect": "17:9",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     773,
+     4796
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94,
+     66,
+     72,
+     75,
+     88,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.5K 2.39:1 Super 35",
+    "width": 5480,
+    "height": 2296,
+    "areaMm": [
+     22.8,
+     9.6
+    ],
+    "aspect": "2.39:1",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     583,
+     4778
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94,
+     66,
+     72,
+     75,
+     88,
+     90,
+     96,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.4K 16:9 Super 35",
+    "width": 5434,
+    "height": 3056,
+    "areaMm": [
+     22.6,
+     12.7
+    ],
+    "aspect": "16:9",
+    "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     773,
+     4796
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94,
+     66,
+     72,
+     75,
+     88,
+     90
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_venice_2_8k",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

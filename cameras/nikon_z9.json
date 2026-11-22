@@ -1,0 +1,679 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "nikon_z9",
+  "manufacturer": "Nikon",
+  "model": "Z 9",
+  "name": "Nikon Z 9",
+  "type": "mirrorless",
+  "releaseYear": 2021,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame / FX-format",
+   "widthMm": 35.9,
+   "heightMm": 23.9,
+   "diagonalMm": 43.13,
+   "photosites": [
+    8256,
+    5504
+   ],
+   "pixelPitchUm": 4.35,
+   "readout": "stacked CMOS sensor; no mechanical shutter - Nikon: \"World's fastest scanning speed minimizes rolling-shutter distortion\"; readout time not published; global shutter not claimed"
+  },
+  "slowAndQuick": null,
+  "maxFps": 119.88,
+  "netflixApproved": false,
+  "lastVerified": "2026-05-10",
+  "sources": [
+   {
+    "title": "Nikon Z 9 Reference Guide - Specifications",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/specifications_348.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z 9 product page",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/p/z-9/1669/overview",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon releases the Z 9 full-frame mirrorless camera",
+    "publisher": "Nikon",
+    "url": "https://www.nikon.com/company/news/2021/1028_mirrorless_01.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z 9 product page - Nikon Consumer",
+    "publisher": "Nikon",
+    "url": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_9/",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z Series: Z Mount System",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/nikon-z-series-z-mount-system",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z 9 Reference Guide - Approved Memory Cards",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/approved_memory_cards_349.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon is developing the Nikon Z 9 full-frame flagship mirrorless camera",
+    "publisher": "Nikon",
+    "url": "https://www.nikon.com/company/news/2021/0310_z_01.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "The Nikon Z 9: Unstoppable Performance, Revolutionary Innovation",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/press-room/z-9-wwa",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Full-frame mirrorless camera Nikon Z 9 launch release - Nikon Japan",
+    "publisher": "Nikon",
+    "url": "https://www.jp.nikon.com/company/news/2021/1028_z9_01.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Imaging Japan Z9 product page",
+    "publisher": "Nikon",
+    "url": "https://nij.nikon.com/products/lineup/mirrorless/z9/",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Download Center - Z 9",
+    "publisher": "Nikon",
+    "url": "https://downloadcenter.nikonimglib.com/en/products/589/Z_9.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "N-RAW 12-bit NEV raw video",
+    "width": 8256,
+    "height": 4644,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "N-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1390,
+     5780
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Apple ProRes RAW HQ 12-bit MOV raw video",
+    "width": 4128,
+    "height": 2322,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes RAW HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Apple ProRes 422 HQ 10-bit MOV",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.265/HEVC 10-bit MOV",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     400,
+     400
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.265/HEVC 8-bit MOV",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     370,
+     370
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.264/AVC 8-bit MP4 Full HD and slow motion",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "N-RAW 12-bit NEV raw video, FX 4128x2322",
+    "width": 4128,
+    "height": 2322,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "N-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     350,
+     3480
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "N-RAW 12-bit NEV raw video, DX 5392x3032",
+    "width": 5392,
+    "height": 3032,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "N-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     600,
+     2960
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "N-RAW 12-bit NEV raw video, 2.3x 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "N-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1260,
+     3020
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Apple ProRes RAW HQ 12-bit MOV raw video, DX 5392x3032",
+    "width": 5392,
+    "height": 3032,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes RAW HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Apple ProRes RAW HQ 12-bit MOV raw video, 2.3x 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes RAW HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Apple ProRes 422 HQ 10-bit MOV, 1920x1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.265/HEVC 10-bit MOV, 3840x2160 (4K UHD)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     190,
+     400
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.265/HEVC 10-bit MOV, 1920x1080 (Full HD)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     190
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.265/HEVC 8-bit MOV, 3840x2160 (4K UHD)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     370
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.265/HEVC 8-bit MOV, 1920x1080 (Full HD)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     40,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 30p x4 (slow-motion)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     30
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 25p x4 (slow-motion)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 25,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     30
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 24p x5 (slow-motion)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     30
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/nikon_z9",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

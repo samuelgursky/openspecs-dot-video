@@ -1,0 +1,36 @@
+name: Spec correction
+description: A figure on OpenSpecs is wrong, and a maker document says otherwise.
+title: "Correction: <camera> <field>"
+labels: [correction]
+body:
+  - type: input
+    id: camera
+    attributes:
+      label: Camera id
+      description: The id from the camera's URL or JSON, e.g. sony_fx3.
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: Which figure
+      description: e.g. "max fps of UHD 4K XAVC HS 4:2:2 10-bit", "sensor width".
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Value shown now
+  - type: input
+    id: correct
+    attributes:
+      label: Correct value
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Maker source
+      description: Link to the manufacturer's manual, firmware notes or spec page, with the page number. Retailers, reviews and forums can't be used.
+    validations:
+      required: true

@@ -1,0 +1,2352 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "arri_alexa_35",
+  "manufacturer": "ARRI",
+  "model": "ALEXA 35",
+  "name": "ARRI ALEXA 35",
+  "type": "digital_cinema",
+  "releaseYear": 2022,
+  "status": "legacy / replaced by ALEXA 35 Xtreme",
+  "sensor": {
+   "format": "Super 35",
+   "widthMm": 27.99,
+   "heightMm": 19.22,
+   "diagonalMm": 33.96,
+   "photosites": [
+    4608,
+    3164
+   ],
+   "pixelPitchUm": 6.075,
+   "readout": "rolling shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "ARRI ALEXA 35 Technical Data (legacy cine cameras page)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ARRI Audio Extension Module AEM-1 Technical Data",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/camera-systems/camera-components/aem-1",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRI Dynamic Range White Paper",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/295460/e10ff8a5b3abf26c33f8754379b57442/2022-09-28-arri-dynamic-range-whitepaper-data.pdf",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRI Formats & Data Rate Calculator",
+    "publisher": "ARRI",
+    "url": "https://tools.arri.com/fileadmin/adapps/afdc/index.html",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRI launches the next era of digital cinematography with new ALEXA 35 camera",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/company/press/press-releases-2022/arri-launches-new-alexa-35-camera",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRI announces new ALEXA 35 entry model with flexible license options and lower-cost media",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/company/press/press-releases-2025/arri-announces-new-alexa-35-entry-model-with-flexible-license-options-and-lower-cost-media",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRI unveils new high-speed ALEXA 35 Xtreme and introduces ARRICORE codec with lower data rates",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/company/press/press-releases-2025/arri-unveils-new-high-speed-alexa-35-xtreme-and-introduces-arricore-codec-with-lower-data-rates",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRI ALEXA 35 SUP 6.1 - User Manual EN",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/406922/b3de0f288676a2665befd33a217fd524/alexa-35-sup-6-1-0-user-manual-en-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ARRI Formats and Resolutions Overview V6.3 (Jul. 15, 2026, \"SUP 6.1 or higher\")",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/405022/a7f09a1b2b341f7231be2503b9660c84/2026-07-arri-formatsandresolutionsoverview-v6-3-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 35 / ALEXA 35 Xtreme / ALEXA 35 Live / ALEXA 35 Live Xtreme SUP 6.1.0",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/alexa-35-sup-6-2-0",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 35 SUP Archive",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/alexa-35-sup-6-2-0/alexa-35-sup-archive",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "4K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1376,
+     5732
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     818,
+     4090
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     105,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     253,
+     1263
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     225,
+     1125
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 2:1",
+    "width": 4096,
+    "height": 2048,
+    "areaMm": [
+     24.88,
+     12.44
+    ],
+    "aspect": "2:1",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1060,
+     5300
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.8K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     23.325,
+     13.12
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9 S16",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     12.44,
+     7
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     211,
+     1057
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 3:2 Open Gate",
+    "width": 4608,
+    "height": 3164,
+    "areaMm": [
+     27.99,
+     19.22
+    ],
+    "aspect": "3:2",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     3152,
+     7880
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     27.99,
+     15.75
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1191,
+     3721
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3328,
+    "height": 2790,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "6:5",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     912,
+     2851
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3840,
+    "height": 1608,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "2.39:1",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 75
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 90
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 90
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     616,
+     2310
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3072,
+    "height": 3072,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "1:1",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     799,
+     2996
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3840,
+    "height": 1920,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "2:1",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     628,
+     2615
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2.7K 8:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     16.66,
+     18.75
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     704,
+     2932
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 3:2 Open Gate",
+    "width": 4608,
+    "height": 3164,
+    "areaMm": [
+     27.99,
+     19.22
+    ],
+    "aspect": "3:2",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 35
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 75
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic",
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 16:9",
+    "width": 4608,
+    "height": 2592,
+    "areaMm": [
+     27.99,
+     15.75
+    ],
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 45
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 75
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic",
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 55
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 120
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 2:1",
+    "width": 4096,
+    "height": 2048,
+    "areaMm": [
+     24.88,
+     12.44
+    ],
+    "aspect": "2:1",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 65
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 120
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.8K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     23.325,
+     13.12
+    ],
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 65
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 120
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3328,
+    "height": 2790,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "6:5",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 55
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 100
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic",
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3072,
+    "height": 3072,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "1:1",
+    "codec": "ARRIRAW",
+    "bitDepth": 13,
+    "chroma": "RAW Bayer",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 55
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 100
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic",
+     "ARRIRAW"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 3:2 Open Gate",
+    "width": 4608,
+    "height": 3164,
+    "areaMm": [
+     27.99,
+     19.22
+    ],
+    "aspect": "3:2",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1416,
+     3541
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 3:2 Open Gate",
+    "width": 4608,
+    "height": 3164,
+    "areaMm": [
+     27.99,
+     19.22
+    ],
+    "aspect": "3:2",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2109,
+     5273
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     27.99,
+     15.75
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     799,
+     2496
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.6K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     27.99,
+     15.75
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1777,
+     5554
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     927,
+     3861
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 90
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 90
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 100
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2050,
+     8543
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1212,
+     6060
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     105,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 105
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 105
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 120
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1805,
+     9025
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     105,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     364,
+     1821
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     533,
+     2667
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     324,
+     1621
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     24.88,
+     14
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     472,
+     2360
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 2:1",
+    "width": 4096,
+    "height": 2048,
+    "areaMm": [
+     24.88,
+     12.44
+    ],
+    "aspect": "2:1",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     712,
+     3560
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 2:1",
+    "width": 4096,
+    "height": 2048,
+    "areaMm": [
+     24.88,
+     12.44
+    ],
+    "aspect": "2:1",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 100
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 100
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 120
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1582,
+     7908
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.8K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     23.325,
+     13.12
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.8K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     23.325,
+     13.12
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 105
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 105
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 120
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3328,
+    "height": 2790,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "6:5",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1354,
+     4230
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3328,
+    "height": 2790,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "6:5",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2017,
+     6304
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3840,
+    "height": 1608,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "2.39:1",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 75
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 90
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 90
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     909,
+     3410
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.3K 6:5",
+    "width": 3840,
+    "height": 1608,
+    "areaMm": [
+     20.22,
+     16.95
+    ],
+    "aspect": "2.39:1",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": [
+     {
+      "media": "Codex Compact Drive Express 1TB",
+      "max": 75
+     },
+     {
+      "media": "Codex Compact Drive 1TB",
+      "max": 90
+     },
+     {
+      "media": "Codex Compact Drive 2TB",
+      "max": 90
+     }
+    ],
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1351,
+     5067
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3072,
+    "height": 3072,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "1:1",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1191,
+     4465
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3072,
+    "height": 3072,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "1:1",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1777,
+     6665
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3840,
+    "height": 1920,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "2:1",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     933,
+     3889
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 1:1",
+    "width": 3840,
+    "height": 1920,
+    "areaMm": [
+     18.66,
+     18.66
+    ],
+    "aspect": "2:1",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1392,
+     5799
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2.7K 8:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     16.66,
+     18.75
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1048,
+     4365
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2.7K 8:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     16.66,
+     18.75
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1564,
+     6516
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "Open Gate/Anamorphic"
+    ],
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     75,
+     90,
+     100
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9 S16",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     12.44,
+     7
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     310,
+     1548
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9 S16",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     12.44,
+     7
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     456,
+     2282
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     90,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/arri_alexa_35",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": "< 1 frame per 8 hours after jam; re-jam recommended after 8 hours"
+  }
+ }
+}

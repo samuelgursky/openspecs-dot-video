@@ -1,0 +1,233 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "panasonic_varicam_pure",
+  "manufacturer": "Panasonic",
+  "model": "VariCam Pure",
+  "name": "Panasonic VariCam Pure",
+  "type": "digital_cinema",
+  "releaseYear": 2016,
+  "status": "listed_but_stock_limited",
+  "sensor": {
+   "format": "Super 35 mm",
+   "widthMm": 26.688,
+   "heightMm": 14.184,
+   "diagonalMm": 30.22,
+   "photosites": [
+    4448,
+    2308
+   ],
+   "pixelPitchUm": 6,
+   "readout": "rolling-shutter-class MOS readout; exact scan time not published in checked official Panasonic VariCam sources"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "Panasonic VariCam Pure Specifications",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/products/varicam_pure/spec/",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "Panasonic VariCam Pure V-RAW Workflow",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/workflows/varicam_pure/",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "VariCam Newly Developed Super 35mm MOS Sensor Reference Manual",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/support/pdf/New_S35mm_MOS_Sensor.pdf",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "Panasonic VariCam PURE product page",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/products/varicam_pure/",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Panasonic VariCam brochure - Specifications comparison table (As of March, 2019)",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/support/pdf/varicam.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Panasonic VariCam download page (AU-V35C1G / AU-V23HS1G / AU-VREC1G)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pass.panasonic.co.jp/pro-av/support/content/download/EN/ep2main/soft/upgvaricam_e.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras and Image Capture Requirements",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras, Image Capture Requirements, and Best Practices (archive.org snapshot 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-09",
+    "archived": true
+   },
+   {
+    "title": "CODEX AU-VCXRAW2 Recorder - Getting Started Guide v3.0 (for Panasonic VariCam Pure)",
+    "publisher": "Codex",
+    "url": "https://help.codex.online/?action=asset&id=8BDDA54D-4092-4CC1-BAD3-4A7E239FCE10",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "CODEX Legacy Software - CODEX Recorders section",
+    "publisher": "Codex",
+    "url": "https://help.codex.online/content/downloads/legacy",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "VariCam Pure 'Ver9.0 changes' workbook (Panasonic-authored, hosted by CODEX)",
+    "publisher": "Codex",
+    "url": "https://help.codex.online/?action=asset&id=b7c8878b-a487-49eb-9398-70b52fb62d3f",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "CODEX user guide - Installing VariCam Pure firmware version 8.0",
+    "publisher": "Codex",
+    "url": "https://help.codex.online/?action=asset&id=9A0CA6AB-BDAA-4C5D-9A52-3244D4374D16",
+    "accessed": "2026-09-09"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "4K V-RAW uncompressed (10-bit)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "V-RAW",
+    "bitDepth": 10,
+    "chroma": "RAW",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K V-RAW uncompressed (12-bit)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "V-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD V-RAW uncompressed (10-bit)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "V-RAW",
+    "bitDepth": 10,
+    "chroma": "RAW",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD V-RAW uncompressed (12-bit)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "V-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/panasonic_varicam_pure",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

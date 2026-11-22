@@ -1,0 +1,426 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "nikon_z5",
+  "manufacturer": "Nikon",
+  "model": "Z 5",
+  "name": "Nikon Z 5",
+  "type": "mirrorless",
+  "releaseYear": 2020,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.9,
+   "heightMm": 23.9,
+   "diagonalMm": 43.13,
+   "photosites": [
+    6016,
+    4016
+   ],
+   "pixelPitchUm": 5.97,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Nikon Z 5 product page",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/p/z-5/1641/overview",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Download Center - Z 5",
+    "publisher": "Nikon",
+    "url": "https://downloadcenter.nikonimglib.com/en/products/552/Z_5.html",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Z 5 User's Manual",
+    "publisher": "Nikon",
+    "url": "https://crossgate.nikonimglib.com/dsd_redirect/redirect.do?L=I1nZ806&O=14dpm00&P=WfXbW75&R=Yle1755",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon releases the FX-format Nikon Z 5",
+    "publisher": "Nikon",
+    "url": "https://www.nikon.com/company/news/2020/0721_mirrorless_01.html",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon unveils the Z 5, an innovative and feature-rich mirrorless FX-format camera for emerging creators",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/press-room/new-z-5",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Z Series: Z Mount System",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/learn-and-explore/c/products-and-innovation/nikon-z-series-z-mount-system",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Download Center - Z 5 Firmware",
+    "publisher": "Nikon",
+    "url": "https://downloadcenter.nikonimglib.com/en/download/fw/562.html",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Trade Up to Nikon Z 5 (Nikon USA availability release)",
+    "publisher": "Nikon",
+    "url": "https://www.nikonusa.com/press-room/trade-up-to-nikon-z-5",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Z 5 Online Manual - Microphone Sensitivity",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z5/en/09_menu_guide_04_23.html",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Z 5 Online Manual - Attenuator / Frequency Response / Wind Noise Reduction / Headphone Volume",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z5/en/09_menu_guide_04_24.html",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Nikon Z 5 Online Manual - Timecode",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z5/en/09_menu_guide_04_28.html",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Netflix approved-camera list",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "4K UHD H.264 / MPEG-4 AVC 24-30p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     22.4,
+     12.6
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     144
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full HD H.264 / MPEG-4 AVC 24-60p",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     14,
+     56
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [3840x2160; 30p]",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     22.4,
+     12.6
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     144
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [3840x2160; 25p]",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     22.4,
+     12.6
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 25,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     144
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [3840x2160; 24p]",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     22.4,
+     12.6
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     144
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [1920x1080; 60p]",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     28,
+     56
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [1920x1080; 50p]",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     28,
+     56
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [1920x1080; 30p]",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     14,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [1920x1080; 25p]",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 25,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     14,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Nikon [Frame size/frame rate] option [1920x1080; 24p]",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     14,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/nikon_z5",
+  "timecode": {
+   "tcIn": null,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

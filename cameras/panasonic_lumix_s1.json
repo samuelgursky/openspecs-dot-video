@@ -1,0 +1,918 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "panasonic_lumix_s1",
+  "manufacturer": "Panasonic",
+  "model": "LUMIX S1 (DC-S1)",
+  "name": "Panasonic LUMIX S1 (DC-S1)",
+  "type": "mirrorless",
+  "releaseYear": 2019,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.6,
+   "heightMm": 23.8,
+   "diagonalMm": 42.82,
+   "photosites": [
+    6000,
+    4000
+   ],
+   "pixelPitchUm": 5.93,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Panasonic Global - Update Contents for DC-S1",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/ff/dl/s1.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic North America - Features and Specifications - LUMIX S series DC-S1",
+    "publisher": "Panasonic",
+    "url": "https://help.na.panasonic.com/answers/features-and-specifications-lumix-s-series-model-dc-s1/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic North America - LUMIX S1R and S1 launch release",
+    "publisher": "Panasonic",
+    "url": "https://na.panasonic.com/news/panasonic-launches-new-lumix-s-series-full-frame-mirrorless-cameras-lumix-s1r-and-lumix-s1",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic Japan - LUMIX S1 firmware update / DMW-SFU2 video feature additions",
+    "publisher": "Panasonic",
+    "url": "https://panasonic.jp/dc/products/DC-S1/feature/fwup.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic Japan - DC-S1R / DC-S1 release",
+    "publisher": "Panasonic",
+    "url": "https://news.panasonic.com/jp/press/jn190214-1",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic North America - DMW-SFU2 upgrade software key for LUMIX S1",
+    "publisher": "Panasonic",
+    "url": "https://na.panasonic.com/news/panasonic-lumix-to-release-the-upgrade-software-key-dmw-sfu2",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic DC-S1 Owner's Manual DVQP1869ZG (firmware Ver.2.1 edition, NTSC/Americas)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1/P_PP/DC-S1_DVQP1869ZG_full_web_eng.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Panasonic DC-S1 Owner's Manual DVQP1872ZG (firmware Ver.2.1 edition, 50 Hz/Europe)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1/E_/DC-S1_DVQP1872ZG_full_web_eng.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Panasonic Global - DMW-SFU2 compatible models",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/index3.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Panasonic Global - About extended function of V-Log for DC-S1",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/ff/enhance/s1/index.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Panasonic Japan - DC-S1 product page",
+    "publisher": "Panasonic",
+    "url": "https://panasonic.jp/dc/p-db/DC-S1.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix Partner Help - approved cameras (archive.org 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Base internal MP4 / AVCHD recording family",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / H.265",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "DMW-SFU2 MOV high-resolution / anamorphic recording family",
+    "width": 5952,
+    "height": 3968,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "H.264 / H.265",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HDMI RAW output family",
+    "width": 5888,
+    "height": 3312,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes RAW / Blackmagic RAW",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 4K UHD 150 Mbps LPCM (APS-C)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 4K UHD 100 Mbps (FULL, 1.0x)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 FHD 28 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     28,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 FHD 20 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     20,
+     20
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 HEVC 4K UHD 72 Mbps 10-bit HLG",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     72,
+     72
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD Progressive FHD 28 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     28,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD FHD 17 Mbps interlaced",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     17
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD FHD 24 Mbps 30p/25p (interlaced stream)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     24,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD FHD 24 Mbps 24p",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     24,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed Video FHD (125/150/180 fps capture)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     20,
+     20
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed Video 4K (48/50/60 fps capture, APS-C)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K UHD 8-bit 150 Mbps (APS-C)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K UHD 4:2:2 10-bit 150 Mbps",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV FHD 4:2:2 10-bit 100 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 6K 3:2 (FULL)",
+    "width": 5952,
+    "height": 3968,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 5.9K 16:9 (FULL)",
+    "width": 5888,
+    "height": 3312,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 5.4K 3:2 (FULL)",
+    "width": 5376,
+    "height": 3584,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K-A anamorphic 4:3 HEVC 200 Mbps (APS-C)",
+    "width": 3328,
+    "height": 2496,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K-A anamorphic 4:3 8-bit 150 Mbps (APS-C)",
+    "width": 3328,
+    "height": 2496,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K-A anamorphic 4:3 4:2:2 10-bit 150 Mbps (APS-C)",
+    "width": 3328,
+    "height": 2496,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV C4K HEVC 200 Mbps 60p/50p (APS-C)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV C4K 8-bit 150 Mbps 60p/50p (APS-C)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV C4K 4:2:2 10-bit 150 Mbps (FULL or APS-C)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K UHD HEVC 10-bit 200 Mbps 60p/50p (APS-C)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/panasonic_lumix_s1",
+  "timecode": {
+   "tcIn": null,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

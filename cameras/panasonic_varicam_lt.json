@@ -1,0 +1,261 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "panasonic_varicam_lt",
+  "manufacturer": "Panasonic",
+  "model": "VariCam LT",
+  "name": "Panasonic VARICAM LT (AU-V35LT1G)",
+  "type": "digital_cinema",
+  "releaseYear": 2016,
+  "status": "listed_current",
+  "sensor": {
+   "format": "Super 35 mm",
+   "widthMm": 26.688,
+   "heightMm": 14.184,
+   "diagonalMm": 30.22,
+   "photosites": [
+    4448,
+    2308
+   ],
+   "pixelPitchUm": 6,
+   "readout": "rolling-shutter-class MOS readout; exact scan time not published in checked official Panasonic VARICAM sources"
+  },
+  "slowAndQuick": null,
+  "maxFps": 240,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-10",
+  "sources": [
+   {
+    "title": "Panasonic VARICAM LT Specifications",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/products/varicam_lt/spec/",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic VARICAM LT Operating Guide - Specifications",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_LT%28VQT5M58A-8%28E%29%29/chapter13_01_02.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Newsroom Japan - VARICAM LT announcement/release",
+    "publisher": "Panasonic",
+    "url": "https://news.panasonic.com/jp/press/jn160211-1",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic VARICAM LT Operating Guide - 23.98p Recording Format Table",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_LT%28VQT5M58A-8%28E%29%29/chapter04_02_01.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VARICAM LT Operating Guide - 24p Recording Format Table",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_LT%28VQT5M58A-8%28E%29%29/chapter04_02_02.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VARICAM LT Operating Guide - 59.94p Recording Format Table",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_LT%28VQT5M58A-8%28E%29%29/chapter04_02_06.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VARICAM LT Operating Guide - Recording Time",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_LT%28VQT5M58A-8%28E%29%29/chapter04_05_06.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "VARICAM 35 Newly Developed Super 35mm MOS Sensor Reference Manual",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/support/pdf/New_S35mm_MOS_Sensor.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "VARICAM 35 Sensor Reference Manual",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/cn/cinema_camera_varicam_eva/support/pdf/VARICAM_35_Sensor.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic VARICAM LT Operating Guide VQT5M58A-11(E) - recording-format tables (chapter04_02_01..08)",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_LT%28VQT5M58A-11%28E%29%29/chapter04_02_01.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic VariCam brochure - Specifications 'As of March, 2019' comparison table",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/support/pdf/varicam.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Official Specifications",
+    "publisher": "Panasonic",
+    "url": "https://na.panasonic.com/us/varicam-lt",
+    "accessed": "2025-10-08"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "4K / UHD AVC-Intra internal recording family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "AVC-Intra4K",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K / HD AVC-Intra and Apple ProRes internal recording family",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "AVC-Intra / Apple ProRes",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K / UHD / 2K / HD SDI RAW output family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "SDI RAW (CinemaDNG / ProRes RAW on external recorder)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD 59.94i / 50.00i interlaced recording family",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVC-Intra100 / AVC-LongG50 / AVC-LongG25 / Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVC-LongG6 proxy (sub recorder)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVC-LongG6",
+    "bitDepth": null,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/panasonic_varicam_lt",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

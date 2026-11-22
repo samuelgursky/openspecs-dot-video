@@ -1,0 +1,503 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_a7_iv",
+  "manufacturer": "Sony",
+  "model": "Alpha 7 IV",
+  "name": "Sony Alpha 7 IV (ILCE-7M4)",
+  "type": "mirrorless",
+  "releaseYear": 2021,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.9,
+   "heightMm": 23.9,
+   "diagonalMm": 43.13,
+   "photosites": [
+    7008,
+    4672
+   ],
+   "pixelPitchUm": 5.12,
+   "readout": "rolling"
+  },
+  "slowAndQuick": null,
+  "maxFps": 119.88,
+  "netflixApproved": false,
+  "lastVerified": "2026-05-12",
+  "sources": [
+   {
+    "title": "ILCE-7M4 Specifications | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/specifications",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Sony Electronics' Alpha 7 IV Goes Beyond 'Basic' with 33-Megapixel Full-frame Image Sensor and Outstanding Photo and Video Operability",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2021-10-21-Sony-Electronics-Alpha-7-IV-Goes-Beyond-Basic-with-33-Megapixel-Full-frame-Image-Sensor-and-Outstanding-Photo-and-Video-Operability",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Manuals for ILCE-7M4 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/manuals",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Drivers and Software updates for ILCE-7M4 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/downloads",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "ILCE-7M4 Help Guide - TC Output",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000657988.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 7 IV (ILCE-7M4) Help Guide - Movie Settings (movie)",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000640834.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 7 IV (ILCE-7M4) Help Guide - Memory cards that can be used",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000640149.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 7 IV (ILCE-7M4) Help Guide - S&Q Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000649100.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 7 IV (ILCE-7M4) Help Guide - Angle of view",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000655359.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-11"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Full-frame UHD 4K XAVC HS 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "APS-C/Super35 UHD 4K XAVC HS 4:2:2 10-bit 50/60p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full-frame UHD 4K XAVC HS 4:2:0 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 23.976,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "APS-C/Super35 UHD 4K XAVC HS 4:2:0 10-bit 50/60p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     45,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full-frame UHD 4K XAVC S 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     140
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "APS-C/Super35 UHD 4K XAVC S 4:2:2 10-bit 50/60p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full-frame UHD 4K XAVC S 4:2:0 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "APS-C/Super35 UHD 4K XAVC S 4:2:0 8-bit 50/60p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XAVC S 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XAVC S 4:2:0 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     16,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full-frame UHD 4K XAVC S-I 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     300
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "23.976": 240,
+     "29.97": 300
+    }
+   },
+   {
+    "mode": "APS-C/Super35 UHD 4K XAVC S-I 4:2:2 10-bit 50/60p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 60,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     500,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "50": 500,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "HD XAVC S-I 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     222
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 93,
+     "50": 185,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_a7_iv",
+  "timecode": {
+   "tcIn": null,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

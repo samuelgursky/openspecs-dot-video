@@ -1,0 +1,474 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "dji_ronin_4d_8k",
+  "manufacturer": "DJI",
+  "model": "Ronin 4D-8K",
+  "name": "DJI Ronin 4D-8K",
+  "type": "digital_cinema",
+  "releaseYear": 2023,
+  "status": "DJI Store product page for the DJI Ronin 4D-8K",
+  "sensor": {
+   "format": "X9-8K Full Frame 17:9 active area / 35mm full-frame CMOS class",
+   "widthMm": 36,
+   "heightMm": 19,
+   "diagonalMm": 40.71,
+   "photosites": [
+    8192,
+    4320
+   ],
+   "pixelPitchUm": 4.39,
+   "readout": "Electronic Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-21",
+  "sources": [
+   {
+    "title": "DJI Ronin 4D - Specs",
+    "publisher": "DJI",
+    "url": "https://www.dji.com/ronin-4d/specs",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "DJI Ronin 4D User Manual v1.4",
+    "publisher": "DJI",
+    "url": "https://dl.djicdn.com/downloads/DJI_Ronin_4D/20231214/DJI_Ronin_4D_User_Manual_v1.4_en.pdf",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "DJI Reaches The Pinnacle Of Imaging Excellence With the New Ronin 4D-8K",
+    "publisher": "DJI",
+    "url": "https://www.dji.com/media-center/announcements/dji-release-ronin-4d-8k",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "DJI Ronin 4D - Downloads",
+    "publisher": "DJI",
+    "url": "https://www.dji.com/downloads/products/ronin-4d",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Ronin 4D Release Notes",
+    "publisher": "DJI",
+    "url": "https://dl.djicdn.com/downloads/DJI_Ronin_4D/20241226/Ronin_4D_Release_Notes_en.pdf",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "DJI Ronin 4D FAQ",
+    "publisher": "DJI",
+    "url": "https://www.dji.com/ronin-4d/faq",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "DJI Ronin 4D-8K - DJI Store",
+    "publisher": "DJI",
+    "url": "https://store.dji.com/product/dji-ronin-4d-8k",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "DJI X9-6K / X9-8K Recording Specs chart (\"View detailed list\")",
+    "publisher": "DJI",
+    "url": "https://terra-1-g.djicdn.com/851d20f7b9f64838a34cd02351370894/en.jpg",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "White Paper on D-Log and D-Gamut of DJI Cinema Color System - DJI Zenmuse X9 6K & 8K (Rev.1.0, 2022.02)",
+    "publisher": "DJI",
+    "url": "https://dl.djicdn.com/downloads/DJI_Ronin_4D/X9_D_Log_D_Gamut_Whitepaper_I.pdf",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "DJI Ronin 4D FAQ",
+    "publisher": "DJI",
+    "url": "https://www.dji.com/at/ronin-4d/faq",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Buy DJI Ronin 4D - DJI Store",
+    "publisher": "DJI",
+    "url": "https://store.dji.com/product/dji-ronin-4d",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices - Netflix Partner Help Center",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "8K Full Frame",
+    "width": 8192,
+    "height": 4320,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "17:9",
+    "codec": "Apple ProRes RAW",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2024,
+     4048
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DJI Ronin 4D RAW License"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     75
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K Full Frame",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "17:9",
+    "codec": "Apple ProRes RAW",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     808,
+     3376
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DJI Ronin 4D RAW License"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     75,
+     96,
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.5K Super 35",
+    "width": 5568,
+    "height": 2952,
+    "areaMm": [
+     24.5,
+     13
+    ],
+    "aspect": "17:9",
+    "codec": "Apple ProRes RAW",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1504,
+     3136
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DJI Ronin 4D RAW License"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "8K Full Frame",
+    "width": 8192,
+    "height": 4320,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2872,
+     3600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": {
+     "24": 2880,
+     "25": 3000,
+     "30": 3600,
+     "23.976": 2872,
+     "29.97": 3592
+    }
+   },
+   {
+    "mode": "4K Full Frame",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     720,
+     3600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     75,
+     96,
+     100,
+     120
+    ],
+    "mbpsByFps": {
+     "24": 720,
+     "25": 752,
+     "30": 896,
+     "48": 1440,
+     "50": 1496,
+     "60": 1800,
+     "72": 2160,
+     "75": 2248,
+     "96": 2880,
+     "100": 3000,
+     "120": 3600,
+     "23.976": 720,
+     "29.97": 896,
+     "59.94": 1800
+    }
+   },
+   {
+    "mode": "4K Super 35",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     24.5,
+     13
+    ],
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     720,
+     1800
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": {
+     "24": 720,
+     "25": 752,
+     "30": 896,
+     "48": 1440,
+     "50": 1496,
+     "60": 1800,
+     "23.976": 720,
+     "29.97": 896,
+     "59.94": 1800
+    }
+   },
+   {
+    "mode": "4K Full Frame",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "17:9",
+    "codec": "H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     144,
+     288
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     75,
+     96,
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K Super 35",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     24.5,
+     13
+    ],
+    "aspect": "17:9",
+    "codec": "H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     144,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/dji_ronin_4d_8k",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

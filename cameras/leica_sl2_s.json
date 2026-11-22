@@ -1,0 +1,529 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "leica_sl2_s",
+  "manufacturer": "Leica",
+  "model": "SL2-S",
+  "name": "Leica SL2-S",
+  "type": "mirrorless",
+  "releaseYear": 2020,
+  "status": "legacy_supported",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 36,
+   "heightMm": 24,
+   "diagonalMm": 43.27,
+   "photosites": [
+    6072,
+    4056
+   ],
+   "pixelPitchUm": 5.94,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 180,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Technical Specs - Leica SL2-S",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/en-AU/photography/cameras/sl/sl2-s-black/technical-specification",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL2-S - Technical Data",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-77000-Leica-SL2-S_Technical-Data_en%20%281%29.pdf",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL2-S legal information / Declaration of Conformity",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-65944-EN_SL2-S.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Press Information - The new Leica SL2-S",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/downloads/196218/Press%20Information_Leica%20SL2-S.pdf",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Downloads SL2-S",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/en-AE/photography/cameras/sl/sl2-s-black/downloads",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL2-S",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/en-AU/photography/cameras/sl/sl2-s-black",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL-System",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/en-US/photography/sl",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL2-S: Leica presents its most versatile camera for photography and videography to date",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/en-int/Company/Press-Centre/Press-Releases/2020/Press-Release-Leica-SL2-S-Leica-presents-its-most-versatile-camera-for-photography-and-videography-to-date",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL2-S - Quickstart Guide",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-98323-leica-sl2-s_quickstart-guide_en.pdf",
+    "accessed": "2026-05-09"
+   },
+   {
+    "title": "Leica SL2-S - Technical Data (version date September 2021, pm-14874)",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-14874-Leica-SL2-S_Technical-Data_en--1-.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Leica SL2-S - Technical Data (As at November 2020, launch edition, pm-54089)",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-54089-201120__SL2-S_technDatas_en_RZ.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix approved-camera list",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "MOV C4K H.264 10-bit 4:2:2 up to 29.97p",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     400
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K H.264 10-bit 4:2:2 up to 29.97p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     400
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV C4K H.265 10-bit APS-C high-frame-rate",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K H.265 10-bit APS-C high-frame-rate",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV FHD H.264 10-bit 4:2:2 up to 59.94p",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV FHD H.265 10-bit high-frame-rate",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD Slow Motion H.264 8-bit 4:2:0 100-180p",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     20,
+     20
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120,
+     150,
+     180
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 4K H.264 8-bit 4:2:0",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 4K H.265 10-bit APS-C high-frame-rate",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MP4 FHD H.264 8-bit 4:2:0 up to 59.94p",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     20,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "RAW C4K 12-bit HDMI",
+    "width": 4128,
+    "height": 2176,
+    "areaMm": null,
+    "aspect": "1.90:1",
+    "codec": "RAW",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV C4K H.264 APS-C high-frame-rate (8-bit SD / 10-bit HDMI)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K H.264 APS-C high-frame-rate (8-bit SD / 10-bit HDMI)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MOV 4K 47.95/48p APS-C 10-bit 4:2:0 (codec as printed by Leica: H.264)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     47.95,
+     48
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/leica_sl2_s",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": false,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

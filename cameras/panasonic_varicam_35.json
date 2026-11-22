@@ -1,0 +1,381 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "panasonic_varicam_35",
+  "manufacturer": "Panasonic",
+  "model": "VariCam 35",
+  "name": "Panasonic VARICAM 35 4K Camera/Recorder",
+  "type": "digital_cinema",
+  "releaseYear": 2014,
+  "status": "Listed as a current product on Panasonic's global Cinema Camera site",
+  "sensor": {
+   "format": "Super 35 mm",
+   "widthMm": 26.688,
+   "heightMm": 14.184,
+   "diagonalMm": 30.22,
+   "photosites": [
+    4448,
+    2308
+   ],
+   "pixelPitchUm": 6,
+   "readout": "rolling-shutter-class MOS readout; exact scan time not published in checked official Panasonic VARICAM sources"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "Panasonic VARICAM 35 Specifications",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/products/varicam_35/spec/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VARICAM 35 Operating Guide - Specifications",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_35%28VQT5K88A-10%28E%29%29/chapter15_01_02.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic Newsroom Japan - VARICAM 35 and VARICAM HS release",
+    "publisher": "Panasonic",
+    "url": "https://news.panasonic.com/jp/press/jn141006-2",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VARICAM 35 Operating Guide - Recording Format Table",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_35%28VQT5K88A-10%28E%29%29/chapter04_02.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VARICAM 35 Operating Guide - P2 Recording Time",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_35%28VQT5K88A-10%28E%29%29/chapter04_04_05.htm",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "VARICAM 35 Newly Developed Super 35mm MOS Sensor Reference Manual",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/support/pdf/New_S35mm_MOS_Sensor.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "VARICAM 35 Sensor Reference Manual",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/cn/cinema_camera_varicam_eva/support/pdf/VARICAM_35_Sensor.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic VariCam firmware release note - Ver 9.00-00-0.xx (Aug. 26, 2021)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pass.panasonic.co.jp/pro-av/support/content/download/EN/ep2main/soft/varicam/vf110_9006varicam.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Panasonic VariCam 35 product page (pro-av.panasonic.net)",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/products/varicam_35/",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Panasonic PASS - VariCam AU-V35C1G / V23HS1G / AU-VREC1G Software Updates",
+    "publisher": "Panasonic",
+    "url": "https://eww.pass.panasonic.co.jp/pro-av/support/content/download/EN/ep2main/soft/upgvaricam_e.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Panasonic VariCam 35 Operating Guide - [CAMERA SETTINGS] menu",
+    "publisher": "Panasonic",
+    "url": "https://pro-av.panasonic.net/manual/html/VARICAM_35%28VQT5K88A-10%28E%29%29/chapter10_03_02.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras, Image Capture Requirements and Best Practices (2026-08-09 archive.org snapshot)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-09",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "4K / UHD AVC-Intra internal recording family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "AVC-Intra4K",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K / HD AVC-Intra internal recording family",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "AVC-Intra",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K / HD Apple ProRes internal recording family",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Sub-recording (SUB CODEC) family",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVC-Intra2K 422 / AVC-Intra422 / AVC-Intra100 / AVC-LongG50 / AVC-LongG25",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Proxy recording (PROXY, G3.5)",
+    "width": 1024,
+    "height": 540,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264/AVC High Profile",
+    "bitDepth": null,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     3.5,
+     3.5
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K V-RAW to Codex V-RAW recorder (external)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "V-RAW",
+    "bitDepth": 10,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD V-RAW to Codex V-RAW recorder (external)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "V-RAW",
+    "bitDepth": 10,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K V-RAW 12-bit to Codex V-RAW recorder (external)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "V-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD V-RAW 12-bit to Codex V-RAW recorder (external)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "V-RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/panasonic_varicam_35",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

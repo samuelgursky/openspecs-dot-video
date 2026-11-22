@@ -1,0 +1,184 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "red_scarlet_dragon",
+  "manufacturer": "RED",
+  "model": "SCARLET DRAGON",
+  "name": "RED SCARLET DRAGON",
+  "type": "digital_cinema",
+  "releaseYear": 2014,
+  "status": "Discontinued",
+  "sensor": {
+   "format": "Super 35mm",
+   "widthMm": 30.7,
+   "heightMm": 15.8,
+   "diagonalMm": 34.5,
+   "photosites": [
+    6144,
+    3160
+   ],
+   "pixelPitchUm": 5,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-10",
+  "sources": [
+   {
+    "title": "RED SCARLET DRAGON Technical Specifications (EPIC/SCARLET Operation Guide 955-0156 V6.3 REV-N)",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/A_TechSpecs/Specs_SCARLET_DRAGON.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED SCARLET DRAGON Formats",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Project/FormatScarletDragon.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "SCARLET-X RED DRAGON REDCODE (RED DSMC Media Operation Guide 955-0047)",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0047/MediaOperationGuide/Content/B_REDCODE/SCARLET_DRAGON_REDCODE.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide - Lens Mounts",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/2_Components/13_Lens_Mounts.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide - ISO/FLUT",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Look/ISO_FLUT.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide - HDRX Menu",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/5_HDRx/1_Intro_HDRx.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide - Exposure/Shutter",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Project/Exposure.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide - Timecode",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Project/TimeCode.htm",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED SCARLET DRAGON Firmware - RELEASE HISTORY",
+    "publisher": "RED",
+    "url": "https://www.reddigitalcinema.com/download/scarlet-dragon-firmware",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide 955-0020_V6.3, REV-AF (RED-hosted PDF)",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0020/955-0020_v6.3%20Rev-AF%20%20%20RED%20PS%2C%20EPIC%20SCARLET%20Operation%20Guide.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED Support - Discontinued Products",
+    "publisher": "RED",
+    "url": "https://support.reddigitalcinema.com/hc/en-us/articles/1500000253342-Discontinued-Products",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras, Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "RED SCARLET DRAGON REDCODE RAW acquisition family (Super 35, 6K sensor)",
+    "width": 6144,
+    "height": 3160,
+    "areaMm": null,
+    "aspect": "1.94:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "NOT AN IN-CAMERA RECORDING MODE - REDCINE-X PRO delivery/export formats (post-production)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Delivery/export codec family (REDCINE-X PRO post-production export targets, not camera recording)",
+    "bitDepth": 10,
+    "chroma": "RGB",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/red_scarlet_dragon",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

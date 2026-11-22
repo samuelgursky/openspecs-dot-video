@@ -1,0 +1,617 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "fujifilm_gfx100_ii",
+  "manufacturer": "Fujifilm",
+  "model": "GFX100 II",
+  "name": "FUJIFILM GFX100 II",
+  "type": "mirrorless",
+  "releaseYear": 2023,
+  "status": "current",
+  "sensor": {
+   "format": "Fujifilm G Format large format / 55 mm diagonal class",
+   "widthMm": 43.8,
+   "heightMm": 32.9,
+   "diagonalMm": 54.78,
+   "photosites": [
+    11648,
+    8736
+   ],
+   "pixelPitchUm": 3.76,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "FUJIFILM GFX100 II Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx100-ii/specifications/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM GFX100 II product page",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/global/products/cameras/gfx100-ii/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Introducing FUJIFILM GFX100 II",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/global/news/introducing-fujifilm-gfx100-ii/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Fujifilm launches Mirrorless digital camera FUJIFILM GFX100 II",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm.com/jp/en/news/hq/9891",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "GFX100 II Firmware update",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support_firmware/gfx100-ii",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM GFX100 II Owner Manual",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/gfx100ii/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "GFX100 II compatibility information",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support/compatibility/cameras/gfx100-ii/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM G Mount system context",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx-50r/feature-core/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Cooling fan FAN-001",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/accessories/fan-001/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Vertical battery grip VG-GFX100II",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/accessories/vg-gfx100ii/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Li-ion battery NP-W235",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/accessories/np-w235/?lang=uk",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices - Netflix Partner Help Center",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "8K 16:9",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     3520
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "DCI8K 17:9",
+    "width": 8192,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 24,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     3004
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "ANAMOR 8K 2.76:1",
+    "width": 8192,
+    "height": 2968,
+    "areaMm": null,
+    "aspect": "2.76:1",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 24,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     2064
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "CINE 5.8K 2.35:1",
+    "width": 5824,
+    "height": 2476,
+    "areaMm": null,
+    "aspect": "2.35:1",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1530
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.4K 17:9",
+    "width": 5440,
+    "height": 2868,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1655
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.8K 3:2",
+    "width": 4776,
+    "height": 3184,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 24,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1291
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.8K 16:9",
+    "width": 4776,
+    "height": 2688,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1362
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "ANAMOR 4.6K 1.38:1",
+    "width": 4664,
+    "height": 3380,
+    "areaMm": null,
+    "aspect": "1.38:1",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 24,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1338
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "DCI4K 17:9",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1877
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1877
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD 17:9",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed FHD 17:9",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     880
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed FHD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     880
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 8K 16:9",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW DCI8K 17:9",
+    "width": 8192,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 24,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/fujifilm_gfx100_ii",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

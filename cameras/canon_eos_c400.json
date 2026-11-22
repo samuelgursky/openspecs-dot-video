@@ -1,0 +1,1658 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "canon_eos_c400",
+  "manufacturer": "Canon",
+  "model": "EOS C400",
+  "name": "Canon EOS C400",
+  "type": "digital_cinema",
+  "releaseYear": 2024,
+  "status": "active_support_current_cinema_product",
+  "sensor": {
+   "format": "Full Frame / 17:9 active area",
+   "widthMm": 36,
+   "heightMm": 19,
+   "diagonalMm": 40.7,
+   "photosites": [
+    6008,
+    3170
+   ],
+   "pixelPitchUm": 6,
+   "readout": "not explicitly published in the checked official source set"
+  },
+  "slowAndQuick": null,
+  "maxFps": 180,
+  "netflixApproved": true,
+  "lastVerified": "2026-05-03",
+  "sources": [
+   {
+    "title": "Shop Canon Pro EOS C400 Body | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/shop/p/eos-c400",
+    "accessed": "2026-05-03"
+   },
+   {
+    "title": "Canon Support for EOS C400 | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/p/eos-c400",
+    "accessed": "2026-05-03"
+   },
+   {
+    "title": "EOS C400 - Canon Camera Museum",
+    "publisher": "Canon",
+    "url": "https://global.canon/en/c-museum/product/cesc911.html",
+    "accessed": "2026-05-03"
+   },
+   {
+    "title": "Canon Announces New EOS C400 6K Full-Frame RF Mount Cinema Camera and RF-Mount CINE-SERVO Lens | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/newsroom/2024/20240605-cinema",
+    "accessed": "2026-05-03"
+   },
+   {
+    "title": "Firmware Notice: EOS C400: Firmware Version 1.0.5.1 | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-C400-Firmware-Version-1-0-5-1",
+    "accessed": "2026-05-03"
+   },
+   {
+    "title": "Firmware Notice: EOS C400 Firmware Version 1.0.2.1 | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-C400-Firmware-Version-1-0-2-1",
+    "accessed": "2026-05-03"
+   },
+   {
+    "title": "EOS C400 Full Specifications PDF",
+    "publisher": "s7d1.scene7.com",
+    "url": "https://s7d1.scene7.com/is/content/canon/EOSC400_full_specificationspdf",
+    "accessed": "2026-05-03"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "6K Full Frame Cinema RAW Light HQ",
+    "width": 6000,
+    "height": 3164,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1730,
+     2160
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 1730,
+     "25": 1800,
+     "23.976": 1730,
+     "29.97": 2160
+    }
+   },
+   {
+    "mode": "6K Full Frame Cinema RAW Light ST",
+    "width": 6000,
+    "height": 3164,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light ST",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     850,
+     2130
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 850,
+     "25": 886,
+     "50": 1780,
+     "23.976": 850,
+     "29.97": 1070,
+     "59.94": 2130
+    }
+   },
+   {
+    "mode": "6K Full Frame Cinema RAW Light LT",
+    "width": 6000,
+    "height": 3164,
+    "areaMm": [
+     36,
+     19
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light LT",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     552,
+     1380
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 553,
+     "25": 576,
+     "50": 1160,
+     "23.976": 552,
+     "29.97": 690,
+     "59.94": 1380
+    }
+   },
+   {
+    "mode": "Super 35mm Cinema RAW Light HQ",
+    "width": 4368,
+    "height": 2304,
+    "areaMm": [
+     26.2,
+     13.8
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     915,
+     2290
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 916,
+     "25": 954,
+     "50": 1910,
+     "23.976": 915,
+     "29.97": 1150,
+     "59.94": 2290
+    }
+   },
+   {
+    "mode": "Super 35mm Cinema RAW Light ST",
+    "width": 4368,
+    "height": 2304,
+    "areaMm": [
+     26.2,
+     13.8
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light ST",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     451,
+     1130
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 451,
+     "25": 470,
+     "50": 939,
+     "23.976": 451,
+     "29.97": 563,
+     "59.94": 1130
+    }
+   },
+   {
+    "mode": "Super 35mm Cinema RAW Light LT",
+    "width": 4368,
+    "height": 2304,
+    "areaMm": [
+     26.2,
+     13.8
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light LT",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     293,
+     732
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 293,
+     "25": 306,
+     "50": 611,
+     "23.976": 293,
+     "29.97": 366,
+     "59.94": 732
+    }
+   },
+   {
+    "mode": "Super 16mm Cinema RAW Light HQ",
+    "width": 2184,
+    "height": 1152,
+    "areaMm": [
+     13.1,
+     6.9
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     230,
+     574
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 230,
+     "25": 240,
+     "50": 479,
+     "23.976": 230,
+     "29.97": 287,
+     "59.94": 574
+    }
+   },
+   {
+    "mode": "Super 16mm Cinema RAW Light ST",
+    "width": 2184,
+    "height": 1152,
+    "areaMm": [
+     13.1,
+     6.9
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light ST",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     113,
+     283
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 114,
+     "25": 118,
+     "50": 236,
+     "23.976": 113,
+     "29.97": 142,
+     "59.94": 283
+    }
+   },
+   {
+    "mode": "Super 16mm Cinema RAW Light LT",
+    "width": 2184,
+    "height": 1152,
+    "areaMm": [
+     13.1,
+     6.9
+    ],
+    "aspect": "1.896:1",
+    "codec": "Canon Cinema RAW Light LT",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     74,
+     184
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 74,
+     "25": 77,
+     "50": 154,
+     "23.976": 74,
+     "29.97": 92,
+     "59.94": 184
+    }
+   },
+   {
+    "mode": "XF-AVC YCC422 10-bit Family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     1200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "25": [
+      500,
+      375,
+      250,
+      150
+     ],
+     "50": [
+      1000,
+      750,
+      500,
+      250
+     ],
+     "23.976": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "29.97": [
+      600,
+      450,
+      300,
+      150
+     ],
+     "59.94": [
+      1200,
+      900,
+      600,
+      250
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC420 8-bit Family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-AVC S",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 100,
+     "25": 100,
+     "50": 150,
+     "23.976": 100,
+     "29.97": 100,
+     "59.94": 150
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC422 10-bit Family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     135,
+     225
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 135,
+     "25": 135,
+     "50": 225,
+     "23.976": 135,
+     "29.97": 135,
+     "59.94": 225
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC420 10-bit Family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 100,
+     "25": 100,
+     "50": 150,
+     "23.976": 100,
+     "29.97": 100,
+     "59.94": 150
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC422 10-bit Family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-AVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     1200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "25": [
+      500,
+      375,
+      250,
+      150
+     ],
+     "50": [
+      1000,
+      750,
+      500,
+      250
+     ],
+     "23.976": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "29.97": [
+      600,
+      450,
+      300,
+      150
+     ],
+     "59.94": [
+      1200,
+      900,
+      600,
+      250
+     ]
+    }
+   },
+   {
+    "mode": "Full Frame 3:2 Cinema RAW Light HQ",
+    "width": 6000,
+    "height": 4000,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "Canon Cinema RAW Light HQ",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2180,
+     2730
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 2180,
+     "25": 2280,
+     "23.976": 2180,
+     "29.97": 2730
+    }
+   },
+   {
+    "mode": "Full Frame 3:2 Cinema RAW Light ST",
+    "width": 6000,
+    "height": 4000,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "Canon Cinema RAW Light ST",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1080,
+     1340
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 1080,
+     "25": 1120,
+     "23.976": 1080,
+     "29.97": 1340
+    }
+   },
+   {
+    "mode": "Full Frame 3:2 Cinema RAW Light LT",
+    "width": 6000,
+    "height": 4000,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "Canon Cinema RAW Light LT",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     697,
+     871
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 698,
+     "25": 727,
+     "23.976": 697,
+     "29.97": 871
+    }
+   },
+   {
+    "mode": "XF-AVC YCC422 10-bit, 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     1200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "25": [
+      500,
+      375,
+      250,
+      150
+     ],
+     "50": [
+      1000,
+      750,
+      500,
+      250
+     ],
+     "23.976": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "29.97": [
+      600,
+      450,
+      300,
+      150
+     ],
+     "59.94": [
+      1200,
+      900,
+      600,
+      250
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC YCC422 10-bit, 2048x1080",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     300
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      120,
+      50
+     ],
+     "25": [
+      125,
+      50
+     ],
+     "50": [
+      250,
+      50
+     ],
+     "23.976": [
+      120,
+      50
+     ],
+     "29.97": [
+      150,
+      50
+     ],
+     "59.94": [
+      300,
+      50
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC YCC422 10-bit, 1920x1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     300
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      120,
+      50
+     ],
+     "25": [
+      125,
+      50
+     ],
+     "50": [
+      250,
+      50
+     ],
+     "23.976": [
+      120,
+      50
+     ],
+     "29.97": [
+      150,
+      50
+     ],
+     "59.94": [
+      300,
+      50
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC YCC422 10-bit, 1920x1080i",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     25,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "50": [
+      125,
+      50,
+      25
+     ],
+     "59.94": [
+      150,
+      50,
+      25
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC420 8-bit, 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC S",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 100,
+     "25": 100,
+     "50": 150,
+     "23.976": 100,
+     "29.97": 100,
+     "59.94": 150
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC420 8-bit, 2048x1080",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-AVC S",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 35,
+     "25": 35,
+     "50": 35,
+     "23.976": 35,
+     "29.97": 35,
+     "59.94": 35
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC420 8-bit, 1920x1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC S",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 35,
+     "25": 35,
+     "50": 35,
+     "23.976": 35,
+     "29.97": 35,
+     "59.94": 35
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC422 10-bit, 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     135,
+     225
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 135,
+     "25": 135,
+     "50": 225,
+     "23.976": 135,
+     "29.97": 135,
+     "59.94": 225
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC422 10-bit, 2048x1080",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC422 10-bit, 1920x1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC420 10-bit, 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 100,
+     "25": 100,
+     "50": 150,
+     "23.976": 100,
+     "29.97": 100,
+     "59.94": 150
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC420 10-bit, 2048x1080",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 35,
+     "25": 35,
+     "50": 35,
+     "23.976": 35,
+     "29.97": 35,
+     "59.94": 35
+    }
+   },
+   {
+    "mode": "XF-HEVC S YCC420 10-bit, 1920x1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-HEVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 35,
+     "25": 35,
+     "50": 35,
+     "23.976": 35,
+     "29.97": 35,
+     "59.94": 35
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC422 10-bit, 3840x2160",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     1200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "25": [
+      500,
+      375,
+      250,
+      150
+     ],
+     "50": [
+      1000,
+      750,
+      500,
+      250
+     ],
+     "23.976": [
+      480,
+      360,
+      240,
+      150
+     ],
+     "29.97": [
+      600,
+      450,
+      300,
+      150
+     ],
+     "59.94": [
+      1200,
+      900,
+      600,
+      250
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC422 10-bit, 2048x1080",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "1.896:1",
+    "codec": "XF-AVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     300
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      120,
+      50
+     ],
+     "25": [
+      125,
+      50
+     ],
+     "50": [
+      250,
+      50
+     ],
+     "23.976": [
+      120,
+      50
+     ],
+     "29.97": [
+      150,
+      50
+     ],
+     "59.94": [
+      300,
+      50
+     ]
+    }
+   },
+   {
+    "mode": "XF-AVC S YCC422 10-bit, 1920x1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XF-AVC S",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     300
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": [
+      120,
+      50
+     ],
+     "25": [
+      125,
+      50
+     ],
+     "50": [
+      250,
+      50
+     ],
+     "23.976": [
+      120,
+      50
+     ],
+     "29.97": [
+      150,
+      50
+     ],
+     "59.94": [
+      300,
+      50
+     ]
+    }
+   },
+   {
+    "mode": "Super 35mm (Cropped) 4096x2160 Cinema RAW Light ST (Slow & Fast 120 fps only)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "256:135",
+    "codec": "Canon Cinema RAW Light ST",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     397,
+     993
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 398,
+     "25": 414,
+     "50": 828,
+     "59.94": 993,
+     "29.97": 497,
+     "23.976": 397
+    }
+   },
+   {
+    "mode": "Super 35mm (Cropped) 4096x2160 Cinema RAW Light LT (Slow & Fast 120 fps only)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "256:135",
+    "codec": "Canon Cinema RAW Light LT",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     258,
+     645
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 259,
+     "25": 269,
+     "50": 538,
+     "59.94": 645,
+     "29.97": 323,
+     "23.976": 258
+    }
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/canon_eos_c400",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

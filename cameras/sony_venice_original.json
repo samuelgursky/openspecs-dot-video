@@ -1,0 +1,342 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_venice_original",
+  "manufacturer": "Sony",
+  "model": "VENICE",
+  "name": "Sony VENICE",
+  "type": "digital_cinema",
+  "releaseYear": 2017,
+  "status": "current",
+  "sensor": {
+   "format": "Full-Frame 35mm",
+   "widthMm": 36.2,
+   "heightMm": 24.1,
+   "diagonalMm": 43.49,
+   "photosites": [
+    6048,
+    4032
+   ],
+   "pixelPitchUm": 5.95,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Sony VENICE MPC-3610 Operating Instructions, Firmware Version 6.3, 4-735-109-19(1)",
+    "publisher": "Sony",
+    "url": "https://web.archive.org/web/20240513144954/https://pro.sony/support/res/manuals/4735/d4d06ba1e126398ae780667a4317c8c9/47351091M.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Sony VENICE brochure MK11009V7",
+    "publisher": "Sony",
+    "url": "https://web.archive.org/web/20240513151333/https://pro.sony/s3/2017/10/26154832/VENICE-MK11009V7_h.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Sony VENICE MPC-3610 Release Note 4-745-610-09(1) (cumulative)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/ls-camera/support/download/pdf/MPC-3610_V630_ReleaseNote.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony VENICE Full Frame Motion Picture Camera",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/digital-cinema-cameras/venice",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony VENICE (MPC-3610) Operating Instructions 4-735-109-19(1), Firmware Version 6.3 - Location and Function of Parts, p.10 (AUDIO IN connector)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/res/manuals/4735/d4d06ba1e126398ae780667a4317c8c9/47351091M.pdf",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Sony Adding Powerful New Features and Capabilities to the VENICE (pro.sony, 06/01/2018)",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/press/cine-gear-2018-venice-v2",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Drivers and Software updates for MPC-3610 | Sony UK",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/mpc-3610/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "VENICE Digital Cinema Camera | Sony Pro (en_GB)",
+    "publisher": "Sony",
+    "url": "https://pro.sony/en_GB/products/digital-cinema-cameras/venice",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Support MPC-3610 / VENICE",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/professional-cameras-digital-cinema-cameras/mpc-3610",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Cine VENICE Technical Data",
+    "publisher": "Sony",
+    "url": "https://sony-cinematography.com/venice/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Support AXS-R7",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/professional-camcorder-accessories-camera-adaptors/axs-r7",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help snapshot 2026-08-09",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Internal SxS XAVC 4K / QFHD recording family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "XAVC-I Class 480 / Class 300",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Internal SxS HD MPEG HD422 / Apple ProRes family",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD422 / Apple ProRes",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AXS-R7 X-OCN ST / LT external recording family",
+    "width": 6048,
+    "height": 4032,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "X-OCN ST / LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Full Frame License (CBKZ-3610F) for 6K 3:2 / 6K 1.85:1 / 6K 17:9 / 6K 2.39:1 / 5.7K 16:9",
+     "Anamorphic License (CBKZ-3610A) for 4K 4:3 / 4K 6:5",
+     "High Frame Rate License (CBKZ-3610H/HM/HW) for the extended Select FPS ranges"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.952,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AXS-R7 X-OCN XT external recording family",
+    "width": 6048,
+    "height": 4032,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "X-OCN XT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Full Frame License (CBKZ-3610F) for 6K 3:2 / 6K 1.85:1 / 6K 17:9 / 6K 2.39:1 / 5.7K 16:9",
+     "High Frame Rate License (CBKZ-3610H/HM/HW) for the extended Select FPS ranges"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.952,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AXS-R7 16-bit RAW SQ external recording family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "RAW SQ",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 110,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AXS-R7 X-OCN XT external recording, 4K 4:3 / 4K 6:5 anamorphic imager modes",
+    "width": 4096,
+    "height": 3432,
+    "areaMm": null,
+    "aspect": "6:5",
+    "codec": "X-OCN XT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Anamorphic License (CBKZ-3610A)",
+     "High Frame Rate License (CBKZ-3610H/HM/HW) for 4K 4:3 49-60/66/72/75 fps and 4K 6:5 31-60/66/72 fps"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.952,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Internal SxS HD Apple ProRes 422 Proxy",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 Proxy",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     36,
+     91
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_venice_original",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

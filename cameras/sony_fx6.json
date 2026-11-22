@@ -1,0 +1,440 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_fx6",
+  "manufacturer": "Sony",
+  "model": "FX6",
+  "name": "Sony FX6 (ILME-FX6V)",
+  "type": "digital_cinema",
+  "releaseYear": 2020,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": null,
+   "heightMm": null,
+   "diagonalMm": null,
+   "photosites": [
+    null,
+    null
+   ],
+   "pixelPitchUm": null,
+   "readout": "rolling"
+  },
+  "slowAndQuick": [
+   {
+    "codec": "XAVC-I",
+    "resolution": "4096 x 2160 DCI 4K",
+    "range": "1 to 60 fps",
+    "note": null
+   },
+   {
+    "codec": "XAVC-I / XAVC-L",
+    "resolution": "3840 x 2160 QFHD",
+    "range": "1 to 60, 100, 120 fps",
+    "note": "Sony states that QFHD (3840 x 2160) 120 fps crops the angle of view by approximately 10%, requires S&Q mode, records no audio, and is unavailable while RAW video is being output over SDI."
+   },
+   {
+    "codec": "XAVC-I / XAVC-L",
+    "resolution": "1920 x 1080 HD",
+    "range": "1 to 60, 100, 120, 150, 180, 200, 240 fps",
+    "note": null
+   }
+  ],
+  "maxFps": 59.94,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "FX6 データ版カタログ (ILME-FX6V, 2026.9) | ソニー",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/products/catalog/ILME-FX6V_2609.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Sony ILME-FX6V Specifications",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/camcorders-and-video-cameras-interchangeable-lens-camcorders/ilme-fx6v/specifications",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX6 本体ソフトウェアアップデート（SD card/CFexpress card）Ver. 6.01 | ソニー",
+    "publisher": "Sony",
+    "url": "https://support.sony.jp/electronics/support/software/00378932",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ILME-FX6V Specifications | Sony Asia Pacific",
+    "publisher": "Sony",
+    "url": "https://www.sony-asia.com/interchangeable-lens-cameras/products/ilme-fx6/spec",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Sony Electronics Launches FX6 Full-frame Professional Camera to Expand its Cinema Line",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2020-11-17-Sony-Electronics-Launches-FX6-Full-frame-Professional-Camera-to-Expand-its-Cinema-Line",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX6 System Software (Firmware) Update Ver. 6.01 (SD card/CFexpress card) | Sony AP",
+    "publisher": "Sony",
+    "url": "https://www.sony-asia.com/electronics/support/interchangeable-lens-camcorders-ilme-series/ilme-fx6v/software/00259042",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ILME-FX6V / ILME-FX6VK Operating Instructions, Software Version 6.0",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/res/manuals/5024/c3bfbc891ee0f149e46d142754fd6aa7/50244581M.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX6 System Software (Firmware) Update Ver. 6.00 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/software/00259043",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX6 | Cinema Line full-frame camera | Sony Pro",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FX6V LUT import support article",
+    "publisher": "Sony",
+    "url": "https://support.sony.jp/electronics/support/articles/00255370",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "What kind of recording formats are available? | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/camcorders-and-video-cameras-interchangeable-lens-camcorders/ilme-fx6v/articles/00253978",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "XAVC-I DCI4K",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 240,
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "XAVC-I QFHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "XAVC-I HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     223
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 112,
+     "50": 223,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   },
+   {
+    "mode": "XAVC-L QFHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 100,
+     "50": 150,
+     "23.976": 100,
+     "29.97": 100,
+     "59.94": 150
+    }
+   },
+   {
+    "mode": "XAVC-L HD 50",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 35",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC Proxy HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC Proxy",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     9,
+     9
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External SDI RAW / RAW & XAVC-I",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "16-bit RAW",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW / RAW(HDMI) & XAVC-I",
+    "width": 4240,
+    "height": 2392,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "16-bit RAW / Blackmagic RAW workflow",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_fx6",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

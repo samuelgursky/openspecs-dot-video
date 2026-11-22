@@ -1,0 +1,316 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "arri_alexa_65",
+  "manufacturer": "ARRI",
+  "model": "ALEXA 65",
+  "name": "ARRI ALEXA 65",
+  "type": "digital_cinema",
+  "releaseYear": 2014,
+  "status": "current (rental-only ARRI Rental 65 mm camera system)",
+  "sensor": {
+   "format": "65 mm",
+   "widthMm": 54.12,
+   "heightMm": 25.58,
+   "diagonalMm": 59.86,
+   "photosites": [
+    6560,
+    3100
+   ],
+   "pixelPitchUm": 8.25,
+   "readout": null
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-10",
+  "sources": [
+   {
+    "title": "ARRI File Formats & Data Handling - ARRIRAW",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/learn-help-camera-system/pre-postproduction/file-formats-data-handling",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "ARRIRAW FAQ",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/learn-help-camera-system/pre-postproduction/file-formats-data-handling/arriraw-faq",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI Rental's ALEXA 65 Camera System Gains Wide Popularity and New Functionality",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/company/press/press-releases-2015/arri-rental-s-alexa-65-camera-system-gains-wide-popularity-and-new-functionality",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI Signature Primes SUP 2.1 compatibility table",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/software-and-firmware-updates-for-lenses/arri-signature-primes-sup",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEV Sensors technology page",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/arri-camera-technology/alev-sensors",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI Dynamic Range white paper",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/295460/e10ff8a5b3abf26c33f8754379b57442/2022-09-28-arri-dynamic-range-whitepaper-data.pdf",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "CODEX Capture Drive (destination of the 301 from /camera-systems/camera-components/recording-media/codex-capture-drive)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/cine-systems/cine-camera-components/recording-media/codex-capture-drive",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI Formats and Resolutions Overview V6.3 (Jul. 15, 2026) - ALEXA 65 table, SUP 4.0",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/405022/a7f09a1b2b341f7231be2503b9660c84/2026-07-arri-formatsandresolutionsoverview-v6-3-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI list of all current software versions (no ALEXA 65 entry)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI Software Update Packages for Cameras (no ALEXA 65 entry)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/software-and-firmware-updates-for-cameras",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices - archive.org snapshot 2026-08-09",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-10",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Open Gate 6.5K",
+    "width": 6560,
+    "height": 3100,
+    "areaMm": [
+     54.12,
+     25.58
+    ],
+    "aspect": "2.12:1",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     4916,
+     14748
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     20,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.1K",
+    "width": 5120,
+    "height": 2880,
+    "areaMm": [
+     42.24,
+     23.76
+    ],
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     3574,
+     10722
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     20,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.3K",
+    "width": 4320,
+    "height": 2880,
+    "areaMm": [
+     35.64,
+     23.76
+    ],
+    "aspect": "3:2",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     3021,
+     9064
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     20,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "LF Open Gate",
+    "width": 4448,
+    "height": 3096,
+    "areaMm": [
+     36.7,
+     25.54
+    ],
+    "aspect": "1.44:1",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     3340,
+     10021
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     20,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     31.68,
+     17.82
+    ],
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2026,
+     6078
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     20,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/arri_alexa_65",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

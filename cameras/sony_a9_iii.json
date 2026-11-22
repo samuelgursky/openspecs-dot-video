@@ -1,0 +1,387 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_a9_iii",
+  "manufacturer": "Sony",
+  "model": "Alpha 9 III",
+  "name": "Sony Alpha 9 III (ILCE-9M3)",
+  "type": "mirrorless",
+  "releaseYear": 2024,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.6,
+   "heightMm": 23.8,
+   "diagonalMm": 42.82,
+   "photosites": [
+    6000,
+    4000
+   ],
+   "pixelPitchUm": 5.93,
+   "readout": "global"
+  },
+  "slowAndQuick": null,
+  "maxFps": 119.88,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "ILCE-9M3 Specifications | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-9-series/ilce-9m3/specifications",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Sony Electronics Releases the Alpha 9 III; the World's First Full-Frame Camera with a Global Shutter System",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2023-11-07-Sony-Electronics-Releases-the-Alpha-9-III-the-Worlds-First-Full-Frame-Camera-with-a-Global-Shutter-System-i",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Memory cards that can be used",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0002H_usable_memory_card.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - S&Q Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0412L_s_q_settings.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "α9 III | デジタル一眼カメラα | ソニー",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/ichigan/products/ILCE-9M3/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Support for ILCE-9M3 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-9-series/ilce-9m3",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Drivers and Software updates for ILCE-9M3 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-9-series/ilce-9m3/downloads",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Sony presente l Alpha 9 III | Sony France Press Centre",
+    "publisher": "Sony",
+    "url": "https://www.sony.fr/presscentre/sony-presente-lalpha-9-iii",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "ILCE-9M3 Help Guide - Matching the time code with other devices",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/211h_match_TC_other_device.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Movie Settings (movie)",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0412B_movie_setting.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Angle of view",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0404M_angle_of_view.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture (2026-08-09 archive.org snapshot)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "UHD 4K XAVC HS 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     280
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC HS 4:2:0 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC S 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     280
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC S 4:2:0 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XAVC S 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 240,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XAVC S 4:2:0 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": 240,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     16,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "UHD 4K XAVC S-I 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 120,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "HD XAVC S-I 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": 240,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     222
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 93,
+     "50": 185,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_a9_iii",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

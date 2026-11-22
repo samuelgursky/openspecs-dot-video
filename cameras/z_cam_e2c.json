@@ -1,0 +1,241 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "z_cam_e2c",
+  "manufacturer": "Z CAM",
+  "model": "E2C",
+  "name": "Z CAM E2C",
+  "type": "digital_cinema",
+  "releaseYear": 2019,
+  "status": "Current",
+  "sensor": {
+   "format": "Four Thirds",
+   "widthMm": 17.56,
+   "heightMm": 13.11,
+   "diagonalMm": 21.91,
+   "photosites": [
+    null,
+    null
+   ],
+   "pixelPitchUm": null,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "Z CAM E2C Official Specifications (English)",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/products/professional-cameras/e2c/",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Z CAM E2C Official Specifications (Chinese)",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/cn/products/professional-cameras/e2c/",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Z CAM Resources - Z CAM E2C firmware and documents",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/resources/",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "archive.org 2023-01-26 snapshot of z-cam.com/e2/updates/ - Z CAM E2C section",
+    "publisher": "Z CAM",
+    "url": "http://web.archive.org/web/20230126212249/http://www.z-cam.com/e2/updates/",
+    "accessed": "2026-09-09",
+    "archived": true
+   },
+   {
+    "title": "Z CAM Professional Cameras",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/products/professional-cameras/",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras, Image Capture Requirements and Best Practices (archive.org 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-09",
+    "archived": true
+   },
+   {
+    "title": "Z CAM E2C User Manual v1.2 (Draft), firmware 0.94",
+    "publisher": "drive.google.com",
+    "url": "https://drive.google.com/file/d/1ABLlbGBeXCJOu-rnCrjw1tevuDleDyoM/view?usp=sharing",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Z CAM Z-Camera-Doc - E2/spec/E2C_spec.md",
+    "publisher": "GitHub",
+    "url": "https://github.com/imaginevision/Z-Camera-Doc/blob/master/E2/spec/E2C_spec.md",
+    "accessed": "2026-09-09"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "3840 x 2160 UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes / ZRAW / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2880 x 2880 (1:1)",
+    "width": 2880,
+    "height": 2880,
+    "areaMm": null,
+    "aspect": "1:1",
+    "codec": "ProRes / ZRAW / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "1920 x 1080 FHD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes / ZRAW / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4096 x 2160 C4K DCI",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "ProRes / ZRAW / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2336 x 1344",
+    "width": 2336,
+    "height": 1344,
+    "areaMm": null,
+    "aspect": "1.74:1",
+    "codec": "ProRes / ZRAW / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/z_cam_e2c",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": false,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

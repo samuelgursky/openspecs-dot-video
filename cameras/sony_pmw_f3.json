@@ -1,0 +1,469 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_pmw_f3",
+  "manufacturer": "Sony",
+  "model": "F3",
+  "name": "Sony PMW-F3",
+  "type": "digital_cinema",
+  "releaseYear": 2011,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Super 35mm",
+   "widthMm": 23.6,
+   "heightMm": 13.3,
+   "diagonalMm": 27.1,
+   "photosites": [
+    null,
+    null
+   ],
+   "pixelPitchUm": 9.61,
+   "readout": "rolling"
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Sony PMW-F3K/PMW-F3L Operating Instructions 4-276-626-15 (©2011 Sony; Sony's own copy served by www.sony.co.uk)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/res/manuals/4276/b2ec5f141afa270bb92a350d2b96f497/42766261M.pdf",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Sony UK PMW-F3K downloads (Binary Package V1.45, 07/12/2012)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/professional-camcorders-handheld-camcorders/pmw-f3k/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Japan PMW-F3K/L 仕様書 (spec sheet, PDF dated 2011-06-22)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/products/catalog/SPC_PMW-F3K_L.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Pro Europe PMW-F3L overview and specifications (archive.org 2018-09-25)",
+    "publisher": "Sony",
+    "url": "http://web.archive.org/web/20180925182236/https://pro.sony/en_GB/products/handheld-camcorders/pmw-f3l",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Sony Japan PMW-F3L 特長 (features) page",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/xdcam/products/PMW-F3L/feature_1.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Electronics press release 2010-11-08 'Sony Unveils First Professional Handheld Super 35mm Digital Production Camera' (archive.org of pro.sony.com PDF)",
+    "publisher": "Sony",
+    "url": "http://web.archive.org/web/20101116233754/http://pro.sony.com/bbsccms/assets/files/micro/xdcam/pressreleases/Sony_PMW-F3_camcorder-11-8-10.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Sony PMW-F3 Release Note 4-295-445-05 (V1.1-V1.45)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/xdcam/update/pdf/PMW-F3_1.45_ReleaseNote.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Japan PMW-F3K / PMW-F3L product pages (販売終了)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/xdcam/products/PMW-F3K/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices (archive.org 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "S35 HD 16:9 MPEG-2 HQ 1920x1080 Progressive",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 Long GOP",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 MPEG-2 HQ 1920x1080 Interlaced",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 Long GOP",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 MPEG-2 HQ 1440x1080 Progressive",
+    "width": 1440,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 Long GOP",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 MPEG-2 HQ 1280x720 Progressive",
+    "width": 1280,
+    "height": 720,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 Long GOP",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 MPEG-2 SP 1440x1080 Interlaced",
+    "width": 1440,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 Long GOP",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     25
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "SD DVCAM 720x480 (NTSC)",
+    "width": 720,
+    "height": 480,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "DVCAM",
+    "bitDepth": 8,
+    "chroma": "4:1:1",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     25
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "SD DVCAM 720x576 (PAL)",
+    "width": 720,
+    "height": 576,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "DVCAM",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     25
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 Dual-Link HD-SDI 4:2:2 10-bit 1080 50P/59.94P output",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed 4:2:2",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 Dual-Link / 3G-SDI RGB 4:4:4 10-bit + S-Log (CBK-RGB01)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed RGB 4:4:4",
+    "bitDepth": 10,
+    "chroma": "4:4:4",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBK-RGB01 software upgrade"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 MPEG-2 HQ 1440x1080 Interlaced",
+    "width": 1440,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 Long GOP",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35 HD 16:9 HD-SDI YPbPr 4:2:2 10-bit + S-Log output (1.5G dual/single link or 3G, CBK-RGB01)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed 4:2:2",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBK-RGB01 RGB&S-LOG Output Option"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "SD DVCAM 720x480 (NTSC) PsF",
+    "width": 720,
+    "height": 480,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "DVCAM",
+    "bitDepth": 8,
+    "chroma": "4:1:1",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     25
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "SD DVCAM 720x576 (PAL) PsF",
+    "width": 720,
+    "height": 576,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "DVCAM",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 25,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     25
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_pmw_f3",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

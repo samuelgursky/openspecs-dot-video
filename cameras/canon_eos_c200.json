@@ -1,0 +1,456 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "canon_eos_c200",
+  "manufacturer": "Canon",
+  "model": "EOS C200",
+  "name": "Canon EOS C200",
+  "type": "digital_cinema",
+  "releaseYear": 2017,
+  "status": "production ended (Canon Japan)",
+  "sensor": {
+   "format": "Super 35",
+   "widthMm": 26.4,
+   "heightMm": 13.8,
+   "diagonalMm": 29.8,
+   "photosites": [
+    4096,
+    2160
+   ],
+   "pixelPitchUm": 6.4,
+   "readout": "rolling shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-21",
+  "sources": [
+   {
+    "title": "Canon Support for EOS C200 | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/p/eos-c200",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "EOS C200 / EOS C200B Instruction Manual - Specifications appendix (PUB. DIE-0504-000D, firmware ver. 1.0.3.1.00)",
+    "publisher": "Canon",
+    "url": "https://global.canon/ja/c-museum/wp-content/uploads/2018/08/cesc864_en.pdf",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "Canon Cinema EOS C200 Specifications Chart",
+    "publisher": "Canon",
+    "url": "https://downloads.canon.com/nw/camera/products/cinema-eos/c200/specifications/canon-cinema-eos-c200-specifications-chart.pdf?cm_mmc=nw-_-eos-c200-_-specifications-_-download",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "EOS C200 / EOS C200B - Canon Camera Museum",
+    "publisher": "Canon",
+    "url": "https://global.canon/en/c-museum/product/cesc864.html",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Canon Cinema EOS C200 / EOS C200B Product Brochure",
+    "publisher": "Canon",
+    "url": "https://downloads.canon.com/nw/camera/products/cinema-eos/c200/docs/canon-cinema-eos-c200-c200b-product-brochure.pdf",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Canon EOS C200 New 4K UHD / HD and Digital Cinema Camera White Paper",
+    "publisher": "Canon",
+    "url": "https://downloads.canon.com/nw/camera/products/cinema-eos/c200/docs/canon-eos-c200-new-4k-uhd-hd-white-paper.pdf",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Canon Japan EOS C200 / EOS C200B launch release",
+    "publisher": "Canon",
+    "url": "https://canon.jp/corporate/newsrelease/2017/2017-05/pr-c200",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Canon Canada announces Canon EOS C200 and EOS C200B digital cinema cameras",
+    "publisher": "Canon",
+    "url": "https://www.canon.ca/en/About-Canon/News/Press-Releases/Press-Releases-2017/2017-MAY-31-EOSC200-EOSC200B",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Canon Digital Cinema Camera EOS C200 / EOS C200B Firmware Version 1.0.8.1.00 [macOS]",
+    "publisher": "Canon",
+    "url": "https://id.canon/id/support/0400592802",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "EOS C200 / EOS C200B Instruction Manual, PUB. DIE-0504-000I, Firmware ver. 1.0.7.1.00 (Canon download server gdlp01.c-wss.com)",
+    "publisher": "Canon",
+    "url": "https://gdlp01.c-wss.com/gds/3/0300027483/10/eosc200-200b-im11-en.pdf",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices - Netflix Partner Help Center",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "4K DCI Cinema RAW Light 12-bit",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Canon Cinema RAW Light",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1000,
+     1000
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K DCI Cinema RAW Light 50/59.94p",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Canon Cinema RAW Light",
+    "bitDepth": 10,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1000,
+     1000
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD MP4",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD MP4",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD XF-AVC",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     160,
+     160
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XF-AVC",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     45,
+     45
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XF-AVC interlaced",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     45,
+     45
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K Proxy MP4",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K Proxy XF-AVC",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     45,
+     45
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD MP4 Slow Motion Recording",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD XF-AVC Slow Motion Recording",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     45,
+     45
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/canon_eos_c200",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

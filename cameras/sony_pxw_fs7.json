@@ -1,0 +1,512 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_pxw_fs7",
+  "manufacturer": "Sony",
+  "model": "PXW-FS7",
+  "name": "Sony PXW-FS7",
+  "type": "digital_cinema",
+  "releaseYear": 2014,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Super 35mm 17:9 Active Area",
+   "widthMm": null,
+   "heightMm": null,
+   "diagonalMm": null,
+   "photosites": [
+    4096,
+    2160
+   ],
+   "pixelPitchUm": null,
+   "readout": "rolling"
+  },
+  "slowAndQuick": null,
+  "maxFps": 240,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-21",
+  "sources": [
+   {
+    "title": "pro.sony PXW-FS7 product page with full specifications (archive.org 2023-03-01)",
+    "publisher": "Sony",
+    "url": "https://web.archive.org/web/20230301064422/https://pro.sony/ue_US/products/handheld-camcorders/pxw-fs7",
+    "accessed": "2026-09-21",
+    "archived": true
+   },
+   {
+    "title": "Sony PXW-FS7 Operating Instructions, Software Version 4.0, doc 4-562-025-17 (1) - archive.org capture of Sony's 45620251M.pdf",
+    "publisher": "Sony",
+    "url": "https://web.archive.org/web/20250505022808/https://www.sony.com/electronics/support/res/manuals/4562/4f62b6d9ce1f1fcb6901a923a1390bfc/45620251M.pdf",
+    "accessed": "2026-09-21",
+    "archived": true
+   },
+   {
+    "title": "Sony Japan PXW-FS7 catalog (PXW-FS7_1511, November 2015)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/products/catalog/PXW-FS7_1511.pdf",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "Sony USA PXW-FS7 downloads index (archive.org 2025-10-20)",
+    "publisher": "Sony",
+    "url": "https://web.archive.org/web/20251020134646/https://www.sony.com/electronics/support/professional-camcorders-handheld-camcorders/pxw-fs7/downloads",
+    "accessed": "2026-09-21",
+    "archived": true
+   },
+   {
+    "title": "Sony Japan PXW-FS7/PXW-FS7K product page (live) and feature_1.html key specifications",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/ls-camera/products/PXW-FS7/",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "Sony PXW-FS7 Operating Instructions, Software Version 4.0, Sony doc 4-562-025-17 (1) (file 45620251M)",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/res/manuals/4562/4f62b6d9ce1f1fcb6901a923a1390bfc/45620251M.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Software: PXW-FS7 V4.31 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/software/mpueus00000927",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "PXW-FS7 Brochure V3, April 2019",
+    "publisher": "Sony",
+    "url": "https://pro.sony/s3/2019/04/29105532/PXW-FS7_Brochure_V3_Apr2019.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Unveils New PXW-FS7 Compact 4K XDCAM Camera with a Super 35 CMOS sensor",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2014-09-12-Sony-Unveils-New-PXW-FS7-Compact-4K-XDCAM-Camera-with-a-Super-35-CMOS-sensor",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Sony Japan PXW-FS7 機器アップデートファームウェア (live, Shift_JIS)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/ls-camera/update/pxw-fs7.html",
+    "accessed": "2026-09-21"
+   },
+   {
+    "title": "Sony Professional - PXW-FS7 product page",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/handheld-camcorders/pxw-fs7",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "XAVC-I DCI 4K",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "XAVC-I QFHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": "XAVC-I HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 180,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     222
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 112,
+     "50": 185,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   },
+   {
+    "mode": "XAVC-L QFHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 50",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 35",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     35,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 25",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     25,
+     25
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD422 1080",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD422",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD422 720",
+    "width": 1280,
+    "height": 720,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD422",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "ProRes 422 HQ via XDCA-FS7",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     220
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "ProRes 422 via XDCA-FS7",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     147
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External RAW output via XDCA-FS7",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "FS RAW",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     120,
+     200,
+     240
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_pxw_fs7",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

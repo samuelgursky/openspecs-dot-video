@@ -1,0 +1,425 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "fujifilm_x_t5",
+  "manufacturer": "Fujifilm",
+  "model": "X-T5",
+  "name": "FUJIFILM X-T5",
+  "type": "mirrorless",
+  "releaseYear": 2022,
+  "status": "current",
+  "sensor": {
+   "format": "APS-C",
+   "widthMm": 23.5,
+   "heightMm": 15.7,
+   "diagonalMm": 28.26,
+   "photosites": [
+    7728,
+    5152
+   ],
+   "pixelPitchUm": 3.04,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 240,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "FUJIFILM X-T5 product page",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/x-t5/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM X-T5 Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/x-t5/specifications/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM X-T5 Owner Manual Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/x-t5/technical_notes/spec/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM X-T5 Owner's Manual PDF",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/x-t5/x-t5_manual_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "X-T5 Firmware update",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support/download/firmware/cameras/x-t5/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM X-T5 MOVIE SETTING manual page",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/x-t5/menu_shooting/movie_setting/index.html",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "One lens one story #6",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/stories/one-lens-one-story-6/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Fujifilm Introduces FUJIFILM X-T5 Mirrorless Digital Camera",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm.com/us/en/news/digital-cameras/fujifilm-introduces-xt5-mirrorless-digital-camera",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Fujifilm launches FUJIFILM X-T5",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/cs-cz/news/fujifilm-launches-fujifilm-x-t5/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Fujifilm annonce le FUJIFILM X-T5",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/fr-fr/news/fujifilm-annonce-le-fujifilm-x-t5/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM X-T5 Owner's Manual",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/x-t5/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices (read via archive.org 2026-08-09 snapshot)",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "6.2K 16:9",
+    "width": 6240,
+    "height": 3510,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 10-bit 4:2:2 / 4:2:0 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "DCI4K HQ 17:9",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K HQ 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "DCI4K 17:9",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD 17:9",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed FHD 17:9",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120,
+     200,
+     240
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed FHD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 10-bit / H.264 8-bit (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     360
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120,
+     200,
+     240
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 6.2K 16:9",
+    "width": 6240,
+    "height": 3512,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/fujifilm_x_t5",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

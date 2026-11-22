@@ -1,0 +1,305 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "fujifilm_gfx100",
+  "manufacturer": "Fujifilm",
+  "model": "GFX100",
+  "name": "FUJIFILM GFX100",
+  "type": "mirrorless",
+  "releaseYear": 2019,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Fujifilm G Format large format / 55 mm diagonal class",
+   "widthMm": 43.8,
+   "heightMm": 32.9,
+   "diagonalMm": 54.78,
+   "photosites": [
+    11648,
+    8736
+   ],
+   "pixelPitchUm": 3.76,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "FUJIFILM GFX100 Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx100/specifications/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM GFX 100 launch specifications microsite",
+    "publisher": "Fujifilm",
+    "url": "http://www.fujifilm-x.com/en-us/special/gfx100/specs.php",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM INTRODUCES THE GFX100, A GAME CHANGER IN DIGITAL CAMERA TECHNOLOGY AND CAPABILITY",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm.com/us/en/news/digital-cameras/fujifilm-introduces-the-gfx100-a-game-changer",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "GFX100 Firmware update",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support/download/firmware/cameras/gfx100/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM G Mount system context",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/gfx-50r/feature-core/",
+    "accessed": "2026-07-13"
+   },
+   {
+    "title": "FUJIFILM GFX100 Owner's Manual (HTML, base edition) - Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/gfx100/technical_notes/spec/index.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM GFX100 Owner's Manual Version 4.00 (BL00005153-201 EN, PDF) and HTML edition https://fujifilm-dsc.com/en/manual/gfx100_v40/menu_shooting/movie_setting/",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/gfx100_v40/gfx100_v40_manual_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "GFX100 New Features Guide Version 3.00",
+    "publisher": "Fujifilm",
+    "url": "http://fujifilm-dsc.com/en/manual/gfx100/gfx100_nfg_omw_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "GFX100 New Features Guide Version 5.10",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/gfx100_v40/gfx100_v40_nfg_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "It's Here: The Biggest Firmware Upgrade in the History of the FUJIFILM GFX System (FUJIFILM North America, June 30, 2020; archive.org)",
+    "publisher": "Fujifilm",
+    "url": "https://web.archive.org/web/20210511185940/https://www.fujifilm.com/us/en/news/digital-cameras/the-biggest-firmware-upgrade-for-the-GFX-system",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Fujifilm F-Log Data Sheet Ver.1.1 (and Ver.1.2 https://dl.fujifilm-x.com/technical-data/F-Log_DataSheet_E_Ver.1.2.pdf)",
+    "publisher": "Fujifilm",
+    "url": "https://dl.fujifilm-x.com/support/lut/F-Log_DataSheet_E_Ver.1.1.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices - Netflix Partner Help Center",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "DCI4K 17:9 internal",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     43.6,
+     23.1
+    ],
+    "aspect": "17:9",
+    "codec": "HEVC/H.265 or MPEG-4 AVC/H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     400
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9 internal",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     43.6,
+     24.6
+    ],
+    "aspect": "16:9",
+    "codec": "HEVC/H.265 or MPEG-4 AVC/H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     400
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full HD 17:9 internal",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "HEVC/H.265 or MPEG-4 AVC/H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Full HD 16:9 internal",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HEVC/H.265 or MPEG-4 AVC/H.264",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 4K 16:9 (Atomos)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output to Atomos Ninja V recorder (Apple ProRes RAW)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 4K 16:9 (Blackmagic)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output to Blackmagic Design Video Assist recorder (Blackmagic RAW)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/fujifilm_gfx100",
+  "timecode": {
+   "tcIn": null,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

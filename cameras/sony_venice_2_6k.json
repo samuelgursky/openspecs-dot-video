@@ -1,0 +1,284 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_venice_2_6k",
+  "manufacturer": "Sony",
+  "model": "VENICE 2 6K",
+  "name": "Sony VENICE 2 6K",
+  "type": "digital_cinema",
+  "releaseYear": 2022,
+  "status": "current",
+  "sensor": {
+   "format": "Full Frame 6K",
+   "widthMm": 36,
+   "heightMm": 24,
+   "diagonalMm": 43.27,
+   "photosites": [
+    6048,
+    4032
+   ],
+   "pixelPitchUm": 5.95,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-05-12",
+  "sources": [
+   {
+    "title": "Sony VENICE 2 (MPC-3628/MPC-3626) Operating Instructions 5-037-217-17(1), Firmware Version 5.0 - Location and Function of Parts, p.12 (AUDIO IN connector)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/res/manuals/5037/380521b096766b82849287ab158a9c02/50372171M.pdf",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Sony Official Specifications",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/digital-cinema-cameras/venice2",
+    "accessed": "2026-10-17"
+   },
+   {
+    "title": "Sony Support MPC-3628 / VENICE 2",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/professional-cameras-digital-cinema-cameras/mpc-3628",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony Cine VENICE 2 Technical Data",
+    "publisher": "Sony",
+    "url": "https://sony-cinematography.com/venice2/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony VENICE 2 brochure/specification PDF MK20467V5_h",
+    "publisher": "Sony",
+    "url": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "VENICE 2 Media Requirement Table",
+    "publisher": "Sony",
+    "url": "https://sony-cinematography.com/articles/venice-2-media-requirement-table-resolution-frame-rate-codec-record-times/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony X-OCN Recording Format Technology",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/technology/recording-formats/technology-xocn",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony AXS-A1TS66 AXS Memory Card",
+    "publisher": "Sony",
+    "url": "https://pro.sony/en_CI/products/axs-memory-cards/axs-a1ts66",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras and Image Capture Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras and Image Capture Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Sony VENICE 2 6K Camera Guide",
+    "publisher": "drive.google.com",
+    "url": "https://drive.google.com/file/d/1h0F4S61APDM4J7Qd2V31BTJAbwhdTQ6X/view?usp=sharing",
+    "accessed": "2026-05-12"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "VENICE 2 6K internal X-OCN acquisition family",
+    "width": 6048,
+    "height": 4032,
+    "areaMm": [
+     35.9,
+     24
+    ],
+    "aspect": "3:2",
+    "codec": "X-OCN XT / ST / LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     310,
+     6577
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94,
+     66,
+     72,
+     75,
+     88,
+     90,
+     96,
+     100,
+     110,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "VENICE 2 6K internal 4K/QFHD Apple ProRes family",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     50,
+     59.94,
+     66,
+     72,
+     75,
+     88,
+     90
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "VENICE 2 6K 4K 4:3 Surround View internal X-OCN",
+    "width": 4096,
+    "height": 3024,
+    "areaMm": [
+     24.3,
+     18
+    ],
+    "aspect": "4:3",
+    "codec": "X-OCN XT / ST / LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "VENICE 2 6K 4K 17:9 Surround View internal X-OCN",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     24.3,
+     12.8
+    ],
+    "aspect": "17:9",
+    "codec": "X-OCN XT / ST / LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "VENICE 2 6K 3.8K 16:9 Surround View internal X-OCN",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     22.8,
+     12.8
+    ],
+    "aspect": "16:9",
+    "codec": "X-OCN XT / ST / LT",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_venice_2_6k",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "red_scarlet_x",
+  "manufacturer": "RED",
+  "model": "SCARLET-X",
+  "name": "RED SCARLET-X",
+  "type": "digital_cinema",
+  "releaseYear": 2011,
+  "status": "Discontinued",
+  "sensor": {
+   "format": "Super 35mm",
+   "widthMm": 27.7,
+   "heightMm": 14.6,
+   "diagonalMm": 31.4,
+   "photosites": [
+    5120,
+    2700
+   ],
+   "pixelPitchUm": 5.4,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "SCARLET MYSTERIUM-X Technical Specifications (RED EPIC/SCARLET Operation Guide 955-0156 V6.3 Rev-N)",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/A_TechSpecs/Specs_SCARLET_MX.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "SCARLET MYSTERIUM-X REDCODE (RED DSMC Media Operation Guide 955-0047 Rev-BA)",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0047/MediaOperationGuide/Content/B_REDCODE/SCARLET_MX_REDCODE.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "EPIC MYSTERIUM-X and SCARLET MYSTERIUM-X Formats",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Project/FormatMX.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "SCARLET MYSTERIUM-X Firmware - RED Digital Cinema downloads (release history)",
+    "publisher": "RED",
+    "url": "https://www.reddigitalcinema.com/download/scarlet-mysterium-x-firmware",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "SCARLET MYSTERIUM-X Specs (RED support, updated 2026-09-03)",
+    "publisher": "RED",
+    "url": "https://support.reddigitalcinema.com/hc/en-us/articles/360011396453-SCARLET-MYSTERIUM-X-Specs",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Discontinued Products (RED support, updated 2026-09-08)",
+    "publisher": "RED",
+    "url": "https://support.reddigitalcinema.com/hc/en-us/articles/1500000253342-Discontinued-Products",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Discontinued: MYSTERIUM and MYSTERIUM-X Repairs (RED support, updated 2026-07-02)",
+    "publisher": "RED",
+    "url": "https://support.reddigitalcinema.com/hc/en-us/articles/115015468268-Discontinued-MYSTERIUM-and-MYSTERIUM-X-Repairs",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "EPIC/SCARLET MYSTERIUM-X Overview (RED support, updated 2026-07-01)",
+    "publisher": "RED",
+    "url": "https://support.reddigitalcinema.com/hc/en-us/articles/217961678-EPIC-SCARLET-MYSTERIUM-X-Overview",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras, Image Capture: Requirements and Best Practices (archive.org snapshot 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-09",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "SCARLET MYSTERIUM-X REDCODE RAW acquisition family",
+    "width": 5120,
+    "height": 2700,
+    "areaMm": null,
+    "aspect": "1.90:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "chroma": "RAW Bayer",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "REDCINE-X PRO delivery/export formats",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Delivery/export codec family",
+    "bitDepth": 10,
+    "chroma": "RGB",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/red_scarlet_x",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

@@ -1,0 +1,740 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "arri_alexa_m",
+  "manufacturer": "ARRI",
+  "model": "ALEXA M",
+  "name": "ARRI ALEXA M",
+  "type": "digital_cinema",
+  "releaseYear": 2012,
+  "status": "legacy",
+  "sensor": {
+   "format": "Super 35",
+   "widthMm": 26.14,
+   "heightMm": 17.82,
+   "diagonalMm": 31.64,
+   "photosites": [
+    3168,
+    2160
+   ],
+   "pixelPitchUm": 8.25,
+   "readout": "rolling shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-10",
+  "sources": [
+   {
+    "title": "ARRI ALEXA M Technical Data (revised data-sheet text), mirrored on arri.ae - a UBMS dealer storefront, not an ARRI domain; kept as a dealer-hosted copy of ARRI's technical data under the D2 dealer-copy rule (user rulings 2026-09-22, OI-073 / OI-069), re-checked HTTP 200, MEDIUM at best",
+    "publisher": "ARRI",
+    "url": "https://arri.ae/alexa/alexa-m/technical-data/",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA M Configuration Overview 1.4.0 (2015-03) - re-checked, HTTP 200, still listed in ARRI's archive",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/75880/bdcb5d0c4c8542f26579132ff932d0fa/1-4-0-alexa-m-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA XT M Configuration Overview 1.4.1 (2015-03) - scope boundary only; re-checked, HTTP 200",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/75864/b45f4cae84f3734fd62f07a7e7bad7ec/1-4-1-alexa-xt-m-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA Family of Cameras, Software Update Packet 11.1.1 (ALEXA Classic) - User Manual, 6 April 2016",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/76240/0a0185ebcbe1c872f87a7f7200f44e12/alexa-classic-sup-11-1-1-user-manual-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA Software Upgrade Packet 11.0 Release Notes (16 February 2015), incl. 'Maximum Frame Rates for ALEXA Classic Cameras' and 'Data Rates ... ALEXA Classic cameras'",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA SUP 11.0.1 Release Notes (23 March 2015)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/76388/a4bae68236d1be0e6cc39dc12f5d126e/alexa-classic-sup-11-0-1-release-notes-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA SUP 11.1 Release Notes (15 October 2015)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/76386/4f855f89c5ace85adaac6c84d0d98368/alexa-classic-sup-11-1-release-notes-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA SUP 11.1.1 Release Notes (12 April 2016)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/76236/96f408f0b7c0f74b4e5b2cc733d956f0/alexa-classic-sup-11-1-1-release-notes-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI 'Data Rates - For in-camera recording with ALEXA Classic cameras with SUP 11' (4:3 footnote names the ALEXA M)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI ALEXA Classic SUP 11.0 Menu Setting Chart - camera CODEC menu options",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/76210/b23f35f5593078aa926574201b8f5df9/alexa-classic-sup-11-0-menu-settings-chart-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "ARRI white paper 'ALEXA MXF/DNxHD with SUP 9.0', 4 December 2013 - introduces DNxHD 444",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/31906/5041b6a03f1200b16e8815d1c7384f89/arri-mxf-dnxhd-white-paper-for-alexa-sup9-0-data.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Netflix Partner Help approved-camera list, archive.org snapshot 2026-08-09 - ALEXA M not listed",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-10",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "16:9 ARRIRAW (T-Link)",
+    "width": 2880,
+    "height": 1620,
+    "areaMm": [
+     23.76,
+     13.365
+    ],
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4:3 ARRIRAW (T-Link)",
+    "width": 2880,
+    "height": 2160,
+    "areaMm": [
+     23.76,
+     17.82
+    ],
+    "aspect": "4:3",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD ProRes 422 (Proxy)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 Proxy",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     119.88,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD ProRes 422 LT",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     119.88,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD ProRes 422",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     119.88,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD ProRes 422 HQ",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     119.88,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD ProRes 4444",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD DNxHD 145",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Avid DNxHD 145",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     119.88,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD DNxHD 220x",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Avid DNxHD 220x",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": 60,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     119.88,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 2K ProRes 422",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     23.66,
+     13.32
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 2K ProRes 422 HQ",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     23.66,
+     13.32
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 2K ProRes 4444",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": [
+     23.66,
+     13.32
+    ],
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 HD DNxHD 444",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": [
+     23.76,
+     13.365
+    ],
+    "aspect": "16:9",
+    "codec": "Avid DNxHD 444",
+    "bitDepth": 10,
+    "chroma": "4:4:4",
+    "maxFps": 55,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4:3 2K ProRes 422",
+    "width": 2048,
+    "height": 1536,
+    "areaMm": [
+     23.66,
+     17.75
+    ],
+    "aspect": "4:3",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4:3 2K ProRes 422 HQ",
+    "width": 2048,
+    "height": 1536,
+    "areaMm": [
+     23.66,
+     17.75
+    ],
+    "aspect": "4:3",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4:3 2K ProRes 4444",
+    "width": 2048,
+    "height": 1536,
+    "areaMm": [
+     23.66,
+     17.75
+    ],
+    "aspect": "4:3",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     null
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/arri_alexa_m",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

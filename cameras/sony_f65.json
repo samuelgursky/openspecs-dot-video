@@ -1,0 +1,376 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_f65",
+  "manufacturer": "Sony",
+  "model": "F65",
+  "name": "Sony F65 CineAlta",
+  "type": "digital_cinema",
+  "releaseYear": 2012,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Super 35mm 17:9",
+   "widthMm": 24.7,
+   "heightMm": 13.1,
+   "diagonalMm": 28,
+   "photosites": [
+    8192,
+    2160
+   ],
+   "pixelPitchUm": 3.01,
+   "readout": "mechanical_rotary_shutter_masked_cmos"
+  },
+  "slowAndQuick": null,
+  "maxFps": 120,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Sony CineAlta catalogue / F65 brochure (read via archive.org capture http://web.archive.org/web/20251230232313id_/https://assets.pro.sony.eu/Web/ngp/pdf/f65-brochure.pdf; the live asset host returned 403 to non-browser clients on 2026-09-11)",
+    "publisher": "Sony",
+    "url": "https://assets.pro.sony.eu/Web/ngp/pdf/f65-brochure.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony F65 Operation Manual 2nd Edition (Revised 1), doc 4-415-383-12(1)",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/res/manuals/4415/2a96126b8c93f2695dd297e743683d8f/44153831M.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Pro F65 product page (live, read in the browser)",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/digital-cinema-cameras/f65",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony F65 Operation Manual 1st Edition (Revised 3), doc 4-415-383-04(1)",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/res/manuals/4415/2468e879eb39b1877b87e035551a9ca6/44153830M.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony SR-R4 Operation Manual 1st Edition (Revised 5), doc 4-412-781-06(1)",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/res/manuals/4412/827969eb56c37e8e5980210eab5e4d45/44127810M.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Japan F65RS 仕様書 / specification sheet (SPC_F65RS.pdf)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/products/catalog/SPC_F65RS.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Drivers and Software updates for F65RS | Sony UK",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/f65rs/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony F65 launch announcement (carried from the 2026-04-29 pass)",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2011-09-06-Sony-Launches-F65-CineAlta-Camera-and-Unveils-End-to-End-4K-Workflow-for-Digital-Cinematography",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "Sony F65 first-shipping release (carried from the 2026-04-29 pass)",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2012-01-15-Sonys-F65-Camera-Makes-Its-Worldwide-Debut",
+    "accessed": "2026-04-29"
+   },
+   {
+    "title": "Drivers and Software updates for F65 | Sony UK",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/business-professional/f65/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony Japan F65RS product page (販売終了)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/ls-camera/products/F65RS/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices (2026-08-09 archive.org snapshot)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "F65RAW-SQ 16-bit linear RAW 4096x2160",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "F65RAW-SQ",
+    "bitDepth": 16,
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2000,
+     5000
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 2000,
+     "25": 2143,
+     "23.976": 2000,
+     "29.97": 2500,
+     "59.94": 5000
+    }
+   },
+   {
+    "mode": "F65RAW-Lite 16-bit linear RAW 4096x2160",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "F65RAW-Lite",
+    "bitDepth": 16,
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1200,
+     3000
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 1200,
+     "25": 1250,
+     "23.976": 1200,
+     "29.97": 1500,
+     "59.94": 3000
+    }
+   },
+   {
+    "mode": "F65RAW-HFR 16-bit linear RAW",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "F65RAW-HFR",
+    "bitDepth": 16,
+    "chroma": "RAW",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     5000,
+     5000
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     119.88,
+     120
+    ],
+    "mbpsByFps": {
+     "120": 5000,
+     "119.88": 5000
+    }
+   },
+   {
+    "mode": "HD SStP 4:4:4 RGB SR-HQ",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-4 SStP",
+    "bitDepth": 12,
+    "chroma": "RGB",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     750,
+     938
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 750,
+     "25": 789,
+     "23.976": 750,
+     "29.97": 938
+    }
+   },
+   {
+    "mode": "HD SStP 4:4:4 RGB SR-SQ",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-4 SStP",
+    "bitDepth": 10,
+    "chroma": "RGB",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     400,
+     500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 400,
+     "25": 417,
+     "23.976": 400,
+     "29.97": 500
+    }
+   },
+   {
+    "mode": "HD SStP 4:2:2 YCbCr SR-SQ",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-4 SStP",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     400,
+     880
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 400,
+     "25": 417,
+     "50": 789,
+     "23.976": 400,
+     "29.97": 500,
+     "59.94": 880
+    }
+   },
+   {
+    "mode": "HD SStP 4:2:2 YCbCr SR-Lite",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-4 SStP",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     211,
+     500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "24": 211,
+     "25": 219,
+     "50": 417,
+     "23.976": 211,
+     "29.97": 263,
+     "59.94": 500
+    }
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_f65",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "canon_c100",
+  "manufacturer": "Canon",
+  "model": "EOS C100",
+  "name": "Canon EOS C100",
+  "type": "digital_cinema",
+  "releaseYear": 2012,
+  "status": "production ended (Canon Japan)",
+  "sensor": {
+   "format": "Super 35",
+   "widthMm": 24.6,
+   "heightMm": 13.8,
+   "diagonalMm": 28.2,
+   "photosites": [
+    3840,
+    2160
+   ],
+   "pixelPitchUm": 6.4,
+   "readout": "rolling shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "EOS C100 Instruction Manual PUB. DIE-0429-003C (Firmware ver. 1.0.8.1.00 / 2.0.9.1.00)",
+    "publisher": "Canon",
+    "url": "https://gdlp01.c-wss.com/gds/9/0300009319/09/eosc100-im9-en.pdf",
+    "accessed": null
+   },
+   {
+    "title": "EOS C100 - Canon Camera Museum",
+    "publisher": "Canon",
+    "url": "https://global.canon/en/c-museum/product/cesc823.html",
+    "accessed": null
+   },
+   {
+    "title": "Canon Support for EOS C100 | Canon U.S.A., Inc.",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/p/eos-c100",
+    "accessed": null
+   },
+   {
+    "title": "Canon Support | Firmware Notice: EOS C100 (with the Dual Pixel CMOS AF Feature Upgrade applied) Firmware Version 2.0.9.1.00",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/canon-product-advisories/firmware-notice-eos-c100--with-the-dual-pixel-cmos-af-feature-upgrade-applied---firmware-version-2-0-9-1-00",
+    "accessed": null
+   },
+   {
+    "title": "Canon Support | Firmware Notice: EOS C100: Firmware Version 1.0.8.1.00",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/canon-product-advisories/firmware-notice-eos-c100-firmware-version-1-0-8-1-00",
+    "accessed": null
+   },
+   {
+    "title": "Canon Asia - Canon Cinema EOS C100 Firmware Version 1.0.8.1.00 [Windows]",
+    "publisher": "Canon",
+    "url": "https://asia.canon/en/support/0400308702",
+    "accessed": null
+   },
+   {
+    "title": "Canon Asia - Canon Cinema EOS C100 (with the Dual Pixel CMOS AF Feature Upgrade applied) Firmware Version 2.0.9.1.00 [Windows]",
+    "publisher": "Canon",
+    "url": "https://asia.canon/en/support/0400356702",
+    "accessed": null
+   },
+   {
+    "title": "生産終了した商品 | CINEMA EOS SYSTEM | キヤノン",
+    "publisher": "Canon",
+    "url": "https://canon.jp/business/solution/pro-img-sys/cinema-eos/lineup/old-products",
+    "accessed": null
+   },
+   {
+    "title": "修理対応期間終了商品 | キヤノン",
+    "publisher": "Canon",
+    "url": "https://canon.jp/support/repair/parts-limit",
+    "accessed": null
+   }
+  ],
+  "modes": [
+   {
+    "mode": "AVCHD 1080 24 Mbps LPCM",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     24,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080i 24 Mbps LPCM",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     24,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080 24 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     24,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080i 24 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     24,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080 17 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     17
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080i 17 Mbps",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     17
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1440 7 Mbps",
+    "width": 1440,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     7,
+     7
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1440i 7 Mbps",
+    "width": 1440,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     7,
+     7
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/canon_c100",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

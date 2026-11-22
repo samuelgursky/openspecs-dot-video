@@ -1,0 +1,450 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "fujifilm_x_h2s",
+  "manufacturer": "Fujifilm",
+  "model": "X-H2S",
+  "name": "FUJIFILM X-H2S",
+  "type": "mirrorless",
+  "releaseYear": 2022,
+  "status": "current",
+  "sensor": {
+   "format": "APS-C",
+   "widthMm": 23.5,
+   "heightMm": 15.6,
+   "diagonalMm": 28.21,
+   "photosites": [
+    6240,
+    4160
+   ],
+   "pixelPitchUm": 3.77,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 240,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "FUJIFILM X-H2S Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/x-h2s/specifications/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "X-H2S Firmware update",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support/download/firmware/cameras/x-h2s/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FUJIFILM X-H2S product page",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/products/cameras/x-h2s/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM X-H2S Owner's Manual Specifications",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/x-h2s/technical_notes/spec/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM X-H2S Owner's Manual PDF",
+    "publisher": "Fujifilm",
+    "url": "https://app.fujifilm-dsc.com/en-int/manual/x-h2s/x-h2s_manual_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Fujifilm Announces New FUJIFILM X-H2S",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/news/fujifilm-announces-new-fujifilm-x-h2s/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "X-Trans CMOS technology page",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/global/products/x-trans-cmos/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM X-H2S Movie Setting manual page",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/x-h2s/menu_shooting/movie_setting/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "X-H2S Compatibility Chart",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/support_compatibility/x-h2s",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "FUJIFILM X-H2S Owner's Manual",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en-int/manual/x-h2s/index.html",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "One lens one story #6",
+    "publisher": "Fujifilm",
+    "url": "https://www.fujifilm-x.com/en-us/stories/one-lens-one-story-6/",
+    "accessed": "2026-05-08"
+   },
+   {
+    "title": "Netflix approved-camera list",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "6.2K 3:2",
+    "width": 6240,
+    "height": 4160,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     2754
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "DCI4K 17:9",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1877
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     1877
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD 17:9",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "FHD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed DCI4K 17:9",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed 4K 16:9",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed FHD 17:9",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120,
+     200,
+     240
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "High Speed FHD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / H.264 (mode-dependent)",
+    "bitDepth": 10,
+    "chroma": "4:2:0 / 4:2:2",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     720
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120,
+     200,
+     240
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 6.2K 3:2",
+    "width": 6240,
+    "height": 4160,
+    "areaMm": null,
+    "aspect": "3:2",
+    "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI RAW 4.8K 16:9",
+    "width": 4848,
+    "height": 2728,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/fujifilm_x_h2s",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

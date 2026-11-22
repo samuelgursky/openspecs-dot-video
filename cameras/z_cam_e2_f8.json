@@ -1,0 +1,280 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "z_cam_e2_f8",
+  "manufacturer": "Z CAM",
+  "model": "E2-F8",
+  "name": "Z CAM E2-F8",
+  "type": "digital_cinema",
+  "releaseYear": 2019,
+  "status": "listed_page_live_not_in_current_lineup",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.97,
+   "heightMm": 23.98,
+   "diagonalMm": 43.23,
+   "photosites": [
+    null,
+    null
+   ],
+   "pixelPitchUm": null,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Z CAM E2-F8 Official Specifications",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/products/professional-cameras/e2-f8/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Z CAM E2 Flagship Series User Manual v0.4 / FW0.98",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/wp-content/uploads/2022/01/Z-CAM-E2-Flagship-Series-User-Manual-v0.4-FW0.98.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Z CAM About / History",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/support/about/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Z CAM Documentation",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/documentation/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Z CAM E2 Flagship Series User Manual v0.4 / FW0.98 (2026/07 upload)",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/wp-content/uploads/2026/07/Z-CAM-E2-Flagship-Series-User-Manual-v0.4-FW0.98.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Z CAM Resources - Z CAM E2-F8 tab",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/resources/",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture Requirements",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture Requirements",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture (archive.org 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Z CAM F8_spec.md (imaginevision/Z-Camera-Doc)",
+    "publisher": "GitHub",
+    "url": "https://github.com/imaginevision/Z-Camera-Doc/blob/master/E2/spec/F8_spec.md",
+    "accessed": "2026-09-11"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "8192 x 3456 8K 2.4:1",
+    "width": 8192,
+    "height": 3456,
+    "areaMm": null,
+    "aspect": "2.37:1",
+    "codec": "ProRes / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "7680 x 4320 8K UHD",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "6144 x 3240 6K DCI",
+    "width": 6144,
+    "height": 3240,
+    "areaMm": null,
+    "aspect": "1.90:1",
+    "codec": "ProRes / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5760 x 3240 6K UHD",
+    "width": 5760,
+    "height": 3240,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes / ZRAW / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3392 x 1908 Super16 (16:9)",
+    "width": 3392,
+    "height": 1908,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ProRes / H.265 / H.264",
+    "bitDepth": null,
+    "chroma": null,
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/z_cam_e2_f8",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": false,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

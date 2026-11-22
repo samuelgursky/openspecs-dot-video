@@ -1,0 +1,300 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sigma_fp",
+  "manufacturer": "Sigma",
+  "model": "fp",
+  "name": "SIGMA fp",
+  "type": "mirrorless",
+  "releaseYear": 2019,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 35.9,
+   "heightMm": 23.9,
+   "diagonalMm": 43.13,
+   "photosites": [
+    6072,
+    4056
+   ],
+   "pixelPitchUm": 5.91,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 119.88,
+  "netflixApproved": false,
+  "lastVerified": "2026-05-12",
+  "sources": [
+   {
+    "title": "SIGMA fp Manual FW Ver.5.0 EN",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/support/download/fp_Manual_FW_Ver.5.0_EN.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA fp",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/cameras/fp/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA fp as cinema camera | fp series",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/special/fp-series/cinemacamera/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA fp Firmware Download",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/support/firmware/fp/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA announces the SIGMA fp",
+    "publisher": "Sigma",
+    "url": "https://press.sigmaphoto.com/corporate/07/sigma-announces-the-sigma-fp-the-worlds-smallest-and-lightest-mirrorless-digital-camera-with-a-full-frame-image-sensor/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA fp Japanese Product Page",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/jp/cameras/fp/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Firmware update for the SIGMA fp for Ver.5.02 and fp L for Ver.3.02",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/news/2023/08/03/21333/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA fp / fp L Recommended Media Compatibility Chart",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/cameras/download/fp_recommend_list_en.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "SIGMA fp Day Celebrates Five Years of Full-Frame Freedom",
+    "publisher": "Sigma",
+    "url": "https://press.sigmaphoto.com/corporate/10/fp-day/",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Internal CinemaDNG UHD 4K 8/10/12-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1600,
+     3020
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Internal CinemaDNG FHD 8/10/12-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     410,
+     2540
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     48,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Internal MOV H.264 UHD 4K ALL-I/GOP",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     120,
+     440
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Internal MOV H.264 FHD ALL-I/GOP",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     440
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     48,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI 12-bit RAW",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "RAW",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 24,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     24
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI 4:2:2 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     48,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sigma_fp",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

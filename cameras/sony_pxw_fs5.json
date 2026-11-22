@@ -1,0 +1,544 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_pxw_fs5",
+  "manufacturer": "Sony",
+  "model": "PXW-FS5",
+  "name": "Sony PXW-FS5 Super 35 Handheld Camcorder (original, 2015)",
+  "type": "digital_cinema",
+  "releaseYear": 2015,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Super 35mm",
+   "widthMm": null,
+   "heightMm": null,
+   "diagonalMm": null,
+   "photosites": [
+    4096,
+    2160
+   ],
+   "pixelPitchUm": null,
+   "readout": "rolling"
+  },
+  "slowAndQuick": null,
+  "maxFps": 240,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Sony PXW-FS5/FS5M2/FS5M2K Operating Guide (Sony doc 4-581-849-13; pro.sony PDF, archive.org capture 2025-03-31)",
+    "publisher": "Sony",
+    "url": "http://web.archive.org/web/20250331222930/https://pro.sony/s3/2018/06/15102616/45818491M.pdf",
+    "accessed": "2026-09-22",
+    "archived": true
+   },
+   {
+    "title": "FS5 Workflow - Sony Pro",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/handheld-camcorders/broadcast-pxwfs5-pxwfsk-workflow",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "PXW-FS5 FAQs - Sony Pro",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/handheld-camcorders/broadcast-pxwfs5-faqs",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony announces the new 4K compact Super35 PXW-FS5 professional camcorder",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/presscentre/1237493933101",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "FS5 Handheld Camcorder - 4K HDR - Sony Pro (specifications, DISCONTINUED label)",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/handheld-camcorders/pxw-fs5",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "PXW-FS5/FS5K Firmware update (Ver. 3.00), 4-688-898-11",
+    "publisher": "Sony",
+    "url": "https://support.d-imaging.sony.co.jp/download/HXR/24dapuR4Uj/PXW-FS5_V300_manual.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "PXW-FS5/FS5K Firmware update (Ver. 4.00), 4-694-810-11",
+    "publisher": "Sony",
+    "url": "http://web.archive.org/web/20240610030316/https://www.sony.com/electronics/support/res/manuals/4694/332710cd2090342b34729bc362bff51f/46948101M.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "CBKZ-FS5RIF PXW-FS5 RAW Software Upgrade - Sony Pro",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/software-licences-and-updates/cbkz-fs5rif",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "CBKZ-FS5HFR - Sony Pro",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/software-licences-and-updates/cbkz-fs5hfr",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "CBKZ-SLMP MPEG HD Upgrade License - Sony Pro",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/products/software-licences-and-updates/cbkz-slmp",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Drivers and Software updates for PXW-FS5 | Sony AP",
+    "publisher": "Sony",
+    "url": "https://www.sony-asia.com/electronics/support/professional-camcorders-handheld-camcorders/pxw-fs5/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "XAVC QFHD Long GOP",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC QFHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC HD 1920 Long GOP",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HD",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     25,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC HD 1280 Long GOP",
+    "width": 1280,
+    "height": 720,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HD",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080 PS",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     28,
+     28
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 1080 FX/FH",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "AVCHD 720 FX/FH/HQ",
+    "width": 1280,
+    "height": 720,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     9,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External 12-bit linear RAW output (CBKZ-FS5RIF)",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Sony RAW (12-bit linear)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-FS5RIF"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External 12-bit linear RAW output, 2K (CBKZ-FS5RIF)",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Sony RAW (12-bit linear)",
+    "bitDepth": 12,
+    "chroma": "RAW",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-FS5RIF"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120,
+     200,
+     240
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC HD High Frame Rate 120/100 fps (CBKZ-FS5HFR)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HD",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     25,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-FS5HFR"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD422 1920x1080 (CBKZ-SLMP)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD422",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-SLMP"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD422 1280x720 (CBKZ-SLMP)",
+    "width": 1280,
+    "height": 720,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD422",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-SLMP"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD420 HQ 1920x1080 (CBKZ-SLMP)",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD420",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-SLMP"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD420 HQ 1440x1080 (CBKZ-SLMP)",
+    "width": 1440,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD420",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-SLMP"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "MPEG HD420 HQ 1280x720 (CBKZ-SLMP)",
+    "width": 1280,
+    "height": 720,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG HD420",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "CBKZ-SLMP"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_pxw_fs5",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": true,
+   "genlock": false,
+   "clockDrift": null
+  }
+ }
+}

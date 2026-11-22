@@ -1,0 +1,332 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "blackmagic_cinema_camera_2_5k",
+  "manufacturer": "Blackmagic Design",
+  "model": "Cinema Camera",
+  "name": "Blackmagic Cinema Camera (2.5K)",
+  "type": "digital_cinema",
+  "releaseYear": 2012,
+  "status": "discontinued",
+  "sensor": {
+   "format": "2.5K",
+   "widthMm": 15.81,
+   "heightMm": 8.88,
+   "diagonalMm": 18.13,
+   "photosites": [
+    2432,
+    1366
+   ],
+   "pixelPitchUm": 6.5,
+   "readout": "rolling"
+  },
+  "slowAndQuick": null,
+  "maxFps": 30,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Blackmagic Cinema Camera (archived July 2012 product page)",
+    "publisher": "Blackmagic Design",
+    "url": "https://web.archive.org/web/20120719204042/http://www.blackmagicdesign.com/products/blackmagiccinemacamera",
+    "accessed": "2026-07-13",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Cinema Camera - Tech Specs (archived October 2013)",
+    "publisher": "Blackmagic Design",
+    "url": "https://web.archive.org/web/20131001000000/http://www.blackmagicdesign.com/products/blackmagiccinemacamera/techspecs",
+    "accessed": "2026-07-13",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Cinema Camera - Design (archived October 2013)",
+    "publisher": "Blackmagic Design",
+    "url": "https://web.archive.org/web/20131001000000/http://www.blackmagicdesign.com/products/blackmagiccinemacamera/design",
+    "accessed": "2026-07-13",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Design: Cinema Cameras Tech Specs (archived April 2016; EF, MFT and PL columns)",
+    "publisher": "Blackmagic Design",
+    "url": "http://web.archive.org/web/20160419090544/https://www.blackmagicdesign.com/products/cinemacameras/techspecs/W-CIN-01",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Cinema Camera - Tech Specs (archived October 2013)",
+    "publisher": "Blackmagic Design",
+    "url": "https://web.archive.org/web/20131005083857/http://www.blackmagicdesign.com/products/blackmagiccinemacamera/techspecs",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Cameras Installation and Operation Manual, July 2013 (archived)",
+    "publisher": "Blackmagic Design",
+    "url": "http://web.archive.org/web/20131004091321/http://www.blackmagicdesign.com/media/5813056/Blackmagic_Camera_Manual_July_2013.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Design Announces Blackmagic Cinema Camera (16 Apr 2012)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20120416-08",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic Design Announces Blackmagic Cinema Camera with Passive Micro Four Thirds (7 Sep 2012)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20120907-01",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic Design announces PL lens mount models of Blackmagic Production Camera 4K and Blackmagic Cinema Camera (12 Sep 2014)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20140912-06",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic Design Announces New Apple ProRes formats for all Blackmagic Design Cameras (17 Jul 2014)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20140717-01",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic support downloads feed + per-release readmes",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/api/support/us/downloads.json",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "What SSDs should I use with the Blackmagic Cinema Camera?",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/support/faq/31557",
+    "accessed": "2026-09-11"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "2.5K RAW",
+    "width": 2432,
+    "height": 1366,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG RAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD ProRes 422 HQ",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD DNxHD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Avid DNxHD",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     220
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD ProRes 422",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     147.2
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD ProRes 422 LT",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     102
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD ProRes 422 Proxy",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 Proxy",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     44.8
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2.5K RAW lossless compressed",
+    "width": 2400,
+    "height": 1350,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG RAW lossless compressed",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     null,
+     840
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/blackmagic_cinema_camera_2_5k",
+  "timecode": null
+ }
+}

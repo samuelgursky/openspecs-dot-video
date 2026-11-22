@@ -1,0 +1,209 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "panasonic_lumix_s1r",
+  "manufacturer": "Panasonic",
+  "model": "LUMIX S1R (DC-S1R)",
+  "name": "Panasonic LUMIX S1R (DC-S1R)",
+  "type": "mirrorless",
+  "releaseYear": 2019,
+  "status": "discontinued",
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 36,
+   "heightMm": 24,
+   "diagonalMm": 43.27,
+   "photosites": [
+    8368,
+    5584
+   ],
+   "pixelPitchUm": 4.3,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 59.94,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-10",
+  "sources": [
+   {
+    "title": "Panasonic DC-S1R Owner's Manual / Operating Instructions DVQP1845ZG (Americas, firmware Ver.1.9 edition)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1R/P_PP/DC-S1R_DVQP1845ZG_full_web_eng.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic DC-S1R Operating Instructions DVQP1848ZG (Europe, 50 Hz edition)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1R/E_/DC-S1R_DVQP1848ZG_full_web_eng.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Global - Update Contents for DC-S1R",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/ff/dl/s1r.html",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Global - Download - Camera body (Full-frame)",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/index4.html",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Global - Download - Others (DMW-SFU3A / DMW-SFU2 / DMW-SFU1 compatible models, LUT)",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/index3.html",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Japan - DC-S1R 仕様・詳細情報",
+    "publisher": "Panasonic",
+    "url": "https://panasonic.jp/dc/p-db/DC-S1R_spec.html",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic Japan - DC-S1R 概要 (product page)",
+    "publisher": "Panasonic",
+    "url": "https://panasonic.jp/dc/p-db/DC-S1R.html",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic North America - Features and Specifications - LUMIX S series DC-S1R",
+    "publisher": "Panasonic",
+    "url": "https://help.na.panasonic.com/answers/features-and-specifications-lumix-s-series-model-dc-s1r/",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic US store - LUMIX S1R Full Frame Mirrorless Camera Body (DC-S1RBODY)",
+    "publisher": "Panasonic",
+    "url": "https://shop.panasonic.com/products/s1r-full-frame-mirrorless-camera-body",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic North America - LUMIX S1R and S1 launch release (2019-02-01)",
+    "publisher": "Panasonic",
+    "url": "https://na.panasonic.com/news/panasonic-launches-new-lumix-s-series-full-frame-mirrorless-cameras-lumix-s1r-and-lumix-s1",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Panasonic North America - Firmware Update Programs for the LUMIX S1H, S1R, S1, S5 and G100 (Ver.1.6)",
+    "publisher": "Panasonic",
+    "url": "https://na.panasonic.com/news/panasonic-announces-firmware-update-programs-for-the-lumix-s1h-s1r-s1-s5-and-lumix-g100-and-further-upgrades-for-the-lumix-s1-with-a-future-firmware-update",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Netflix Partner Help - Cameras, Image Capture Requirements and Best Practices (archive.org snapshot 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-10",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Base internal MP4 / AVCHD recording family (launch)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/MPEG-4 AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Firmware Ver.1.6 5K MOV recording family",
+    "width": 4992,
+    "height": 3744,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HDMI video output family",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI output",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/panasonic_lumix_s1r",
+  "timecode": {
+   "tcIn": false,
+   "tcOut": false,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

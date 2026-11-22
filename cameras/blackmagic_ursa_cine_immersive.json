@@ -1,0 +1,153 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "blackmagic_ursa_cine_immersive",
+  "manufacturer": "Blackmagic Design",
+  "model": "URSA Cine Immersive",
+  "name": "Blackmagic URSA Cine Immersive",
+  "type": "immersive_stereoscopic",
+  "releaseYear": 2024,
+  "status": "current",
+  "sensor": {
+   "format": "Custom Immersive / Apple Immersive Video",
+   "widthMm": 23.66,
+   "heightMm": 20.88,
+   "diagonalMm": 31.56,
+   "photosites": [
+    8160,
+    7200
+   ],
+   "pixelPitchUm": 2.9,
+   "readout": "source_unpublished"
+  },
+  "slowAndQuick": null,
+  "maxFps": 90,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "Blackmagic URSA Cine Immersive - Tech Specs | Blackmagic Design",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicursacineimmersive/techspecs",
+    "accessed": "2026-05-01"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive Camera Guide, October 2025 edition (re-fetched 2026-07-06; earlier audit used the August 2025 edition)",
+    "publisher": "Blackmagic Design",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicURSACineImmersiveGuide.pdf?_v=1754550010000",
+    "accessed": "2026-07-06"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive | Blackmagic Design",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicursacineimmersive",
+    "accessed": "2026-05-01"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive Camera Guide, October 2025 (re-fetched 2026-09-11, 50.8 MB)",
+    "publisher": "Blackmagic Design",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicURSACineImmersiveGuide.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive physical specifications image",
+    "publisher": "Blackmagic Design",
+    "url": "https://images.blackmagicdesign.com/images/products/blackmagicursacine/techspecs/physical-specifications/blackmagic-ursa-cine-immersive-imperial.jpg?_v=1755057407",
+    "accessed": "2026-05-01"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive tech specs (product code W-URSA-65 per Blackmagic nav.json; the family page also serves W-URSA-71/75/76 blocks - only the W-URSA-65 block was read)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicursacineimmersive/techspecs/W-URSA-65",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic Design Announces the World's First Commercial Camera System and Editing Software for Apple Immersive Video on Apple Vision Pro (Cupertino, June 10th, 2024)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20240611-02",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive is Available to Pre-Order from Blackmagic Design (Fremont, December 17, 2024)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20241217-01",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "New Blackmagic URSA Cine Immersive 100G (14 April 2026) - status corroboration only",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/media/release/20260414-04",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Netflix approved-camera list (archive.org 2026-08-09)",
+    "publisher": "Netflix",
+    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-11",
+    "archived": true
+   },
+   {
+    "title": "Blackmagic Design Announces the World's First Commercial Camera System and Editing Software for Apple Immersive Video on Apple Vision Pro",
+    "publisher": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20240611360992/en/Blackmagic-Design-Announces-the-Worlds-First-Commercial-Camera-System-and-Editing-Software-for-Apple-Immersive-Video-on-Apple-Vision-Pro",
+    "accessed": "2026-05-01"
+   },
+   {
+    "title": "Blackmagic URSA Cine Immersive is Available to Pre-Order from Blackmagic Design",
+    "publisher": "Business Wire",
+    "url": "https://www.businesswire.com/news/home/20241216360826/en/Blackmagic-URSA-Cine-Immersive-is-Available-to-Pre-Order-from-Blackmagic-Design",
+    "accessed": "2026-05-01"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "8K x 7K Stereo Immersive",
+    "width": 8160,
+    "height": 7200,
+    "areaMm": null,
+    "aspect": "1.13:1 per eye",
+    "codec": "Blackmagic RAW Immersive",
+    "bitDepth": null,
+    "chroma": "RAW",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60,
+     90
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/blackmagic_ursa_cine_immersive",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": false,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

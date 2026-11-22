@@ -1,0 +1,1230 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "arri_amira",
+  "manufacturer": "ARRI",
+  "model": "AMIRA",
+  "name": "ARRI AMIRA",
+  "type": "digital_cinema",
+  "releaseYear": 2013,
+  "status": "current",
+  "sensor": {
+   "format": "Super 35",
+   "widthMm": 26.4,
+   "heightMm": 14.85,
+   "diagonalMm": 30.29,
+   "photosites": [
+    3200,
+    1800
+   ],
+   "pixelPitchUm": 8.25,
+   "readout": "electronic rolling shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 200,
+  "netflixApproved": false,
+  "lastVerified": "2026-09-11",
+  "sources": [
+   {
+    "title": "AMIRA | Camera Systems | ARRI",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/camera-systems/cameras/amira",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "ARRI ALEV sensors",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/arri-camera-technology/alev-sensors",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "ARRI News IBC Issue 2013",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/32362/11c9140cf34a14cde15c34d2e16ff412/2013-9-arri-news-english-data.pdf",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "AMIRA Live / AMIRA SUP 6.1.2",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/software-and-firmware-updates-for-cameras/amira-sup-overview",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "AMIRA SUP 6.1.2 Release Notes",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/263070/11a24232aa404c155fcfd7c228b95e96/amira-sup-6-1-2-release-notes-data.pdf",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "Overview of all current Software Update Packages",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "CFast 2.0 cards",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/camera-systems/camera-components/recording-media/cfast-2-0-cards",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "ARRIRAW FAQ",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/learn-help-camera-system/pre-postproduction/file-formats-data-handling/arriraw-faq",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
+    "accessed": "2026-09-22"
+   },
+   {
+    "title": "Cameras & Image Capture: Requirements and Best Practices",
+    "publisher": "Netflix",
+    "url": "https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-04-30"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "HD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     92,
+     767
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     198,
+     1652
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     297,
+     2477
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     225,
+     1879
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.2K Native",
+    "width": 3200,
+    "height": 1800,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     551,
+     1376
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key",
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     793,
+     1982
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key",
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 16 HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     132,
+     1101
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "16:9 2.8K ARRIRAW",
+    "width": 2880,
+    "height": 1620,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "AMIRA ARRIRAW License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     132,
+     1101
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     446,
+     2230
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 16 HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     92,
+     767
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 16 HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 HQ",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     198,
+     1652
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Advanced License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 16 HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     297,
+     2477
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 16 HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     446,
+     2230
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     105,
+     872
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     150,
+     1253
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 200,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     338,
+     2819
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120,
+     150,
+     180,
+     200
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     507,
+     2537
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60,
+     72,
+     90,
+     96,
+     100,
+     120
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.2K Native",
+    "width": 3200,
+    "height": 1800,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     256,
+     639
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.2K Native",
+    "width": 3200,
+    "height": 1800,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     367,
+     918
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.2K Native",
+    "width": 3200,
+    "height": 1800,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     826,
+     2064
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key",
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.2K Native",
+    "width": 3200,
+    "height": 1800,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1239,
+     1548
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key",
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     368,
+     920
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     529,
+     1321
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1189,
+     2973
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key",
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 4444 XQ",
+    "bitDepth": 12,
+    "chroma": "4:4:4",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1784,
+     2230
+    ],
+    "mbpsScalesWithFps": true,
+    "licensed": true,
+    "licenses": [
+     "AMIRA 4K UHD License Key",
+     "AMIRA Premium License Key"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HD 16:9",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "MPEG-2 HD 422",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/arri_amira",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}

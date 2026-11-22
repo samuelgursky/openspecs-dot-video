@@ -1,0 +1,238 @@
+{
+ "name": "OpenSpecs camera dataset",
+ "format": 1,
+ "release": "2026-11-20-7575a7ab",
+ "exportedAt": "2026-11-20",
+ "sourceCommit": "7575a7ab",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "arri_alexa_265",
+  "manufacturer": "ARRI",
+  "model": "ALEXA 265",
+  "name": "ARRI ALEXA 265",
+  "type": "digital_cinema",
+  "releaseYear": 2024,
+  "status": "current (rental-only ARRI Rental / ARRI 65 mm camera system)",
+  "sensor": {
+   "format": "65 mm",
+   "widthMm": 54.12,
+   "heightMm": 25.58,
+   "diagonalMm": 59.86,
+   "photosites": [
+    6560,
+    3100
+   ],
+   "pixelPitchUm": 8.25,
+   "readout": "Rolling Shutter"
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": true,
+  "lastVerified": "2026-09-09",
+  "sources": [
+   {
+    "title": "ARRI announces the small and lightweight ALEXA 265 camera, revolutionizing 65 mm cinematography (2024-12-05)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/company/press/press-releases-2024/arri-announces-the-small-and-lightweight-alexa-265-camera-revolutionizing-65-mm-cinematography",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ARRI ALEXA 265 (arri.com Cine Cameras) technical data",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/cine-systems/cine-cameras/alexa-265",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ARRI Formats and Resolutions Overview V6.3 (2026-07-15), ALEXA 265 table",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/405022/a7f09a1b2b341f7231be2503b9660c84/2026-07-arri-formatsandresolutionsoverview-v6-3-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ARRI ALEV Sensors (Dual Gain Architecture; ALEV 3 A3X 6560x3100)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/arri-camera-technology/alev-sensors",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 265 SUP 6.1.1 (August 10, 2026)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/alexa-265-sup-6-2-0",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 265 Software Update Package 6.1.1 Release Note (10 August 2026, K11801)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/408648/46cc5378a26c55428fa66dc477b65475/alexa-265-sup-6-1-1-release-notes-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 265 SUP Archive (SUP 6.1.0, 6.0.0, 5.2.2, 5.2.0)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/technical-service/firmware/overview-of-all-current-software-update-packages/alexa-265-sup-6-2-0/alexa-265-sup-archive",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 35 & 265 SUP 6.1.0 Release Note (07 July 2026)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/406960/b5bd5855b304302cd85940ef322e5d61/alexa-265-sup-6-1-0-release-notes-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 35 / 35 Xtreme / 35 Live / 265 SUP 6.0.0 Release Note (10 April 2026)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/403604/bfae6c483051f6e8320e4ce875b95b3c/alexa-35-sup-6-0-0-release-notes-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 265 SUP 5.2.2 Release Note (05 March 2026)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/402904/e844d3c945a1848f6a0e6ffc18bded28/alexa-35-sup-5-2-2-release-notes-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "ALEXA 35 and ALEXA 265 SUP 5.2.0 Release Note (10 November 2025)",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/401816/e87914fb209548bba4b722700ab2f68d/alexa-35-sup-5-2-0-release-notes-1-data.pdf",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices (Wayback capture 2026-08-09; live URL https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices now redirects to studiopartner.netflix.net)",
+    "publisher": "Netflix",
+    "url": "https://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
+    "accessed": "2026-09-09",
+    "archived": true
+   }
+  ],
+  "modes": [
+   {
+    "mode": "6.5K 2.12:1 Open Gate",
+    "width": 6560,
+    "height": 3100,
+    "areaMm": [
+     54.12,
+     25.58
+    ],
+    "aspect": "2.12:1",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     5856,
+     14640
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5.1K 1.65:1",
+    "width": 5120,
+    "height": 3100,
+    "areaMm": [
+     42.24,
+     25.58
+    ],
+    "aspect": "1.65:1",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     4570,
+     11424
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4.5K LF 3:2",
+    "width": 4448,
+    "height": 3096,
+    "areaMm": [
+     36.7,
+     25.54
+    ],
+    "aspect": "3:2",
+    "codec": "ARRIRAW",
+    "bitDepth": 12,
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     4013,
+     10032
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     0.75,
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     48,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/arri_alexa_265",
+  "timecode": {
+   "tcIn": true,
+   "tcOut": true,
+   "genlock": true,
+   "clockDrift": null
+  }
+ }
+}
