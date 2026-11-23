@@ -1,12 +1,12 @@
 # Fields
 
-Format 1. Units are in the field names or listed here. `null` always means "the maker doesn't publish it" or "not recorded", never zero.
+Format 1. Units are in the field names or listed here. `null` always means "the manufacturer doesn't publish it" or "not recorded", never zero.
 
 ## Header (every file)
 
 | Field | Type | Meaning |
 |---|---|---|
-| `name` | string | `"OpenSpecs camera dataset"` |
+| `name` | string | `"OpenSpecs.Video camera dataset"` |
 | `format` | integer | Bumped only when a field is renamed or removed. |
 | `release` | string | `<exportedAt>-<sourceCommit>`, the release id. |
 | `exportedAt` | date | Day the data was exported (YYYY-MM-DD). |
@@ -26,11 +26,11 @@ Format 1. Units are in the field names or listed here. `null` always means "the 
 | `status` | string \| null | Product status, free text as recorded ("current", "discontinued", "production ended (Canon Japan)"). Wording varies between cameras; match on keywords, not exact values. |
 | `sensor` | object | See below. |
 | `maxFps` | number \| null | The highest `maxFps` across the camera's modes. |
-| `slowAndQuick` | array \| null | Slow & Quick formats recorded outside the mode list (Sony): `codec`, `resolution`, `range` (maker's wording), `note`. |
+| `slowAndQuick` | array \| null | Slow & Quick formats recorded outside the mode list (Sony): `codec`, `resolution`, `range` (manufacturer's wording), `note`. |
 | `netflixApproved` | boolean \| null | On Netflix's approved camera list when last checked. |
 | `lastVerified` | date \| null | Last time the record was checked against its sources. |
-| `sources` | array | Maker documents first, then Netflix, then other primary sources; at most 12. Each: `title`, `publisher`, `url`, `accessed` (date \| null), `archived` (true when `url` is an archive.org copy). |
-| `timecode` | object \| null | `tcIn`, `tcOut`, `genlock` (boolean \| null), `clockDrift` (maker's figure as worded, string \| null). Null when not recorded. |
+| `sources` | array | Manufacturer documents first, then Netflix, then other primary sources; at most 12. Each: `title`, `publisher`, `url`, `accessed` (date \| null), `archived` (true when `url` is an archive.org copy). |
+| `timecode` | object \| null | `tcIn`, `tcOut`, `genlock` (boolean \| null), `clockDrift` (manufacturer's figure as worded, string \| null). Null when not recorded. |
 | `url` | string | The camera's page on openspecs.video. |
 | `modes` | array | Recording modes, see below. |
 
@@ -38,15 +38,15 @@ Format 1. Units are in the field names or listed here. `null` always means "the 
 
 | Field | Type | Meaning |
 |---|---|---|
-| `format` | string \| null | The maker's format name ("Full Frame", "Super 35"). |
+| `format` | string \| null | The manufacturer's format name ("Full Frame", "Super 35"). |
 | `widthMm`, `heightMm`, `diagonalMm` | number \| null | Sensor dimensions in mm. |
 | `photosites` | [width, height] \| null | Photosite count in pixels; either side may be null. |
 | `pixelPitchUm` | number \| null | Photosite pitch in µm. |
-| `readout` | string \| null | Shutter readout, free text as recorded ("rolling shutter", "Global Shutter", or a note that the maker doesn't publish it). Wording varies between cameras; match on keywords, not exact values. |
+| `readout` | string \| null | Shutter readout, free text as recorded ("rolling shutter", "Global Shutter", or a note that the manufacturer doesn't publish it). Wording varies between cameras; match on keywords, not exact values. |
 
 ### `modes[]`
 
-One entry per recording mode, as the maker lists it.
+One entry per recording mode, as the manufacturer lists it.
 
 | Field | Type | Meaning |
 |---|---|---|
@@ -63,8 +63,8 @@ One entry per recording mode, as the maker lists it.
 | `slowQuick` | boolean | A Slow & Quick row (Panasonic "S&Q"): its listed rates are capture rates, so `rates` is null. |
 | `sqMaxFps` | number \| null | Top rate of the mode's own Slow & Quick block (Sony). |
 | `rates` | number[] \| null | Selectable project/base frame rates, ascending. |
-| `mbps` | [min, max] \| null | Lowest and highest data rate in Mb/s the maker lists for the mode across quality settings and frame rates. **Not** the rate at any one frame rate. |
-| `mbpsByFps` | object \| null | Data rate in Mb/s keyed by frame rate (`"23.976"`, `"24"`; Canon writes `"23.98"`). A value is an array when the maker offers several bit rates at one frame rate. A key can be a slash list (`"29.97/25/24/23.98"`) that shares one rate. |
+| `mbps` | [min, max] \| null | Lowest and highest data rate in Mb/s the manufacturer lists for the mode across quality settings and frame rates. **Not** the rate at any one frame rate. |
+| `mbpsByFps` | object \| null | Data rate in Mb/s keyed by frame rate (`"23.976"`, `"24"`; Canon writes `"23.98"`). A value is an array when the manufacturer offers several bit rates at one frame rate. A key can be a slash list (`"29.97/25/24/23.98"`) that shares one rate. |
 | `mbpsScalesWithFps` | boolean \| null | The data rate scales with frame rate. |
 | `licensed` | boolean | The mode needs a licence or upgrade at its base rates. |
 | `licenses` | string[] \| null | The licences it always needs. |

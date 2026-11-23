@@ -1,5 +1,5 @@
 name: Spec correction
-description: A figure on OpenSpecs is wrong, and a maker document says otherwise.
+description: A figure on OpenSpecs.Video is wrong, and a manufacturer document says otherwise.
 title: "Correction: <camera> <field>"
 labels: [correction]
 body:
@@ -30,7 +30,7 @@ body:
   - type: textarea
     id: source
     attributes:
-      label: Maker source
+      label: Manufacturer source
       description: Link to the manufacturer's manual, firmware notes or spec page, with the page number. Retailers, reviews and forums can't be used.
     validations:
       required: true
