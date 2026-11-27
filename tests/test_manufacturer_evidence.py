@@ -54,6 +54,15 @@ class EvidenceTests(unittest.TestCase):
         ):
             self.assertFalse(qc.official("ARRI", bad), bad)
         self.assertFalse(qc.official("Canon", "https://s7d1.scene7.com/is/content/other/Fake.pdf"))
+        self.assertFalse(
+            qc.official("Canon", "https://s7d1.scene7.com/is/content/canon/%2e%2e/dealer/Fake.pdf")
+        )
+        self.assertTrue(
+            qc.official(
+                "Z CAM", "https://github.com/imaginevision/Z-Camera-Doc/blob/master/E2/spec/E2_spec.md"
+            )
+        )
+        self.assertFalse(qc.official("Z CAM", "https://github.com/imaginevision/Z-Camera-Doc/issues/80"))
 
     def test_false_stale_or_ambiguous_evidence_rejected(self):
         for doc, cam in (

@@ -11,7 +11,7 @@ import sys
 import tarfile
 from collections import Counter, defaultdict
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 # First releases covered by change control. Full-history checkouts are required.
 START = {
@@ -35,7 +35,10 @@ DOMAINS = {
     "Z CAM": "z-cam.com",
 }
 # Shared providers require the manufacturer's own tenant, never an entire CDN domain.
-TENANTS = {"Canon": [("s7d1.scene7.com", "/is/content/canon/")], "Z CAM": [("github.com", "/Z-CAM/")]}
+TENANTS = {
+    "Canon": [("s7d1.scene7.com", "/is/content/canon/")],
+    "Z CAM": [("github.com", "/imaginevision/Z-Camera-Doc/blob/")],
+}
 # Exclude research bookkeeping and third-party approval judgements, not unknown future specification fields.
 CAMERA_METADATA = {
     "camera_id",
@@ -90,7 +93,7 @@ def official(maker, url):
             return bool(
                 match and urlsplit(match[1]).hostname != "web.archive.org" and official(maker, match[1])
             )
-        if not u.path.strip("/"):
+        if not u.path.strip("/") or any(part in (".", "..") for part in unquote(u.path).split("/")):
             return False
         host = u.hostname.lower()
         return any(
@@ -215,7 +218,7 @@ def delta(before, after, layout):
 
 
 def git(root, *args):
-    cmd = subprocess.run(["git", "-C", str(root), *args], capture_output=True)
+    cmd = subprocess.run(["git", "-C", str(root), *args], check=False, capture_output=True)
     if cmd.returncode:
         raise ValueError(cmd.stderr.decode().strip() or f"git {args[0]} failed")
     return cmd.stdout
