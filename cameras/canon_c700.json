@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -373,6 +373,7 @@
   "modes": [
    {
     "mode": "4.5K RAW to Codex CDX-36150, high frame rate",
+    "container": "RMF",
     "width": 4512,
     "height": 2376,
     "areaMm": null,
@@ -404,6 +405,7 @@
    },
    {
     "mode": "4K RAW to Codex CDX-36150, high frame rate",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -434,6 +436,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Intra YCbCr 4:2:2 (4K DCI / UHD)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -466,6 +469,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Intra RGB 4:4:4 12-bit (2K DCI / HD)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -498,6 +502,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Long GOP YCbCr 4:2:2 (2K DCI / HD, progressive)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -530,6 +535,7 @@
    },
    {
     "mode": "Internal CFast Apple ProRes 4444 12-bit (2K DCI / HD)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -559,6 +565,7 @@
    },
    {
     "mode": "Internal CFast Apple ProRes 422 HQ 10-bit (4K DCI / UHD)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -586,6 +593,7 @@
    },
    {
     "mode": "Internal CFast Apple ProRes 422 10-bit (Super 16mm cropped, slow & fast motion)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -615,6 +623,7 @@
    },
    {
     "mode": "SD card XF-AVC Proxy Long GOP",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -647,6 +656,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Intra YCbCr 4:2:2 (2K DCI / HD, Super 35mm)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -679,6 +689,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Intra YCbCr 4:2:2 (2K DCI / HD, Super 16mm cropped, to 240 fps)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -711,6 +722,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Intra RGB 4:4:4 10-bit (2K DCI / HD)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -743,6 +755,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Long GOP YCbCr 4:2:2 (1920x1080 interlaced)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -771,6 +784,7 @@
    },
    {
     "mode": "Internal CFast Apple ProRes 422 HQ 10-bit (2K DCI / HD)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -800,6 +814,7 @@
    },
    {
     "mode": "SD card XF-AVC Proxy Long GOP (1920x1080 interlaced)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -828,6 +843,7 @@
    },
    {
     "mode": "4.5K Cinescope RAW to Codex CDX-36150",
+    "container": "RMF",
     "width": 4512,
     "height": 1920,
     "areaMm": null,
@@ -859,6 +875,7 @@
    },
    {
     "mode": "2K Crop RAW to Codex CDX-36150 (Super 16mm cropped, to 240 fps)",
+    "container": "RMF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -890,6 +907,7 @@
    },
    {
     "mode": "Apple ProRes 422 HQ 10-bit to Codex CDX-36150 (4K DCI / UHD)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -920,6 +938,7 @@
    },
    {
     "mode": "Apple ProRes 4444 XQ 12-bit to Codex CDX-36150 (2K DCI / HD)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -950,6 +969,7 @@
    },
    {
     "mode": "Apple ProRes 4444 12-bit to Codex CDX-36150 (2K DCI / HD)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -980,6 +1000,7 @@
    },
    {
     "mode": "Apple ProRes 422 HQ 10-bit to Codex CDX-36150 (2K DCI / HD, Super 35mm, to 120 fps)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1010,6 +1031,7 @@
    },
    {
     "mode": "Apple ProRes 422 HQ 10-bit to Codex CDX-36150 (2K DCI / HD, Super 16mm cropped, to 240 fps)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1040,6 +1062,7 @@
    },
    {
     "mode": "4.5K RAW to Codex CDX-36150, high frame rate — 12-bit",
+    "container": "RMF",
     "width": 4512,
     "height": 2376,
     "areaMm": null,
@@ -1071,6 +1094,7 @@
    },
    {
     "mode": "4K RAW to Codex CDX-36150, high frame rate — 12-bit",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1101,6 +1125,7 @@
    },
    {
     "mode": "4.5K Cinescope RAW to Codex CDX-36150 — 12-bit",
+    "container": "RMF",
     "width": 4512,
     "height": 1920,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -362,6 +362,7 @@
   "modes": [
    {
     "mode": "S35 4K 17:9 XAVC-I (CBKZ-55FX 4K license)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -397,6 +398,7 @@
    },
    {
     "mode": "S35 QFHD 16:9 XAVC-I (CBKZ-55FX 4K license)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -431,6 +433,7 @@
    },
    {
     "mode": "S35 2K 17:9 XAVC-I",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -464,6 +467,7 @@
    },
    {
     "mode": "S35 HD 16:9 XAVC-I",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -492,6 +496,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG HD422 Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -521,6 +526,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG HD422 Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -549,6 +555,7 @@
    },
    {
     "mode": "S35 HD 16:9 SR-SStP SR-SQ 444",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -577,6 +584,7 @@
    },
    {
     "mode": "S35 HD 16:9 SR-SStP SR-SQ 422 Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -605,6 +613,7 @@
    },
    {
     "mode": "S35 HD 16:9 SR-SStP SR-Lite 422",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -633,6 +642,7 @@
    },
    {
     "mode": "S35 HD 16:9 Apple ProRes 422 HQ Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -671,6 +681,7 @@
    },
    {
     "mode": "S35 HD 16:9 Apple ProRes 422 HQ Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -702,6 +713,7 @@
    },
    {
     "mode": "S35 HD 16:9 Apple ProRes 422 Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -740,6 +752,7 @@
    },
    {
     "mode": "S35 HD 16:9 Apple ProRes 422 Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -771,6 +784,7 @@
    },
    {
     "mode": "S35 HD 16:9 Avid DNxHD 220x Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -807,6 +821,7 @@
    },
    {
     "mode": "S35 HD 16:9 Avid DNxHD 220x Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -838,6 +853,7 @@
    },
    {
     "mode": "S35 HD 16:9 Avid DNxHD 145 Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -874,6 +890,7 @@
    },
    {
     "mode": "S35 HD 16:9 Avid DNxHD 145 Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -905,6 +922,7 @@
    },
    {
     "mode": "S35 4K 17:9 16-bit RAW (AXS-R5/R7)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -934,6 +952,7 @@
    },
    {
     "mode": "S35 2K 17:9 16-bit RAW (AXS-R5/R7)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -965,6 +984,7 @@
    },
    {
     "mode": "S35 4K XAVC-I Class480 (CBKZ-55FX 4K license)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -998,6 +1018,7 @@
    },
    {
     "mode": "S35 QFHD XAVC-I Class480 (CBKZ-55FX 4K license)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1030,6 +1051,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG HD422 1280x720 Progressive",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1059,6 +1081,7 @@
    },
    {
     "mode": "S35 HD 16:9 Apple ProRes 4444 (RGB main operation)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1097,6 +1120,7 @@
    },
    {
     "mode": "S35 HD 16:9 XAVC-L 50 Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1125,6 +1149,7 @@
    },
    {
     "mode": "S35 HD 16:9 XAVC-L 50 Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1153,6 +1178,7 @@
    },
    {
     "mode": "S35 HD 16:9 XAVC-L 35 Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1181,6 +1207,7 @@
    },
    {
     "mode": "S35 HD 16:9 XAVC-L 35 Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1209,6 +1236,7 @@
    },
    {
     "mode": "S35 HD 16:9 XAVC-L 25 Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1237,6 +1265,7 @@
    },
    {
     "mode": "S35 4K 17:9 X-OCN ST (AXS-R7)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1267,6 +1296,7 @@
    },
    {
     "mode": "S35 4K 17:9 X-OCN LT (AXS-R7)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,

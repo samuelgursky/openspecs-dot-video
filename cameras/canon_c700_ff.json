@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -385,6 +385,7 @@
   "modes": [
    {
     "mode": "Full Frame 5.9K Canon RAW to Codex CDX-36150, high frame rate",
+    "container": "RMF",
     "width": 5952,
     "height": 3140,
     "areaMm": [
@@ -413,6 +414,7 @@
    },
    {
     "mode": "Full Frame 2.35:1 Canon RAW to Codex CDX-36150, high frame rate",
+    "container": "RMF",
     "width": 5952,
     "height": 2532,
     "areaMm": null,
@@ -438,6 +440,7 @@
    },
    {
     "mode": "Full Frame 5.9K Canon RAW to Codex CDX-36150",
+    "container": "RMF",
     "width": 5952,
     "height": 3140,
     "areaMm": [
@@ -469,6 +472,7 @@
    },
    {
     "mode": "Full Frame 2.35:1 Canon RAW to Codex CDX-36150",
+    "container": "RMF",
     "width": 5952,
     "height": 2532,
     "areaMm": null,
@@ -497,6 +501,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K DCI Canon RAW to Codex CDX-36150",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -527,6 +532,7 @@
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI Canon RAW to Codex CDX-36150",
+    "container": "RMF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -557,6 +563,7 @@
    },
    {
     "mode": "4K DCI Canon RAW via external recorder over SDI",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -586,6 +593,7 @@
    },
    {
     "mode": "4K DCI XF-AVC Intra YCC422 10-bit to CFast",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -618,6 +626,7 @@
    },
    {
     "mode": "UHD XF-AVC Intra YCC422 10-bit to CFast",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -653,6 +662,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra YCC422 10-bit to CFast",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -685,6 +695,7 @@
    },
    {
     "mode": "FHD XF-AVC Intra YCC422 10-bit to CFast",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -720,6 +731,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra RGB444 12-bit to CFast",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -752,6 +764,7 @@
    },
    {
     "mode": "FHD XF-AVC Intra RGB444 12-bit to CFast",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -787,6 +800,7 @@
    },
    {
     "mode": "2K/FHD XF-AVC Long GOP 50 Mbps to CFast",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -819,6 +833,7 @@
    },
    {
     "mode": "4K DCI ProRes 422 HQ to CFast",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -846,6 +861,7 @@
    },
    {
     "mode": "UHD ProRes 422 HQ to CFast",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -876,6 +892,7 @@
    },
    {
     "mode": "2K DCI ProRes 422 HQ to CFast",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -905,6 +922,7 @@
    },
    {
     "mode": "2K DCI ProRes 4444 to CFast",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -934,6 +952,7 @@
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI ProRes 422 HQ / ProRes 422 to CFast",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -963,6 +982,7 @@
    },
    {
     "mode": "4K DCI ProRes 422 HQ to Codex CDX-36150",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -992,6 +1012,7 @@
    },
    {
     "mode": "UHD ProRes 422 HQ to Codex CDX-36150",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1024,6 +1045,7 @@
    },
    {
     "mode": "2K DCI ProRes 4444 XQ to Codex CDX-36150",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1053,6 +1075,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 2K DCI ProRes 422 HQ to Codex CDX-36150",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1082,6 +1105,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Proxy Long GOP to SD",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1114,6 +1138,7 @@
    },
    {
     "mode": "FHD XF-AVC Proxy Long GOP to SD",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1146,6 +1171,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra RGB444 10-bit to CFast",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1178,6 +1204,7 @@
    },
    {
     "mode": "FHD XF-AVC Intra RGB444 10-bit to CFast",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1213,6 +1240,7 @@
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI XF-AVC Intra YCC422 10-bit to CFast",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1245,6 +1273,7 @@
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI ProRes 422 HQ / ProRes 422 to Codex CDX-36150",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1274,6 +1303,7 @@
    },
    {
     "mode": "Internal CFast XF-AVC Long GOP YCbCr 4:2:2 (1920x1080 interlaced), Super 35mm / Super 16mm (cropped) only",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1302,6 +1332,7 @@
    },
    {
     "mode": "SD XF-AVC Proxy Long GOP YCbCr 4:2:0 8-bit (1920x1080 interlaced sub recording), Super 35mm / Super 16mm (cropped) only",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1330,6 +1361,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K DCI Canon RAW to Codex CDX-36150 — 10-bit",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1355,6 +1387,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K DCI Canon RAW to Codex CDX-36150 — capture depth unpublished",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1381,6 +1414,7 @@
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI Canon RAW to Codex CDX-36150 — 10-bit",
+    "container": "RMF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,

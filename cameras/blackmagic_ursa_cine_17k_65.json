@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -167,6 +167,7 @@
   "modes": [
    {
     "mode": "17K 2.2:1 Open Gate",
+    "container": "Blackmagic RAW",
     "width": 17520,
     "height": 8040,
     "areaMm": null,
@@ -198,6 +199,7 @@
    },
    {
     "mode": "17K 2:1",
+    "container": "Blackmagic RAW",
     "width": 16128,
     "height": 8040,
     "areaMm": null,
@@ -229,6 +231,7 @@
    },
    {
     "mode": "17K 17:9",
+    "container": "Blackmagic RAW",
     "width": 15360,
     "height": 8040,
     "areaMm": null,
@@ -260,6 +263,7 @@
    },
    {
     "mode": "17K 16:9",
+    "container": "Blackmagic RAW",
     "width": 14304,
     "height": 8040,
     "areaMm": null,
@@ -291,6 +295,7 @@
    },
    {
     "mode": "17K 2.4:1",
+    "container": "Blackmagic RAW",
     "width": 17520,
     "height": 7296,
     "areaMm": null,
@@ -322,6 +327,7 @@
    },
    {
     "mode": "12K 3:2",
+    "container": "Blackmagic RAW",
     "width": 12288,
     "height": 8040,
     "areaMm": null,
@@ -353,6 +359,7 @@
    },
    {
     "mode": "12K 16:9",
+    "container": "Blackmagic RAW",
     "width": 12288,
     "height": 6912,
     "areaMm": null,
@@ -384,6 +391,7 @@
    },
    {
     "mode": "12K 17:9",
+    "container": "Blackmagic RAW",
     "width": 12288,
     "height": 6480,
     "areaMm": null,
@@ -415,6 +423,7 @@
    },
    {
     "mode": "12K 2.4:1",
+    "container": "Blackmagic RAW",
     "width": 12288,
     "height": 5112,
     "areaMm": null,
@@ -446,6 +455,7 @@
    },
    {
     "mode": "12K 6:5",
+    "container": "Blackmagic RAW",
     "width": 9648,
     "height": 8040,
     "areaMm": null,
@@ -477,6 +487,7 @@
    },
    {
     "mode": "8K 2.2:1 Open Gate",
+    "container": "Blackmagic RAW",
     "width": 11680,
     "height": 5360,
     "areaMm": null,
@@ -508,6 +519,7 @@
    },
    {
     "mode": "8K 2:1",
+    "container": "Blackmagic RAW",
     "width": 10752,
     "height": 5360,
     "areaMm": null,
@@ -539,6 +551,7 @@
    },
    {
     "mode": "8K 3:2",
+    "container": "Blackmagic RAW",
     "width": 8192,
     "height": 5360,
     "areaMm": null,
@@ -570,6 +583,7 @@
    },
    {
     "mode": "8K 16:9",
+    "container": "Blackmagic RAW",
     "width": 8192,
     "height": 4608,
     "areaMm": null,
@@ -601,6 +615,7 @@
    },
    {
     "mode": "8K 17:9",
+    "container": "Blackmagic RAW",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -632,6 +647,7 @@
    },
    {
     "mode": "8K 2.4:1",
+    "container": "Blackmagic RAW",
     "width": 8192,
     "height": 3408,
     "areaMm": null,
@@ -663,6 +679,7 @@
    },
    {
     "mode": "8K 6:5",
+    "container": "Blackmagic RAW",
     "width": 6432,
     "height": 5360,
     "areaMm": null,
@@ -694,6 +711,7 @@
    },
    {
     "mode": "4K 2.2:1 Open Gate",
+    "container": "Blackmagic RAW",
     "width": 5840,
     "height": 2680,
     "areaMm": null,
@@ -725,6 +743,7 @@
    },
    {
     "mode": "4K 2:1",
+    "container": "Blackmagic RAW",
     "width": 5376,
     "height": 2680,
     "areaMm": null,
@@ -756,6 +775,7 @@
    },
    {
     "mode": "4K 3:2",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 2680,
     "areaMm": null,
@@ -787,6 +807,7 @@
    },
    {
     "mode": "4K 16:9",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 2304,
     "areaMm": null,
@@ -818,6 +839,7 @@
    },
    {
     "mode": "4K 17:9",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -849,6 +871,7 @@
    },
    {
     "mode": "4K 2.4:1",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 1704,
     "areaMm": null,
@@ -880,6 +903,7 @@
    },
    {
     "mode": "4K 6:5",
+    "container": "Blackmagic RAW",
     "width": 3216,
     "height": 2680,
     "areaMm": null,

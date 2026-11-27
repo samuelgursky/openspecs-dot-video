@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -266,6 +266,7 @@
   "modes": [
    {
     "mode": "4K DCI RAW",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -295,6 +296,7 @@
    },
    {
     "mode": "4K UHD RAW",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -324,6 +326,7 @@
    },
    {
     "mode": "4K DCI HRAW",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 4096,
     "height": 1080,
     "areaMm": null,
@@ -349,6 +352,7 @@
    },
    {
     "mode": "4K UHD HRAW",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 3840,
     "height": 1080,
     "areaMm": null,
@@ -374,6 +378,7 @@
    },
    {
     "mode": "2K DCI RGB 4:4:4 12-bit",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -403,6 +408,7 @@
    },
    {
     "mode": "HD RGB 4:4:4 12-bit",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -432,6 +438,7 @@
    },
    {
     "mode": "2K DCI RGB 4:4:4 10-bit",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -461,6 +468,7 @@
    },
    {
     "mode": "HD RGB 4:4:4 10-bit",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -490,6 +498,7 @@
    },
    {
     "mode": "2K DCI YCC 4:2:2 10-bit",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -515,6 +524,7 @@
    },
    {
     "mode": "HD YCC 4:2:2 10-bit",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -540,6 +550,7 @@
    },
    {
     "mode": "HD 1080i MXF 50 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -568,6 +579,7 @@
    },
    {
     "mode": "HD 1080p MXF 50 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -598,6 +610,7 @@
    },
    {
     "mode": "HD 720p MXF 50 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -630,6 +643,7 @@
    },
    {
     "mode": "HD 1080i MXF 35 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -658,6 +672,7 @@
    },
    {
     "mode": "HD 1080p MXF 35 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -687,6 +702,7 @@
    },
    {
     "mode": "HD 720p MXF 35 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -718,6 +734,7 @@
    },
    {
     "mode": "HD 1440x1080i MXF 25 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1440,
     "height": 1080,
     "areaMm": null,
@@ -746,6 +763,7 @@
    },
    {
     "mode": "HD 1440x1080p MXF 25 Mbps",
+    "container": "MXF (OP-1a)",
     "width": 1440,
     "height": 1080,
     "areaMm": null,
@@ -775,6 +793,7 @@
    },
    {
     "mode": "4K DCI 4K1K RAW",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 4096,
     "height": 1080,
     "areaMm": null,

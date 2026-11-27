@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -199,6 +199,7 @@
   "modes": [
    {
     "mode": "6K Full Format (Burst Mode)",
+    "container": "R3D",
     "width": 6144,
     "height": 3160,
     "areaMm": [
@@ -235,6 +236,7 @@
    },
    {
     "mode": "6K 3:2",
+    "container": "R3D",
     "width": 4752,
     "height": 3160,
     "areaMm": [
@@ -270,6 +272,7 @@
    },
    {
     "mode": "6K 6:5",
+    "container": "R3D",
     "width": 3792,
     "height": 3160,
     "areaMm": [
@@ -305,6 +308,7 @@
    },
    {
     "mode": "5K Full Format",
+    "container": "R3D",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -340,6 +344,7 @@
    },
    {
     "mode": "5K 2:1 (firmware v6.2)",
+    "container": "R3D",
     "width": 5120,
     "height": 2560,
     "areaMm": [
@@ -376,6 +381,7 @@
    },
    {
     "mode": "5K 2.4:1 (WS)",
+    "container": "R3D",
     "width": 5120,
     "height": 2160,
     "areaMm": [
@@ -411,6 +417,7 @@
    },
    {
     "mode": "5K 16:9 (HD) (firmware v6.2)",
+    "container": "R3D",
     "width": 4800,
     "height": 2700,
     "areaMm": [
@@ -447,6 +454,7 @@
    },
    {
     "mode": "5K 6:5 (firmware v6.2)",
+    "container": "R3D",
     "width": 3240,
     "height": 2700,
     "areaMm": [
@@ -483,6 +491,7 @@
    },
    {
     "mode": "4K Full Format",
+    "container": "R3D",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -518,6 +527,7 @@
    },
    {
     "mode": "4K 2:1 (firmware v6.2)",
+    "container": "R3D",
     "width": 4096,
     "height": 2048,
     "areaMm": [
@@ -554,6 +564,7 @@
    },
    {
     "mode": "4K 2.4:1 (WS)",
+    "container": "R3D",
     "width": 4096,
     "height": 1728,
     "areaMm": [
@@ -589,6 +600,7 @@
    },
    {
     "mode": "4K 16:9 (HD) (firmware v6.2)",
+    "container": "R3D",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -625,6 +637,7 @@
    },
    {
     "mode": "4K 6:5 (firmware v6.2)",
+    "container": "R3D",
     "width": 2592,
     "height": 2160,
     "areaMm": [
@@ -661,6 +674,7 @@
    },
    {
     "mode": "3K Full Format",
+    "container": "R3D",
     "width": 3072,
     "height": 1620,
     "areaMm": [
@@ -696,6 +710,7 @@
    },
    {
     "mode": "3K 2:1 (firmware v6.2)",
+    "container": "R3D",
     "width": 3072,
     "height": 1536,
     "areaMm": [
@@ -732,6 +747,7 @@
    },
    {
     "mode": "3K 2.4:1 (WS)",
+    "container": "R3D",
     "width": 3072,
     "height": 1296,
     "areaMm": [
@@ -767,6 +783,7 @@
    },
    {
     "mode": "3K 16:9 (HD) (firmware v6.2)",
+    "container": "R3D",
     "width": 2880,
     "height": 1620,
     "areaMm": [
@@ -803,6 +820,7 @@
    },
    {
     "mode": "3K 6:5 (firmware v6.2)",
+    "container": "R3D",
     "width": 1944,
     "height": 1620,
     "areaMm": [
@@ -839,6 +857,7 @@
    },
    {
     "mode": "2K Full Format",
+    "container": "R3D",
     "width": 2048,
     "height": 1080,
     "areaMm": [
@@ -874,6 +893,7 @@
    },
    {
     "mode": "2K 2:1 (firmware v6.2)",
+    "container": "R3D",
     "width": 2048,
     "height": 1024,
     "areaMm": [
@@ -910,6 +930,7 @@
    },
    {
     "mode": "2K 2.4:1 (WS)",
+    "container": "R3D",
     "width": 2048,
     "height": 864,
     "areaMm": [
@@ -945,6 +966,7 @@
    },
    {
     "mode": "2K 16:9 (HD) (firmware v6.2)",
+    "container": "R3D",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -981,6 +1003,7 @@
    },
    {
     "mode": "2K 6:5 (firmware v6.2)",
+    "container": "R3D",
     "width": 1296,
     "height": 1080,
     "areaMm": [

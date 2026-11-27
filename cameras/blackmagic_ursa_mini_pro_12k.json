@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -173,6 +173,7 @@
   "modes": [
    {
     "mode": "12K 17:9 Full Sensor",
+    "container": "Blackmagic RAW",
     "width": 12288,
     "height": 6480,
     "areaMm": null,
@@ -204,6 +205,7 @@
    },
    {
     "mode": "12K 16:9 Full Height",
+    "container": "Blackmagic RAW",
     "width": 11520,
     "height": 6480,
     "areaMm": null,
@@ -235,6 +237,7 @@
    },
    {
     "mode": "12K 2.4:1 Full Width",
+    "container": "Blackmagic RAW",
     "width": 12288,
     "height": 5112,
     "areaMm": null,
@@ -266,6 +269,7 @@
    },
    {
     "mode": "12K 6:5 Anamorphic Full Height",
+    "container": "Blackmagic RAW",
     "width": 7680,
     "height": 6408,
     "areaMm": null,
@@ -297,6 +301,7 @@
    },
    {
     "mode": "8K 17:9 Full Sensor Scaled",
+    "container": "Blackmagic RAW",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -328,6 +333,7 @@
    },
    {
     "mode": "8K 16:9 Full Height Scaled",
+    "container": "Blackmagic RAW",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -359,6 +365,7 @@
    },
    {
     "mode": "8K 2.4:1 Full Width Scaled",
+    "container": "Blackmagic RAW",
     "width": 8192,
     "height": 3408,
     "areaMm": null,
@@ -390,6 +397,7 @@
    },
    {
     "mode": "8K 6:5 Anamorphic Full Height Scaled",
+    "container": "Blackmagic RAW",
     "width": 5120,
     "height": 4272,
     "areaMm": null,
@@ -421,6 +429,7 @@
    },
    {
     "mode": "6K Super 16 Windowed",
+    "container": "Blackmagic RAW",
     "width": 6144,
     "height": 3240,
     "areaMm": null,
@@ -452,6 +461,7 @@
    },
    {
     "mode": "4K DCI Full Sensor Scaled",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -483,6 +493,7 @@
    },
    {
     "mode": "4K 16:9 Full Height Scaled",
+    "container": "Blackmagic RAW",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -514,6 +525,7 @@
    },
    {
     "mode": "4K 2.4:1 Full Width Scaled",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 1704,
     "areaMm": null,
@@ -545,6 +557,7 @@
    },
    {
     "mode": "4K 6:5 Anamorphic Full Height Scaled",
+    "container": "Blackmagic RAW",
     "width": 2560,
     "height": 2136,
     "areaMm": null,
@@ -576,6 +589,7 @@
    },
    {
     "mode": "4K Super 16 Windowed",
+    "container": "Blackmagic RAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,

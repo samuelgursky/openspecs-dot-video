@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -136,6 +136,7 @@
   "modes": [
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "XAVC S 4K",
     "width": 3840,
     "height": 2160,
@@ -180,6 +181,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "XAVC S HD",
     "width": 1920,
     "height": 1080,
@@ -280,6 +282,11 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     240,
+     250
+    ],
     "recordingLabel": "HFR Quality Priority 240/250 fps",
     "offSpeed": true,
     "width": 1920,
@@ -314,6 +321,11 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     480,
+     500
+    ],
     "recordingLabel": "HFR Quality Priority 480/500 fps",
     "offSpeed": true,
     "width": 1920,
@@ -348,6 +360,11 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     960,
+     1000
+    ],
     "recordingLabel": "HFR Quality Priority 960/1000 fps",
     "offSpeed": true,
     "width": 1920,
@@ -382,6 +399,11 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     240,
+     250
+    ],
     "recordingLabel": "HFR Shoot Time Priority 240/250 fps",
     "offSpeed": true,
     "width": 1920,
@@ -416,6 +438,11 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     480,
+     500
+    ],
     "recordingLabel": "HFR Shoot Time Priority 480/500 fps",
     "offSpeed": true,
     "width": 1920,
@@ -450,6 +477,11 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     960,
+     1000
+    ],
     "recordingLabel": "HFR Shoot Time Priority 960/1000 fps",
     "offSpeed": true,
     "width": 1920,

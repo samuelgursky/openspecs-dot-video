@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -220,6 +220,7 @@
   "modes": [
    {
     "mode": "5.9K 16:9 FULL RAW output",
+    "container": "HDMI",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -250,6 +251,7 @@
    },
    {
     "mode": "MP4 4K UHD 150 Mbps LPCM (APS-C)",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -278,6 +280,7 @@
    },
    {
     "mode": "MP4 4K UHD 100 Mbps (FULL, 1.0x)",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -307,6 +310,7 @@
    },
    {
     "mode": "MP4 FHD 28 Mbps",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -335,6 +339,7 @@
    },
    {
     "mode": "MP4 FHD 20 Mbps",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -363,6 +368,7 @@
    },
    {
     "mode": "MP4 HEVC 4K UHD 72 Mbps 10-bit HLG",
+    "container": "MP4 (HEVC)",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -392,6 +398,7 @@
    },
    {
     "mode": "AVCHD Progressive FHD 28 Mbps",
+    "container": "AVCHD Progressive",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -420,6 +427,7 @@
    },
    {
     "mode": "AVCHD FHD 17 Mbps interlaced",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -448,6 +456,7 @@
    },
    {
     "mode": "AVCHD FHD 24 Mbps 30p/25p (interlaced stream)",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -476,6 +485,7 @@
    },
    {
     "mode": "AVCHD FHD 24 Mbps 24p",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -503,6 +513,12 @@
    },
    {
     "mode": "High Speed Video FHD (125/150/180 fps capture)",
+    "container": "MP4",
+    "captureRates": [
+     125,
+     150,
+     180
+    ],
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -531,6 +547,12 @@
    },
    {
     "mode": "High Speed Video 4K (48/50/60 fps capture, APS-C)",
+    "container": "MP4",
+    "captureRates": [
+     48,
+     50,
+     60
+    ],
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -560,6 +582,7 @@
    },
    {
     "mode": "MOV 4K UHD 8-bit 150 Mbps (APS-C)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -591,6 +614,7 @@
    },
    {
     "mode": "MOV 4K UHD 4:2:2 10-bit 150 Mbps",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -623,6 +647,7 @@
    },
    {
     "mode": "MOV FHD 4:2:2 10-bit 100 Mbps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -656,6 +681,7 @@
    },
    {
     "mode": "MOV 6K 3:2 (FULL)",
+    "container": "MOV",
     "width": 5952,
     "height": 3968,
     "areaMm": null,
@@ -686,6 +712,7 @@
    },
    {
     "mode": "MOV 5.9K 16:9 (FULL)",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -718,6 +745,7 @@
    },
    {
     "mode": "MOV 5.4K 3:2 (FULL)",
+    "container": "MOV",
     "width": 5376,
     "height": 3584,
     "areaMm": null,
@@ -749,6 +777,7 @@
    },
    {
     "mode": "MOV 4K-A anamorphic 4:3 HEVC 200 Mbps (APS-C)",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -779,6 +808,7 @@
    },
    {
     "mode": "MOV 4K-A anamorphic 4:3 8-bit 150 Mbps (APS-C)",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -809,6 +839,7 @@
    },
    {
     "mode": "MOV 4K-A anamorphic 4:3 4:2:2 10-bit 150 Mbps (APS-C)",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -841,6 +872,7 @@
    },
    {
     "mode": "MOV C4K HEVC 200 Mbps 60p/50p (APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -872,6 +904,7 @@
    },
    {
     "mode": "MOV C4K 8-bit 150 Mbps 60p/50p (APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -903,6 +936,7 @@
    },
    {
     "mode": "MOV C4K 4:2:2 10-bit 150 Mbps (FULL or APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -935,6 +969,7 @@
    },
    {
     "mode": "MOV 4K UHD HEVC 10-bit 200 Mbps 60p/50p (APS-C)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -966,6 +1001,7 @@
    },
    {
     "mode": "4K 17:9 S35 RAW output",
+    "container": "HDMI",
     "width": 4128,
     "height": 2176,
     "areaMm": null,
@@ -998,6 +1034,7 @@
    },
    {
     "mode": "3.5K 4:3 S35 anamorphic RAW output",
+    "container": "HDMI",
     "width": 3536,
     "height": 2656,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -215,6 +215,7 @@
   "modes": [
    {
     "mode": "4K DCI 422ALL-I 400M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -243,6 +244,7 @@
    },
    {
     "mode": "4K DCI 422ALL-I 400M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -271,6 +273,7 @@
    },
    {
     "mode": "4K DCI 422ALL-I 400M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -299,6 +302,7 @@
    },
    {
     "mode": "4K DCI 422ALL-I 400M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -327,6 +331,7 @@
    },
    {
     "mode": "4K DCI 422LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -354,6 +359,7 @@
    },
    {
     "mode": "4K DCI 422LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -381,6 +387,7 @@
    },
    {
     "mode": "4K DCI 422LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -408,6 +415,7 @@
    },
    {
     "mode": "4K DCI 422LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -435,6 +443,7 @@
    },
    {
     "mode": "4K DCI HEVC LongGOP 200M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -463,6 +472,7 @@
    },
    {
     "mode": "4K DCI HEVC LongGOP 200M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -491,6 +501,7 @@
    },
    {
     "mode": "4K DCI HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -519,6 +530,7 @@
    },
    {
     "mode": "4K DCI HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -547,6 +559,7 @@
    },
    {
     "mode": "4K DCI HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -575,6 +588,7 @@
    },
    {
     "mode": "4K DCI HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -603,6 +617,7 @@
    },
    {
     "mode": "4K DCI 420LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -630,6 +645,7 @@
    },
    {
     "mode": "4K DCI 420LongGOP 150M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -657,6 +673,7 @@
    },
    {
     "mode": "4K DCI 420LongGOP 100M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -684,6 +701,7 @@
    },
    {
     "mode": "4K DCI 420LongGOP 100M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -711,6 +729,7 @@
    },
    {
     "mode": "4K DCI 420LongGOP 100M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -738,6 +757,7 @@
    },
    {
     "mode": "4K DCI 420LongGOP 100M",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -765,6 +785,7 @@
    },
    {
     "mode": "UHD 422ALL-I 400M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -793,6 +814,7 @@
    },
    {
     "mode": "UHD 422ALL-I 400M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -821,6 +843,7 @@
    },
    {
     "mode": "UHD 422ALL-I 400M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -849,6 +872,7 @@
    },
    {
     "mode": "UHD 422LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -876,6 +900,7 @@
    },
    {
     "mode": "UHD 422LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -903,6 +928,7 @@
    },
    {
     "mode": "UHD 422LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -930,6 +956,7 @@
    },
    {
     "mode": "UHD HEVC LongGOP 200M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -958,6 +985,7 @@
    },
    {
     "mode": "UHD HEVC LongGOP 200M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -986,6 +1014,7 @@
    },
    {
     "mode": "UHD HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1014,6 +1043,7 @@
    },
    {
     "mode": "UHD HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1042,6 +1072,7 @@
    },
    {
     "mode": "UHD HEVC LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1070,6 +1101,7 @@
    },
    {
     "mode": "UHD 420LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1097,6 +1129,7 @@
    },
    {
     "mode": "UHD 420LongGOP 150M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1124,6 +1157,7 @@
    },
    {
     "mode": "UHD 420LongGOP 100M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1151,6 +1185,7 @@
    },
    {
     "mode": "UHD 420LongGOP 100M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1178,6 +1213,7 @@
    },
    {
     "mode": "UHD 420LongGOP 100M",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1205,6 +1241,7 @@
    },
    {
     "mode": "2K DCI 422ALL-I 200M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1233,6 +1270,7 @@
    },
    {
     "mode": "2K DCI 422ALL-I 200M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1261,6 +1299,7 @@
    },
    {
     "mode": "2K DCI 422ALL-I 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1289,6 +1328,7 @@
    },
    {
     "mode": "2K DCI 422ALL-I 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1317,6 +1357,7 @@
    },
    {
     "mode": "2K DCI 422ALL-I 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1345,6 +1386,7 @@
    },
    {
     "mode": "2K DCI 422ALL-I 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1373,6 +1415,7 @@
    },
    {
     "mode": "2K DCI 422LongGOP 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1400,6 +1443,7 @@
    },
    {
     "mode": "2K DCI 422LongGOP 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1427,6 +1471,7 @@
    },
    {
     "mode": "2K DCI 422LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1454,6 +1499,7 @@
    },
    {
     "mode": "2K DCI 422LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1481,6 +1527,7 @@
    },
    {
     "mode": "2K DCI 422LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1508,6 +1555,7 @@
    },
    {
     "mode": "2K DCI 422LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1535,6 +1583,7 @@
    },
    {
     "mode": "2K DCI 420LongGOP 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1562,6 +1611,7 @@
    },
    {
     "mode": "2K DCI 420LongGOP 100M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1589,6 +1639,7 @@
    },
    {
     "mode": "2K DCI 420LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1616,6 +1667,7 @@
    },
    {
     "mode": "2K DCI 420LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1643,6 +1695,7 @@
    },
    {
     "mode": "2K DCI 420LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1670,6 +1723,7 @@
    },
    {
     "mode": "2K DCI 420LongGOP 50M",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1697,6 +1751,7 @@
    },
    {
     "mode": "FHD 422ALL-I 200M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1725,6 +1780,7 @@
    },
    {
     "mode": "FHD 422ALL-I 200M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1753,6 +1809,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1781,6 +1838,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1809,6 +1867,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1837,6 +1896,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1866,6 +1926,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1895,6 +1956,7 @@
    },
    {
     "mode": "FHD 422LongGOP 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1922,6 +1984,7 @@
    },
    {
     "mode": "FHD 422LongGOP 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1949,6 +2012,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1976,6 +2040,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2003,6 +2068,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2030,6 +2096,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2059,6 +2126,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2088,6 +2156,7 @@
    },
    {
     "mode": "FHD 420LongGOP 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2115,6 +2184,7 @@
    },
    {
     "mode": "FHD 420LongGOP 100M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2142,6 +2212,7 @@
    },
    {
     "mode": "FHD 420LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2169,6 +2240,7 @@
    },
    {
     "mode": "FHD 420LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2196,6 +2268,7 @@
    },
    {
     "mode": "FHD 420LongGOP 50M",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2223,6 +2296,7 @@
    },
    {
     "mode": "AVCHD FHD PS 25M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2250,6 +2324,7 @@
    },
    {
     "mode": "AVCHD FHD PS 25M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2277,6 +2352,7 @@
    },
    {
     "mode": "AVCHD FHD PH 21M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2304,6 +2380,7 @@
    },
    {
     "mode": "AVCHD FHD PH 21M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2332,6 +2409,7 @@
    },
    {
     "mode": "AVCHD FHD PH 21M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2360,6 +2438,7 @@
    },
    {
     "mode": "AVCHD FHD HA 17M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2388,6 +2467,7 @@
    },
    {
     "mode": "AVCHD FHD HA 17M",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2416,6 +2496,7 @@
    },
    {
     "mode": "AVCHD HD PM 8M",
+    "container": "AVCHD",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -2443,6 +2524,7 @@
    },
    {
     "mode": "AVCHD HD PM 8M",
+    "container": "AVCHD",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -2470,6 +2552,7 @@
    },
    {
     "mode": "2K 422LongGOP 50M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2497,6 +2580,7 @@
    },
    {
     "mode": "2K 422ALL-I 100M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2524,6 +2608,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2550,6 +2635,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2576,6 +2662,7 @@
    },
    {
     "mode": "2K 420LongGOP 50M · 4/3 CROP&MIX 2.2K VFR 240 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2603,6 +2690,7 @@
    },
    {
     "mode": "FHD 420LongGOP 50M · 4/3 CROP&MIX 2.2K VFR 240 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2629,6 +2717,7 @@
    },
    {
     "mode": "2K 422LongGOP 50M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2654,6 +2743,7 @@
    },
    {
     "mode": "2K 422ALL-I 100M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2679,6 +2769,7 @@
    },
    {
     "mode": "FHD 422LongGOP 50M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2704,6 +2795,7 @@
    },
    {
     "mode": "FHD 422ALL-I 100M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2729,6 +2821,7 @@
    },
    {
     "mode": "2K 420LongGOP 50M · 4/3 CROP&MIX 2.2K VFR 200 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2754,6 +2847,7 @@
    },
    {
     "mode": "FHD 420LongGOP 50M · 4/3 CROP&MIX 2.2K VFR 200 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2779,6 +2873,7 @@
    },
    {
     "mode": "2K 422LongGOP 100M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2804,6 +2899,7 @@
    },
    {
     "mode": "2K 422ALL-I 200M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2829,6 +2925,7 @@
    },
    {
     "mode": "FHD 422LongGOP 100M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2854,6 +2951,7 @@
    },
    {
     "mode": "FHD 422ALL-I 200M · S35 MIX 2.8K VFR 100 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2879,6 +2977,7 @@
    },
    {
     "mode": "2K 420LongGOP 100M · 4/3 CROP&MIX 2.2K VFR 200 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2904,6 +3003,7 @@
    },
    {
     "mode": "FHD 420LongGOP 100M · 4/3 CROP&MIX 2.2K VFR 200 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2929,6 +3029,7 @@
    },
    {
     "mode": "2K 422LongGOP 100M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2954,6 +3055,7 @@
    },
    {
     "mode": "2K 422ALL-I 200M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2979,6 +3081,7 @@
    },
    {
     "mode": "FHD 422LongGOP 100M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3004,6 +3107,7 @@
    },
    {
     "mode": "FHD 422ALL-I 200M · S35 MIX 2.8K VFR 120 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3029,6 +3133,7 @@
    },
    {
     "mode": "2K 420LongGOP 100M · 4/3 CROP&MIX 2.2K VFR 240 fps",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -3054,6 +3159,7 @@
    },
    {
     "mode": "FHD 420LongGOP 100M · 4/3 CROP&MIX 2.2K VFR 240 fps",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

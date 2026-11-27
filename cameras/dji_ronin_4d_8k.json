@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -201,6 +201,7 @@
   "modes": [
    {
     "mode": "8K Full Frame 8192x4320 (17:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 8192,
     "height": 4320,
     "areaMm": [
@@ -267,6 +268,7 @@
    },
    {
     "mode": "4K Full Frame 4096x2160 (17:9, 23.976–120 fps)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -347,6 +349,7 @@
    },
    {
     "mode": "5.5K Super 35 5568x2952 (17:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 5568,
     "height": 2952,
     "areaMm": [
@@ -413,6 +416,7 @@
    },
    {
     "mode": "8K Full Frame 8192x4320 (17:9, 23.976–30 fps)",
+    "container": "MOV",
     "width": 8192,
     "height": 4320,
     "areaMm": [
@@ -454,6 +458,7 @@
    },
    {
     "mode": "4K Full Frame 4096x2160 (17:9, 23.976–120 fps)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -513,6 +518,7 @@
    },
    {
     "mode": "4K Super 35 4096x2160 (17:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -562,6 +568,7 @@
    },
    {
     "mode": "4K Full Frame 4096x2160 (17:9, 23.976–120 fps)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -621,6 +628,7 @@
    },
    {
     "mode": "4K Super 35 4096x2160 (17:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -670,6 +678,7 @@
    },
    {
     "mode": "8K Full Frame 7680x4320 (16:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 7680,
     "height": 4320,
     "areaMm": [
@@ -736,6 +745,7 @@
    },
    {
     "mode": "8K Full Frame 8192x3424 (2.39:1, 72–75 fps)",
+    "container": "MOV",
     "width": 8192,
     "height": 3424,
     "areaMm": [
@@ -779,6 +789,7 @@
    },
    {
     "mode": "4K Full Frame 3840x2160 (16:9, 23.976–120 fps)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -859,6 +870,7 @@
    },
    {
     "mode": "5.5K Super 35 5248x2952 (16:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 5248,
     "height": 2952,
     "areaMm": [
@@ -925,6 +937,7 @@
    },
    {
     "mode": "8K Full Frame 7680x4320 (16:9, 23.976–30 fps)",
+    "container": "MOV",
     "width": 7680,
     "height": 4320,
     "areaMm": [
@@ -966,6 +979,7 @@
    },
    {
     "mode": "4K Full Frame 3840x2160 (16:9, 23.976–120 fps)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1025,6 +1039,7 @@
    },
    {
     "mode": "4K Super 35 3840x2160 (16:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1074,6 +1089,7 @@
    },
    {
     "mode": "4K Full Frame 3840x2160 (16:9, 23.976–120 fps)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1133,6 +1149,7 @@
    },
    {
     "mode": "4K Super 35 3840x2160 (16:9, 23.976–60 fps)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [

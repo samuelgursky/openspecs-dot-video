@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -200,6 +200,7 @@
   "modes": [
    {
     "mode": "MP4 3840x2160 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -227,6 +228,7 @@
    },
    {
     "mode": "MP4 3840x2160 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -254,6 +256,7 @@
    },
    {
     "mode": "MP4 4096x2160 59.94p 150 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -281,6 +284,7 @@
    },
    {
     "mode": "MP4 4096x2160 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -308,6 +312,7 @@
    },
    {
     "mode": "MP4 4096x2160 29.97p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -335,6 +340,7 @@
    },
    {
     "mode": "MP4 3840x2160 59.94p 150 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -362,6 +368,7 @@
    },
    {
     "mode": "MP4 3840x2160 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -389,6 +396,7 @@
    },
    {
     "mode": "MP4 3840x2160 29.97p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -416,6 +424,7 @@
    },
    {
     "mode": "MP4 3840x2160 29.97p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -443,6 +452,7 @@
    },
    {
     "mode": "MP4 4096x2160 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -470,6 +480,7 @@
    },
    {
     "mode": "MP4 4096x2160 23.98p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -497,6 +508,7 @@
    },
    {
     "mode": "MP4 4096x2160 23.98p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -524,6 +536,7 @@
    },
    {
     "mode": "MP4 3840x2160 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -551,6 +564,7 @@
    },
    {
     "mode": "MP4 3840x2160 23.98p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -578,6 +592,7 @@
    },
    {
     "mode": "MP4 3840x2160 23.98p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -605,6 +620,7 @@
    },
    {
     "mode": "MP4 1920x1080 59.94p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -632,6 +648,7 @@
    },
    {
     "mode": "MP4 1920x1080 59.94p 100 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -659,6 +676,7 @@
    },
    {
     "mode": "MP4 1920x1080 59.94p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -686,6 +704,7 @@
    },
    {
     "mode": "MP4 1920x1080 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -713,6 +732,7 @@
    },
    {
     "mode": "MP4 1920x1080 29.97p 100 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -740,6 +760,7 @@
    },
    {
     "mode": "MP4 1920x1080 29.97p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -767,6 +788,7 @@
    },
    {
     "mode": "MP4 1920x1080 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -794,6 +816,7 @@
    },
    {
     "mode": "MP4 1920x1080 23.98p 100 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -821,6 +844,7 @@
    },
    {
     "mode": "MP4 1920x1080 23.98p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -848,6 +872,7 @@
    },
    {
     "mode": "MP4 1920x1080 59.94p 28 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -875,6 +900,7 @@
    },
    {
     "mode": "MP4 1920x1080 29.97p 20 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -902,6 +928,7 @@
    },
    {
     "mode": "MP4 1920x1080 23.98p 24 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -929,6 +956,7 @@
    },
    {
     "mode": "MP4 3840x2160 29.97p 72 Mbps H.265 4:2:0 10-bit Long GOP 59.94Hz HLG-only",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -956,6 +984,7 @@
    },
    {
     "mode": "MP4 3840x2160 23.98p 72 Mbps H.265 4:2:0 10-bit Long GOP 59.94Hz HLG-only",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -983,6 +1012,7 @@
    },
    {
     "mode": "MOV 4096x2160 59.94p 150 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1010,6 +1040,7 @@
    },
    {
     "mode": "MOV 4096x2160 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1037,6 +1068,7 @@
    },
    {
     "mode": "MOV 4096x2160 29.97p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1064,6 +1096,7 @@
    },
    {
     "mode": "MOV 3840x2160 59.94p 150 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1091,6 +1124,7 @@
    },
    {
     "mode": "MOV 3840x2160 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1118,6 +1152,7 @@
    },
    {
     "mode": "MOV 3840x2160 29.97p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1145,6 +1180,7 @@
    },
    {
     "mode": "MOV 3840x2160 29.97p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1172,6 +1208,7 @@
    },
    {
     "mode": "MOV 4096x2160 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1199,6 +1236,7 @@
    },
    {
     "mode": "MOV 4096x2160 23.98p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1226,6 +1264,7 @@
    },
    {
     "mode": "MOV 4096x2160 23.98p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1253,6 +1292,7 @@
    },
    {
     "mode": "MOV 3840x2160 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1280,6 +1320,7 @@
    },
    {
     "mode": "MOV 3840x2160 23.98p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1307,6 +1348,7 @@
    },
    {
     "mode": "MOV 3840x2160 23.98p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1334,6 +1376,7 @@
    },
    {
     "mode": "MOV 1920x1080 59.94p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1361,6 +1404,7 @@
    },
    {
     "mode": "MOV 1920x1080 59.94p 100 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1388,6 +1432,7 @@
    },
    {
     "mode": "MOV 1920x1080 59.94p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1415,6 +1460,7 @@
    },
    {
     "mode": "MOV 1920x1080 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1442,6 +1488,7 @@
    },
    {
     "mode": "MOV 1920x1080 29.97p 100 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1469,6 +1516,7 @@
    },
    {
     "mode": "MOV 1920x1080 29.97p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1496,6 +1544,7 @@
    },
    {
     "mode": "MOV 1920x1080 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1523,6 +1572,7 @@
    },
    {
     "mode": "MOV 1920x1080 23.98p 100 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1550,6 +1600,7 @@
    },
    {
     "mode": "MOV 1920x1080 23.98p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1577,6 +1628,7 @@
    },
    {
     "mode": "MP4 3840x2160 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1604,6 +1656,7 @@
    },
    {
     "mode": "MP4 4096x2160 50p 150 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1631,6 +1684,7 @@
    },
    {
     "mode": "MP4 4096x2160 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1658,6 +1712,7 @@
    },
    {
     "mode": "MP4 4096x2160 25p 150 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1685,6 +1740,7 @@
    },
    {
     "mode": "MP4 3840x2160 50p 150 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1712,6 +1768,7 @@
    },
    {
     "mode": "MP4 3840x2160 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1739,6 +1796,7 @@
    },
    {
     "mode": "MP4 3840x2160 25p 150 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1766,6 +1824,7 @@
    },
    {
     "mode": "MP4 3840x2160 25p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1793,6 +1852,7 @@
    },
    {
     "mode": "MP4 1920x1080 50p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1820,6 +1880,7 @@
    },
    {
     "mode": "MP4 1920x1080 50p 100 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1847,6 +1908,7 @@
    },
    {
     "mode": "MP4 1920x1080 50p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1874,6 +1936,7 @@
    },
    {
     "mode": "MP4 1920x1080 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1901,6 +1964,7 @@
    },
    {
     "mode": "MP4 1920x1080 25p 100 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1928,6 +1992,7 @@
    },
    {
     "mode": "MP4 1920x1080 25p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1955,6 +2020,7 @@
    },
    {
     "mode": "MP4 1920x1080 50p 28 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1982,6 +2048,7 @@
    },
    {
     "mode": "MP4 1920x1080 25p 20 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2009,6 +2076,7 @@
    },
    {
     "mode": "MP4 3840x2160 25p 72 Mbps H.265 4:2:0 10-bit Long GOP 50.00Hz HLG-only",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2036,6 +2104,7 @@
    },
    {
     "mode": "MOV 4096x2160 50p 150 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2063,6 +2132,7 @@
    },
    {
     "mode": "MOV 4096x2160 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2090,6 +2160,7 @@
    },
    {
     "mode": "MOV 4096x2160 25p 150 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2117,6 +2188,7 @@
    },
    {
     "mode": "MOV 3840x2160 50p 150 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2144,6 +2216,7 @@
    },
    {
     "mode": "MOV 3840x2160 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2171,6 +2244,7 @@
    },
    {
     "mode": "MOV 3840x2160 25p 150 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2198,6 +2272,7 @@
    },
    {
     "mode": "MOV 3840x2160 25p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2225,6 +2300,7 @@
    },
    {
     "mode": "MOV 1920x1080 50p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2252,6 +2328,7 @@
    },
    {
     "mode": "MOV 1920x1080 50p 100 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2279,6 +2356,7 @@
    },
    {
     "mode": "MOV 1920x1080 50p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2306,6 +2384,7 @@
    },
    {
     "mode": "MOV 1920x1080 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2333,6 +2412,7 @@
    },
    {
     "mode": "MOV 1920x1080 25p 100 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2360,6 +2440,7 @@
    },
    {
     "mode": "MOV 1920x1080 25p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2387,6 +2468,7 @@
    },
    {
     "mode": "MP4 4096x2160 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2414,6 +2496,7 @@
    },
    {
     "mode": "MP4 4096x2160 24p 150 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2441,6 +2524,7 @@
    },
    {
     "mode": "MP4 4096x2160 24p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2468,6 +2552,7 @@
    },
    {
     "mode": "MP4 3840x2160 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2495,6 +2580,7 @@
    },
    {
     "mode": "MP4 3840x2160 24p 150 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2522,6 +2608,7 @@
    },
    {
     "mode": "MP4 3840x2160 24p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2549,6 +2636,7 @@
    },
    {
     "mode": "MP4 1920x1080 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2576,6 +2664,7 @@
    },
    {
     "mode": "MP4 1920x1080 24p 100 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2603,6 +2692,7 @@
    },
    {
     "mode": "MP4 1920x1080 24p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2630,6 +2720,7 @@
    },
    {
     "mode": "MP4 1920x1080 24p 24 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2657,6 +2748,7 @@
    },
    {
     "mode": "MOV 4096x2160 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2684,6 +2776,7 @@
    },
    {
     "mode": "MOV 4096x2160 24p 150 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2711,6 +2804,7 @@
    },
    {
     "mode": "MOV 4096x2160 24p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2738,6 +2832,7 @@
    },
    {
     "mode": "MOV 3840x2160 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2765,6 +2860,7 @@
    },
    {
     "mode": "MOV 3840x2160 24p 150 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2792,6 +2888,7 @@
    },
    {
     "mode": "MOV 3840x2160 24p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2819,6 +2916,7 @@
    },
    {
     "mode": "MOV 1920x1080 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2846,6 +2944,7 @@
    },
    {
     "mode": "MOV 1920x1080 24p 100 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2873,6 +2972,7 @@
    },
    {
     "mode": "MOV 1920x1080 24p 200 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2900,6 +3000,7 @@
    },
    {
     "mode": "MP4 3328x2496 59.94p 150 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2927,6 +3028,7 @@
    },
    {
     "mode": "MP4 3328x2496 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2954,6 +3056,7 @@
    },
    {
     "mode": "MP4 3328x2496 29.97p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2981,6 +3084,7 @@
    },
    {
     "mode": "MP4 3328x2496 29.97p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3008,6 +3112,7 @@
    },
    {
     "mode": "MP4 3328x2496 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3035,6 +3140,7 @@
    },
    {
     "mode": "MP4 3328x2496 23.98p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3062,6 +3168,7 @@
    },
    {
     "mode": "MP4 3328x2496 23.98p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3089,6 +3196,7 @@
    },
    {
     "mode": "MP4 3328x2496 50p 150 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3116,6 +3224,7 @@
    },
    {
     "mode": "MP4 3328x2496 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3143,6 +3252,7 @@
    },
    {
     "mode": "MP4 3328x2496 25p 150 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3170,6 +3280,7 @@
    },
    {
     "mode": "MP4 3328x2496 25p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3197,6 +3308,7 @@
    },
    {
     "mode": "MP4 3328x2496 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3224,6 +3336,7 @@
    },
    {
     "mode": "MP4 3328x2496 24p 150 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3251,6 +3364,7 @@
    },
    {
     "mode": "MP4 3328x2496 24p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MP4",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3278,6 +3392,7 @@
    },
    {
     "mode": "MOV 3328x2496 59.94p 150 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3305,6 +3420,7 @@
    },
    {
     "mode": "MOV 3328x2496 29.97p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3332,6 +3448,7 @@
    },
    {
     "mode": "MOV 3328x2496 29.97p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3359,6 +3476,7 @@
    },
    {
     "mode": "MOV 3328x2496 29.97p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3386,6 +3504,7 @@
    },
    {
     "mode": "MOV 3328x2496 23.98p 100 Mbps H.264 4:2:0 8-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3413,6 +3532,7 @@
    },
    {
     "mode": "MOV 3328x2496 23.98p 150 Mbps H.264 4:2:2 10-bit Long GOP 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3440,6 +3560,7 @@
    },
    {
     "mode": "MOV 3328x2496 23.98p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 59.94Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3467,6 +3588,7 @@
    },
    {
     "mode": "MOV 3328x2496 50p 150 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3494,6 +3616,7 @@
    },
    {
     "mode": "MOV 3328x2496 25p 100 Mbps H.264 4:2:0 8-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3521,6 +3644,7 @@
    },
    {
     "mode": "MOV 3328x2496 25p 150 Mbps H.264 4:2:2 10-bit Long GOP 50.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3548,6 +3672,7 @@
    },
    {
     "mode": "MOV 3328x2496 25p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 50.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3575,6 +3700,7 @@
    },
    {
     "mode": "MOV 3328x2496 24p 100 Mbps H.264 4:2:0 8-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3602,6 +3728,7 @@
    },
    {
     "mode": "MOV 3328x2496 24p 150 Mbps H.264 4:2:2 10-bit Long GOP 24.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3629,6 +3756,7 @@
    },
    {
     "mode": "MOV 3328x2496 24p 400 Mbps H.264 4:2:2 10-bit ALL-Intra 24.00Hz",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3656,6 +3784,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 59.94p 28 Mbps Dolby 59.94Hz",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3683,6 +3812,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 59.94i 24 Mbps Dolby 59.94Hz sensor 30 fps",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3711,6 +3841,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 59.94i 17 Mbps Dolby 59.94Hz sensor 60 fps",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3738,6 +3869,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 23.98p 24 Mbps Dolby 59.94Hz",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3765,6 +3897,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 50p 28 Mbps Dolby 50.00Hz",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3792,6 +3925,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 50i 24 Mbps Dolby 50.00Hz sensor 25 fps",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3820,6 +3954,7 @@
    },
    {
     "mode": "AVCHD 1920x1080 50i 17 Mbps Dolby 50.00Hz sensor 50 fps",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3847,6 +3982,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 3840x2160 59.94p/29.97p 100 Mbps 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3874,6 +4010,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 3840x2160 59.94p/23.98p 100 Mbps 59.94Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3901,6 +4038,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 200p/59.94p 100 Mbps angle-of-view-priority 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3928,6 +4066,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 240p/59.94p speed-priority 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3952,6 +4091,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 200p/29.97p 100 Mbps angle-of-view-priority 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3979,6 +4119,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 240p/29.97p speed-priority 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4003,6 +4144,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 200p/23.98p 100 Mbps angle-of-view-priority 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4030,6 +4172,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 240p/23.98p speed-priority 59.94Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4054,6 +4197,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 3840x2160 50p/25p 100 Mbps 50.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4081,6 +4225,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 200p/50p 100 Mbps angle-of-view-priority 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4108,6 +4253,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 240p/50p speed-priority 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4132,6 +4278,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 200p/25p 100 Mbps angle-of-view-priority 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4159,6 +4306,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 240p/25p speed-priority 50.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4183,6 +4331,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 4096x2160 60p/24p 100 Mbps 24.00Hz",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -4210,6 +4359,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 3840x2160 60p/24p 100 Mbps 24.00Hz",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4237,6 +4387,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 200p/24p 100 Mbps angle-of-view-priority 24.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4264,6 +4415,7 @@
    },
    {
     "mode": "MP4 (LPCM) VFR 1920x1080 240p/24p speed-priority 24.00Hz",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4288,6 +4440,7 @@
    },
    {
     "mode": "MOV VFR 3840x2160 59.94p/29.97p 100 Mbps 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4315,6 +4468,7 @@
    },
    {
     "mode": "MOV VFR 3840x2160 59.94p/23.98p 100 Mbps 59.94Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4342,6 +4496,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 200p/59.94p 100 Mbps angle-of-view-priority 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4369,6 +4524,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 240p/59.94p speed-priority 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4393,6 +4549,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 200p/29.97p 100 Mbps angle-of-view-priority 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4420,6 +4577,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 240p/29.97p speed-priority 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4444,6 +4602,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 200p/23.98p 100 Mbps angle-of-view-priority 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4471,6 +4630,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 240p/23.98p speed-priority 59.94Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4495,6 +4655,7 @@
    },
    {
     "mode": "MOV VFR 3840x2160 50p/25p 100 Mbps 50.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4522,6 +4683,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 200p/50p 100 Mbps angle-of-view-priority 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4549,6 +4711,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 240p/50p speed-priority 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4573,6 +4736,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 200p/25p 100 Mbps angle-of-view-priority 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4600,6 +4764,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 240p/25p speed-priority 50.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4624,6 +4789,7 @@
    },
    {
     "mode": "MOV VFR 4096x2160 60p/24p 100 Mbps 24.00Hz",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -4651,6 +4817,7 @@
    },
    {
     "mode": "MOV VFR 3840x2160 60p/24p 100 Mbps 24.00Hz",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4678,6 +4845,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 200p/24p 100 Mbps angle-of-view-priority 24.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4705,6 +4873,7 @@
    },
    {
     "mode": "MOV VFR 1920x1080 240p/24p speed-priority 24.00Hz",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4729,6 +4898,7 @@
    },
    {
     "mode": "AVCHD VFR 1920x1080 59.94i 24 Mbps [FHD/24M/30p] VFR 2-60fps 59.94Hz sensor 30 fps",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4757,6 +4927,7 @@
    },
    {
     "mode": "AVCHD VFR 1920x1080 23.98p 24 Mbps [FHD/24M/24p] VFR 2-60fps 59.94Hz",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4784,6 +4955,7 @@
    },
    {
     "mode": "AVCHD VFR 1920x1080 50i 24 Mbps [FHD/24M/25p] VFR 2-60fps 50.00Hz sensor 25 fps",
+    "container": "AVCHD",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -279,6 +279,7 @@
   "modes": [
    {
     "mode": "Internal SxS XAVC 4K / QFHD recording family",
+    "container": "MXF / SxS",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -309,6 +310,7 @@
    },
    {
     "mode": "Internal SxS HD MPEG HD422 / Apple ProRes family",
+    "container": "MXF / MOV / SxS",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -339,6 +341,7 @@
    },
    {
     "mode": "6K 3:2 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6048,
     "height": 4032,
     "areaMm": null,
@@ -372,6 +375,7 @@
    },
    {
     "mode": "6K 3:2 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6048,
     "height": 4032,
     "areaMm": null,
@@ -402,6 +406,7 @@
    },
    {
     "mode": "4K 17:9 · RAW SQ · AXS-R7",
+    "container": "RAW / AXS",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -432,6 +437,7 @@
    },
    {
     "mode": "4K 6:5 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 3432,
     "areaMm": null,
@@ -465,6 +471,7 @@
    },
    {
     "mode": "Internal SxS HD Apple ProRes 422 Proxy",
+    "container": "MOV / SxS",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -498,6 +505,7 @@
    },
    {
     "mode": "6K 3:2 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6048,
     "height": 4032,
     "areaMm": null,
@@ -531,6 +539,7 @@
    },
    {
     "mode": "6K 2.39:1 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6048,
     "height": 2534,
     "areaMm": null,
@@ -564,6 +573,7 @@
    },
    {
     "mode": "6K 2.39:1 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6048,
     "height": 2534,
     "areaMm": null,
@@ -597,6 +607,7 @@
    },
    {
     "mode": "6K 17:9 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6054,
     "height": 3192,
     "areaMm": null,
@@ -630,6 +641,7 @@
    },
    {
     "mode": "6K 17:9 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6054,
     "height": 3192,
     "areaMm": null,
@@ -663,6 +675,7 @@
    },
    {
     "mode": "6K 1.85:1 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6054,
     "height": 3272,
     "areaMm": null,
@@ -696,6 +709,7 @@
    },
    {
     "mode": "6K 1.85:1 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6054,
     "height": 3272,
     "areaMm": null,
@@ -729,6 +743,7 @@
    },
    {
     "mode": "5.7K 16:9 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 5674,
     "height": 3192,
     "areaMm": null,
@@ -761,6 +776,7 @@
    },
    {
     "mode": "5.7K 16:9 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 5674,
     "height": 3192,
     "areaMm": null,
@@ -793,6 +809,7 @@
    },
    {
     "mode": "4K 4:3 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 3024,
     "areaMm": null,
@@ -826,6 +843,7 @@
    },
    {
     "mode": "4K 4:3 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 3024,
     "areaMm": null,
@@ -859,6 +877,7 @@
    },
    {
     "mode": "4K 6:5 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 3432,
     "areaMm": null,
@@ -892,6 +911,7 @@
    },
    {
     "mode": "4K 6:5 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 3432,
     "areaMm": null,
@@ -925,6 +945,7 @@
    },
    {
     "mode": "4K 17:9 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -956,6 +977,7 @@
    },
    {
     "mode": "4K 17:9 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -987,6 +1009,7 @@
    },
    {
     "mode": "4K 2.39:1 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 1716,
     "areaMm": null,
@@ -1018,6 +1041,7 @@
    },
    {
     "mode": "4K 2.39:1 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 1716,
     "areaMm": null,
@@ -1049,6 +1073,7 @@
    },
    {
     "mode": "3.8K 16:9 · X-OCN ST · AXS-R7",
+    "container": "MXF / AXS",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1079,6 +1104,7 @@
    },
    {
     "mode": "3.8K 16:9 · X-OCN LT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1109,6 +1135,7 @@
    },
    {
     "mode": "6K 2.39:1 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6048,
     "height": 2534,
     "areaMm": null,
@@ -1142,6 +1169,7 @@
    },
    {
     "mode": "6K 17:9 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6054,
     "height": 3192,
     "areaMm": null,
@@ -1175,6 +1203,7 @@
    },
    {
     "mode": "6K 1.85:1 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 6054,
     "height": 3272,
     "areaMm": null,
@@ -1208,6 +1237,7 @@
    },
    {
     "mode": "5.7K 16:9 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 5674,
     "height": 3192,
     "areaMm": null,
@@ -1240,6 +1270,7 @@
    },
    {
     "mode": "4K 17:9 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1271,6 +1302,7 @@
    },
    {
     "mode": "4K 2.39:1 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 1716,
     "areaMm": null,
@@ -1302,6 +1334,7 @@
    },
    {
     "mode": "3.8K 16:9 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1332,6 +1365,7 @@
    },
    {
     "mode": "3.8K 16:9 · RAW SQ · AXS-R7",
+    "container": "RAW / AXS",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1362,6 +1396,7 @@
    },
    {
     "mode": "4K 4:3 · X-OCN XT · AXS-R7",
+    "container": "MXF / AXS",
     "width": 4096,
     "height": 3024,
     "areaMm": null,

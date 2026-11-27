@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -239,6 +239,7 @@
   "modes": [
    {
     "mode": "R3D NE 12-bit R3D RAW video (RED-derived)",
+    "container": "R3D",
     "width": 6048,
     "height": 3402,
     "areaMm": null,
@@ -270,6 +271,7 @@
    },
    {
     "mode": "N-RAW 12-bit NEV raw video",
+    "container": "NEV",
     "width": 6048,
     "height": 3402,
     "areaMm": null,
@@ -301,6 +303,7 @@
    },
    {
     "mode": "Apple ProRes RAW HQ 12-bit MOV raw video",
+    "container": "MOV",
     "width": 6048,
     "height": 3402,
     "areaMm": null,
@@ -327,6 +330,7 @@
    },
    {
     "mode": "Apple ProRes 422 HQ 10-bit MOV",
+    "container": "MOV",
     "width": 5376,
     "height": 3024,
     "areaMm": null,
@@ -353,6 +357,7 @@
    },
    {
     "mode": "H.265/HEVC 10-bit MOV",
+    "container": "MOV",
     "width": 5376,
     "height": 3024,
     "areaMm": null,
@@ -384,6 +389,7 @@
    },
    {
     "mode": "H.265/HEVC 8-bit MOV",
+    "container": "MOV",
     "width": 5376,
     "height": 3024,
     "areaMm": null,
@@ -415,6 +421,7 @@
    },
    {
     "mode": "H.264/AVC 8-bit MP4 Full HD and slow motion",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -446,6 +453,7 @@
    },
    {
     "mode": "R3D NE 12-bit R3D RAW video, FX 4032x2268",
+    "container": "R3D",
     "width": 4032,
     "height": 2268,
     "areaMm": null,
@@ -477,6 +485,7 @@
    },
    {
     "mode": "R3D NE 12-bit R3D RAW video, DX 3984x2240",
+    "container": "R3D",
     "width": 3984,
     "height": 2240,
     "areaMm": null,
@@ -510,6 +519,7 @@
    },
    {
     "mode": "N-RAW 12-bit NEV raw video, FX 4032x2268",
+    "container": "NEV",
     "width": 4032,
     "height": 2268,
     "areaMm": null,
@@ -541,6 +551,7 @@
    },
    {
     "mode": "N-RAW 12-bit NEV raw video, DX 3984x2240",
+    "container": "NEV",
     "width": 3984,
     "height": 2240,
     "areaMm": null,
@@ -574,6 +585,7 @@
    },
    {
     "mode": "Apple ProRes RAW HQ 12-bit MOV raw video, FX 4032x2268",
+    "container": "MOV",
     "width": 4032,
     "height": 2268,
     "areaMm": null,
@@ -602,6 +614,7 @@
    },
    {
     "mode": "Apple ProRes RAW HQ 12-bit MOV raw video, DX 3984x2240",
+    "container": "MOV",
     "width": 3984,
     "height": 2240,
     "areaMm": null,
@@ -630,6 +643,7 @@
    },
    {
     "mode": "Apple ProRes 422 HQ 10-bit MOV, 3840x2160",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -658,6 +672,7 @@
    },
    {
     "mode": "Apple ProRes 422 HQ 10-bit MOV, 1920x1080",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -685,6 +700,7 @@
    },
    {
     "mode": "H.265/HEVC 10-bit MOV, 3840x2160",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -718,6 +734,7 @@
    },
    {
     "mode": "H.265/HEVC 10-bit MOV, 1920x1080",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -753,6 +770,7 @@
    },
    {
     "mode": "H.265/HEVC 8-bit MOV, 3840x2160",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -786,6 +804,7 @@
    },
    {
     "mode": "H.265/HEVC 8-bit MOV, 1920x1080",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -821,6 +840,7 @@
    },
    {
     "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 29.97p x4 (slow-motion)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -848,6 +868,7 @@
    },
    {
     "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 25p x4 (slow-motion)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -875,6 +896,7 @@
    },
    {
     "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 23.976p x5 (slow-motion)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

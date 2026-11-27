@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -177,6 +177,7 @@
   "modes": [
    {
     "mode": "LF 3:2 Open Gate",
+    "container": "MXF",
     "width": 4448,
     "height": 3096,
     "areaMm": [
@@ -213,6 +214,7 @@
    },
    {
     "mode": "LF 3:2 Open Gate",
+    "container": "MXF",
     "width": 4448,
     "height": 3096,
     "areaMm": [
@@ -252,6 +254,7 @@
    },
    {
     "mode": "LF 3:2 Open Gate",
+    "container": "MXF",
     "width": 4448,
     "height": 3096,
     "areaMm": [
@@ -291,6 +294,7 @@
    },
    {
     "mode": "LF 3:2 Open Gate",
+    "container": "MXF",
     "width": 4448,
     "height": 3096,
     "areaMm": [
@@ -330,6 +334,7 @@
    },
    {
     "mode": "LF 2.39:1",
+    "container": "MXF",
     "width": 4448,
     "height": 1856,
     "areaMm": [
@@ -366,6 +371,7 @@
    },
    {
     "mode": "LF 2.39:1",
+    "container": "MXF",
     "width": 4448,
     "height": 1856,
     "areaMm": [
@@ -405,6 +411,7 @@
    },
    {
     "mode": "LF 2.39:1",
+    "container": "MXF",
     "width": 4448,
     "height": 1856,
     "areaMm": [
@@ -444,6 +451,7 @@
    },
    {
     "mode": "LF 2.39:1",
+    "container": "MXF",
     "width": 4448,
     "height": 1856,
     "areaMm": [
@@ -483,6 +491,7 @@
    },
    {
     "mode": "LF 16:9 UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -519,6 +528,7 @@
    },
    {
     "mode": "LF 16:9 UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -558,6 +568,7 @@
    },
    {
     "mode": "LF 16:9 UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -597,6 +608,7 @@
    },
    {
     "mode": "LF 16:9 UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -636,6 +648,7 @@
    },
    {
     "mode": "LF 4.3K→UHD Downsampled",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -675,6 +688,7 @@
    },
    {
     "mode": "LF 4.3K→UHD Downsampled",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -714,6 +728,7 @@
    },
    {
     "mode": "LF 4.3K→UHD Downsampled",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -753,6 +768,7 @@
    },
    {
     "mode": "LF 4.3K→HD Downsampled",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -792,6 +808,7 @@
    },
    {
     "mode": "LF 4.3K→HD Downsampled",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -831,6 +848,7 @@
    },
    {
     "mode": "LF 4.3K→HD Downsampled",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -870,6 +888,7 @@
    },
    {
     "mode": "LF 3.8K→2K Downsampled",
+    "container": "MXF",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -909,6 +928,7 @@
    },
    {
     "mode": "LF 3.8K→2K Downsampled",
+    "container": "MXF",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -948,6 +968,7 @@
    },
    {
     "mode": "LF 3.8K→2K Downsampled",
+    "container": "MXF",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -987,6 +1008,7 @@
    },
    {
     "mode": "LF 3.8K→HD Downsampled",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1026,6 +1048,7 @@
    },
    {
     "mode": "LF 3.8K→HD Downsampled",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1065,6 +1088,7 @@
    },
    {
     "mode": "LF 3.8K→HD Downsampled",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1104,6 +1128,7 @@
    },
    {
     "mode": "LF 1:1 Anamorphic",
+    "container": "MXF",
     "width": 2880,
     "height": 2880,
     "areaMm": [
@@ -1140,6 +1165,7 @@
    },
    {
     "mode": "LF 1:1 Anamorphic",
+    "container": "MXF",
     "width": 2880,
     "height": 2880,
     "areaMm": [
@@ -1179,6 +1205,7 @@
    },
    {
     "mode": "LF 1:1 Anamorphic",
+    "container": "MXF",
     "width": 2880,
     "height": 2880,
     "areaMm": [
@@ -1218,6 +1245,7 @@
    },
    {
     "mode": "LF 1:1 Anamorphic",
+    "container": "MXF",
     "width": 2880,
     "height": 2880,
     "areaMm": [
@@ -1257,6 +1285,7 @@
    },
    {
     "mode": "S35 3:2 Open Gate",
+    "container": "MXF",
     "width": 3424,
     "height": 2202,
     "areaMm": [
@@ -1293,6 +1322,7 @@
    },
    {
     "mode": "S35 16:9",
+    "container": "MXF",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1332,6 +1362,7 @@
    },
    {
     "mode": "S35 16:9",
+    "container": "MXF",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1371,6 +1402,7 @@
    },
    {
     "mode": "S35 16:9",
+    "container": "MXF",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1410,6 +1442,7 @@
    },
    {
     "mode": "S35 4:3",
+    "container": "MXF",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1449,6 +1482,7 @@
    },
    {
     "mode": "S35 4:3",
+    "container": "MXF",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1488,6 +1522,7 @@
    },
    {
     "mode": "S35 4:3",
+    "container": "MXF",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1527,6 +1562,7 @@
    },
    {
     "mode": "S35 16:9→HD",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1566,6 +1602,7 @@
    },
    {
     "mode": "S35 16:9→HD",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1605,6 +1642,7 @@
    },
    {
     "mode": "S35 16:9→HD",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1644,6 +1682,7 @@
    },
    {
     "mode": "LF 1.89:1",
+    "container": "MXF",
     "width": 4448,
     "height": 2346,
     "areaMm": [

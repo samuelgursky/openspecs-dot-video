@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -207,6 +207,7 @@
   "modes": [
    {
     "mode": "4K DCI Cinema RAW Light 12-bit",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -237,6 +238,7 @@
    },
    {
     "mode": "4K DCI Cinema RAW Light 50/59.94p",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -265,6 +267,7 @@
    },
    {
     "mode": "4K UHD MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -297,6 +300,7 @@
    },
    {
     "mode": "HD MP4",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -329,6 +333,7 @@
    },
    {
     "mode": "4K UHD XF-AVC",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -362,6 +367,7 @@
    },
    {
     "mode": "HD XF-AVC",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -395,6 +401,7 @@
    },
    {
     "mode": "HD XF-AVC interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -424,6 +431,7 @@
    },
    {
     "mode": "2K Proxy MP4",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -456,6 +464,7 @@
    },
    {
     "mode": "2K Proxy XF-AVC",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -489,6 +498,7 @@
    },
    {
     "mode": "HD MP4 Slow Motion Recording",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -521,6 +531,7 @@
    },
    {
     "mode": "HD XF-AVC Slow Motion Recording",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

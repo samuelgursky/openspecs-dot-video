@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -297,6 +297,7 @@
   "modes": [
    {
     "mode": "XAVC QFHD Long GOP",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -326,6 +327,7 @@
    },
    {
     "mode": "XAVC HD 1920 Long GOP",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -357,6 +359,7 @@
    },
    {
     "mode": "XAVC HD 1280 Long GOP",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -385,6 +388,7 @@
    },
    {
     "mode": "AVCHD 1080 PS",
+    "container": "MTS",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -413,6 +417,7 @@
    },
    {
     "mode": "AVCHD 1080 FX/FH",
+    "container": "MTS",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -444,6 +449,7 @@
    },
    {
     "mode": "AVCHD 720 FX/FH/HQ",
+    "container": "MTS",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -472,6 +478,7 @@
    },
    {
     "mode": "External 12-bit linear RAW output (CBKZ-FS5RIF)",
+    "container": "External RAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -504,6 +511,7 @@
    },
    {
     "mode": "External 12-bit linear RAW output, 2K (CBKZ-FS5RIF)",
+    "container": "External RAW",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -536,6 +544,7 @@
    },
    {
     "mode": "XAVC HD High Frame Rate 120/100 fps (CBKZ-FS5HFR)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -571,6 +580,7 @@
    },
    {
     "mode": "MPEG HD422 1920x1080 (CBKZ-SLMP)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -605,6 +615,7 @@
    },
    {
     "mode": "MPEG HD422 1280x720 (CBKZ-SLMP)",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -636,6 +647,7 @@
    },
    {
     "mode": "MPEG HD420 HQ 1920x1080 (CBKZ-SLMP)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -670,6 +682,7 @@
    },
    {
     "mode": "MPEG HD420 HQ 1440x1080 (CBKZ-SLMP)",
+    "container": "MXF",
     "width": 1440,
     "height": 1080,
     "areaMm": null,
@@ -701,6 +714,7 @@
    },
    {
     "mode": "MPEG HD420 HQ 1280x720 (CBKZ-SLMP)",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,

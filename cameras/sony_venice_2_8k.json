@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -212,6 +212,7 @@
   "modes": [
    {
     "mode": "8.6K 3:2 Full Frame",
+    "container": "MXF / AXS",
     "width": 8640,
     "height": 5760,
     "areaMm": [
@@ -243,6 +244,7 @@
    },
    {
     "mode": "8.6K 17:9 Full Frame",
+    "container": "MXF / AXS",
     "width": 8640,
     "height": 4556,
     "areaMm": [
@@ -276,6 +278,7 @@
    },
    {
     "mode": "8.2K 17:9 Full Frame",
+    "container": "MXF / AXS",
     "width": 8192,
     "height": 4320,
     "areaMm": [
@@ -310,6 +313,7 @@
    },
    {
     "mode": "8.2K 2.39:1 Full Frame",
+    "container": "MXF / AXS",
     "width": 8192,
     "height": 3432,
     "areaMm": [
@@ -345,6 +349,7 @@
    },
    {
     "mode": "8.1K 16:9 Full Frame",
+    "container": "MXF / AXS",
     "width": 8100,
     "height": 4556,
     "areaMm": [
@@ -377,6 +382,7 @@
    },
    {
     "mode": "7.6K 16:9 Full Frame",
+    "container": "MXF / AXS",
     "width": 7680,
     "height": 4320,
     "areaMm": [
@@ -410,6 +416,7 @@
    },
    {
     "mode": "5.8K 6:5 Anamorphic",
+    "container": "MXF / AXS",
     "width": 5792,
     "height": 4854,
     "areaMm": [
@@ -442,6 +449,7 @@
    },
    {
     "mode": "5.8K 4:3 Anamorphic",
+    "container": "MXF / AXS",
     "width": 5792,
     "height": 4276,
     "areaMm": [
@@ -477,6 +485,7 @@
    },
    {
     "mode": "5.8K 17:9 Super 35",
+    "container": "MXF / AXS",
     "width": 5792,
     "height": 3056,
     "areaMm": [
@@ -511,6 +520,7 @@
    },
    {
     "mode": "5.5K 2.39:1 Super 35",
+    "container": "MXF / AXS",
     "width": 5480,
     "height": 2296,
     "areaMm": [
@@ -546,6 +556,7 @@
    },
    {
     "mode": "5.4K 16:9 Super 35",
+    "container": "MXF / AXS",
     "width": 5434,
     "height": 3056,
     "areaMm": [

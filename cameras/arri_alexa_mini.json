@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -245,6 +245,7 @@
   "modes": [
    {
     "mode": "HD 16:9",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -283,6 +284,7 @@
    },
    {
     "mode": "HD 16:9",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -321,6 +323,7 @@
    },
    {
     "mode": "HD 16:9",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -359,6 +362,7 @@
    },
    {
     "mode": "HD 16:9",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -397,6 +401,7 @@
    },
    {
     "mode": "HD 16:9",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -435,6 +440,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -474,6 +480,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -513,6 +520,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -552,6 +560,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -591,6 +600,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -630,6 +640,7 @@
    },
    {
     "mode": "HD Ana.",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -671,6 +682,7 @@
    },
    {
     "mode": "HD Ana.",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -712,6 +724,7 @@
    },
    {
     "mode": "HD Ana.",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -753,6 +766,7 @@
    },
    {
     "mode": "HD Ana.",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -794,6 +808,7 @@
    },
    {
     "mode": "HD Ana.",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -835,6 +850,7 @@
    },
    {
     "mode": "2K 16:9",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -873,6 +889,7 @@
    },
    {
     "mode": "2K 16:9",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -911,6 +928,7 @@
    },
    {
     "mode": "2K 16:9",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -949,6 +967,7 @@
    },
    {
     "mode": "2K 16:9",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -987,6 +1006,7 @@
    },
    {
     "mode": "2K 16:9",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -1025,6 +1045,7 @@
    },
    {
     "mode": "2.39:1 2K Ana.",
+    "container": "MOV",
     "width": 2048,
     "height": 858,
     "areaMm": [
@@ -1066,6 +1087,7 @@
    },
    {
     "mode": "2.39:1 2K Ana.",
+    "container": "MOV",
     "width": 2048,
     "height": 858,
     "areaMm": [
@@ -1107,6 +1129,7 @@
    },
    {
     "mode": "2.39:1 2K Ana.",
+    "container": "MOV",
     "width": 2048,
     "height": 858,
     "areaMm": [
@@ -1148,6 +1171,7 @@
    },
    {
     "mode": "2.39:1 2K Ana.",
+    "container": "MOV",
     "width": 2048,
     "height": 858,
     "areaMm": [
@@ -1189,6 +1213,7 @@
    },
    {
     "mode": "2.39:1 2K Ana.",
+    "container": "MOV",
     "width": 2048,
     "height": 858,
     "areaMm": [
@@ -1230,6 +1255,7 @@
    },
    {
     "mode": "3.2K Native",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1268,6 +1294,7 @@
    },
    {
     "mode": "3.2K Native",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1306,6 +1333,7 @@
    },
    {
     "mode": "3.2K Native",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1344,6 +1372,7 @@
    },
    {
     "mode": "3.2K Native",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1382,6 +1411,7 @@
    },
    {
     "mode": "3.2K Native",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -1420,6 +1450,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1458,6 +1489,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1496,6 +1528,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1534,6 +1567,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1572,6 +1606,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1610,6 +1645,7 @@
    },
    {
     "mode": "4:3 2.8K",
+    "container": "MOV",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1651,6 +1687,7 @@
    },
    {
     "mode": "4:3 2.8K",
+    "container": "MOV",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1692,6 +1729,7 @@
    },
    {
     "mode": "4:3 2.8K",
+    "container": "MOV",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1733,6 +1771,7 @@
    },
    {
     "mode": "4:3 2.8K",
+    "container": "MOV",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1774,6 +1813,7 @@
    },
    {
     "mode": "4:3 2.8K",
+    "container": "MOV",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1815,6 +1855,7 @@
    },
    {
     "mode": "Open Gate 3.4K",
+    "container": "MXF",
     "width": 3424,
     "height": 2202,
     "areaMm": [
@@ -1854,6 +1895,7 @@
    },
    {
     "mode": "Open Gate 3.4K",
+    "container": "MXF",
     "width": 2880,
     "height": 2160,
     "areaMm": [
@@ -1893,6 +1935,7 @@
    },
    {
     "mode": "Open Gate 3.4K",
+    "container": "MXF",
     "width": 2560,
     "height": 2145,
     "areaMm": [
@@ -1932,6 +1975,7 @@
    },
    {
     "mode": "Open Gate 3.4K",
+    "container": "MXF",
     "width": 1920,
     "height": 2160,
     "areaMm": [
@@ -1971,6 +2015,7 @@
    },
    {
     "mode": "16:9 2.8K",
+    "container": "MXF",
     "width": 2880,
     "height": 1620,
     "areaMm": [

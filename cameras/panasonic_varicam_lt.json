@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -474,6 +474,7 @@
   "modes": [
    {
     "mode": "DCI 4K AVC-Intra4K 422 progressive",
+    "container": "MXF / P2",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -501,6 +502,7 @@
    },
    {
     "mode": "DCI 2K AVC-Intra2K 444 progressive",
+    "container": "MXF / P2",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -528,6 +530,7 @@
    },
    {
     "mode": "4K 12-bit SDI RAW",
+    "container": "SDI RAW output",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -555,6 +558,7 @@
    },
    {
     "mode": "HD AVC-Intra100 interlaced",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -580,6 +584,7 @@
    },
    {
     "mode": "AVC-LongG6 proxy (sub recorder)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -609,6 +614,7 @@
    },
    {
     "mode": "DCI 4K AVC-Intra4K-LT progressive",
+    "container": "MXF / P2",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -638,6 +644,7 @@
    },
    {
     "mode": "UHD AVC-Intra4K 422 progressive",
+    "container": "MXF / P2",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -664,6 +671,7 @@
    },
    {
     "mode": "UHD AVC-Intra4K-LT progressive",
+    "container": "MXF / P2",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -692,6 +700,7 @@
    },
    {
     "mode": "DCI 2K AVC-Intra2K 422 progressive",
+    "container": "MXF / P2",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -721,6 +730,7 @@
    },
    {
     "mode": "DCI 2K ProRes 4444 XQ progressive",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -748,6 +758,7 @@
    },
    {
     "mode": "DCI 2K ProRes 4444 progressive",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -775,6 +786,7 @@
    },
    {
     "mode": "DCI 2K ProRes 422 HQ progressive",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -804,6 +816,7 @@
    },
    {
     "mode": "DCI 2K ProRes 422 progressive",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -833,6 +846,7 @@
    },
    {
     "mode": "DCI 2K ProRes 422 LT progressive",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -862,6 +876,7 @@
    },
    {
     "mode": "DCI 2K centre crop AVC-Intra2K 422 progressive",
+    "container": "MXF / P2",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -891,6 +906,7 @@
    },
    {
     "mode": "DCI 2K centre crop AVC-Intra2K-LT progressive",
+    "container": "MXF / P2",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -920,6 +936,7 @@
    },
    {
     "mode": "HD AVC-Intra444 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -946,6 +963,7 @@
    },
    {
     "mode": "HD AVC-Intra422 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -974,6 +992,7 @@
    },
    {
     "mode": "HD AVC-Intra100 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1002,6 +1021,7 @@
    },
    {
     "mode": "HD AVC-LongG50 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1028,6 +1048,7 @@
    },
    {
     "mode": "HD AVC-LongG25 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1056,6 +1077,7 @@
    },
    {
     "mode": "HD ProRes 4444 XQ progressive",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1082,6 +1104,7 @@
    },
    {
     "mode": "HD ProRes 4444 progressive",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1108,6 +1131,7 @@
    },
    {
     "mode": "HD ProRes 422 HQ progressive",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1136,6 +1160,7 @@
    },
    {
     "mode": "HD ProRes 422 progressive",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1164,6 +1189,7 @@
    },
    {
     "mode": "HD ProRes 422 LT progressive",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1192,6 +1218,7 @@
    },
    {
     "mode": "HD centre crop AVC-Intra422 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1220,6 +1247,7 @@
    },
    {
     "mode": "HD centre crop AVC-Intra-LT progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1248,6 +1276,7 @@
    },
    {
     "mode": "HD centre crop AVC-Intra100 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1276,6 +1305,7 @@
    },
    {
     "mode": "HD centre crop AVC-LongG50 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1303,6 +1333,7 @@
    },
    {
     "mode": "HD centre crop AVC-LongG25 progressive",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1331,6 +1362,7 @@
    },
    {
     "mode": "4K 10-bit SDI RAW",
+    "container": "SDI RAW output",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1360,6 +1392,7 @@
    },
    {
     "mode": "UHD 12-bit SDI RAW",
+    "container": "SDI RAW output",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1386,6 +1419,7 @@
    },
    {
     "mode": "UHD 10-bit SDI RAW",
+    "container": "SDI RAW output",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1414,6 +1448,7 @@
    },
    {
     "mode": "2K 10-bit SDI RAW centre crop",
+    "container": "SDI RAW output",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1443,6 +1478,7 @@
    },
    {
     "mode": "HD 10-bit SDI RAW centre crop",
+    "container": "SDI RAW output",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1471,6 +1507,7 @@
    },
    {
     "mode": "HD ProRes 422 HQ interlaced",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1496,6 +1533,7 @@
    },
    {
     "mode": "HD ProRes 422 interlaced",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1521,6 +1559,7 @@
    },
    {
     "mode": "HD ProRes 422 LT interlaced",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1546,6 +1585,7 @@
    },
    {
     "mode": "HD AVC-LongG50 interlaced",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1571,6 +1611,7 @@
    },
    {
     "mode": "HD AVC-LongG25 interlaced",
+    "container": "MXF / P2",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

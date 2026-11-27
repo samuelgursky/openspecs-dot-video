@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -170,6 +170,7 @@
   "modes": [
    {
     "mode": "HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -192,7 +193,7 @@
     "mbpsScalesWithFps": true,
     "licensed": false,
     "licenses": null,
-    "highSpeedLicenseAboveFps": null,
+    "highSpeedLicenseAboveFps": 100,
     "rates": [
      23.976,
      24,
@@ -208,6 +209,7 @@
    },
    {
     "mode": "HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -230,7 +232,7 @@
     "mbpsScalesWithFps": true,
     "licensed": false,
     "licenses": null,
-    "highSpeedLicenseAboveFps": null,
+    "highSpeedLicenseAboveFps": 100,
     "rates": [
      23.976,
      24,
@@ -246,6 +248,7 @@
    },
    {
     "mode": "HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -286,6 +289,7 @@
    },
    {
     "mode": "HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -299,7 +303,16 @@
     "maxFps": 200,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 137
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 200
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      297.27,
@@ -326,6 +339,7 @@
    },
    {
     "mode": "HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -339,7 +353,16 @@
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 91
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 120
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      445.91,
@@ -366,6 +389,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -388,7 +412,7 @@
     "mbpsScalesWithFps": true,
     "licensed": false,
     "licenses": null,
-    "highSpeedLicenseAboveFps": null,
+    "highSpeedLicenseAboveFps": 100,
     "rates": [
      23.976,
      24,
@@ -404,6 +428,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -426,7 +451,7 @@
     "mbpsScalesWithFps": true,
     "licensed": false,
     "licenses": null,
-    "highSpeedLicenseAboveFps": null,
+    "highSpeedLicenseAboveFps": 100,
     "rates": [
      23.976,
      24,
@@ -442,6 +467,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -482,6 +508,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -495,7 +522,16 @@
     "maxFps": 200,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 137
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 200
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      297.27,
@@ -522,6 +558,7 @@
    },
    {
     "mode": "Super 16 HD",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -535,7 +572,16 @@
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 91
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 120
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      445.91,
@@ -562,6 +608,7 @@
    },
    {
     "mode": "2K",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -602,6 +649,7 @@
    },
    {
     "mode": "2K",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -642,6 +690,7 @@
    },
    {
     "mode": "2K",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -655,7 +704,16 @@
     "maxFps": 200,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 181
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 200
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      225.49,
@@ -682,6 +740,7 @@
    },
    {
     "mode": "2K",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -695,7 +754,16 @@
     "maxFps": 200,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 120
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 200
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      338.23,
@@ -722,6 +790,7 @@
    },
    {
     "mode": "2K",
+    "container": "MOV",
     "width": 2048,
     "height": 1152,
     "areaMm": [
@@ -735,7 +804,16 @@
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 80
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 120
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      507.34,
@@ -762,6 +840,7 @@
    },
    {
     "mode": "3.2K",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -802,6 +881,7 @@
    },
    {
     "mode": "3.2K",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -842,6 +922,7 @@
    },
    {
     "mode": "3.2K",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -883,6 +964,7 @@
    },
    {
     "mode": "3.2K",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -896,7 +978,16 @@
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 49
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 60
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      825.75,
@@ -924,6 +1015,7 @@
    },
    {
     "mode": "3.2K",
+    "container": "MOV",
     "width": 3200,
     "height": 1800,
     "areaMm": [
@@ -961,6 +1053,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1001,6 +1094,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1041,6 +1135,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1054,7 +1149,16 @@
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 51
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 60
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      792.72,
@@ -1082,6 +1186,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1095,7 +1200,16 @@
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 34
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 60
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      1189.09,
@@ -1123,6 +1237,7 @@
    },
    {
     "mode": "4K UHD",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1136,7 +1251,16 @@
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 22
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 30
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      1783.63,
@@ -1160,6 +1284,7 @@
    },
    {
     "mode": "2.8K 16:9",
+    "container": "MXF",
     "width": 2880,
     "height": 1620,
     "areaMm": [
@@ -1173,7 +1298,16 @@
     "maxFps": 48,
     "slowQuick": false,
     "sqMaxFps": null,
-    "fpsByMedia": null,
+    "fpsByMedia": [
+     {
+      "media": "CFast 2.0 60 GB",
+      "max": 27
+     },
+     {
+      "media": "CFast 2.0 120 GB or larger",
+      "max": 48
+     }
+    ],
     "overdriveFpsByMedia": null,
     "mbps": [
      1343.88,
@@ -1197,6 +1331,7 @@
    },
    {
     "mode": "MPEG-2 HD",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1229,6 +1364,7 @@
    },
    {
     "mode": "MPEG-2 HD interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": [

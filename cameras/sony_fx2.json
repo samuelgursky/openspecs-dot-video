@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -315,6 +315,7 @@
   "modes": [
    {
     "mode": "UHD 4K XAVC HS 4:2:2 10-bit",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -344,6 +345,7 @@
    },
    {
     "mode": "UHD 4K XAVC HS 4:2:0 10-bit",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -373,6 +375,7 @@
    },
    {
     "mode": "UHD 4K XAVC S 4:2:2 10-bit",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -404,6 +407,7 @@
    },
    {
     "mode": "UHD 4K XAVC S 4:2:0 8-bit",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -435,6 +439,7 @@
    },
    {
     "mode": "HD XAVC S 4:2:2 10-bit",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -466,6 +471,7 @@
    },
    {
     "mode": "HD XAVC S 4:2:0 8-bit",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -499,6 +505,7 @@
    },
    {
     "mode": "UHD 4K XAVC S-I 4:2:2 10-bit",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -536,6 +543,7 @@
    },
    {
     "mode": "HD XAVC S-I 4:2:2 10-bit",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -573,6 +581,7 @@
    },
    {
     "mode": "DCI 4K XAVC S-I 4:2:2 10-bit",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,

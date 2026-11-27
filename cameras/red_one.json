@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -208,6 +208,7 @@
   "modes": [
    {
     "mode": "4K 2:1",
+    "container": "R3D",
     "width": 4096,
     "height": 2048,
     "areaMm": null,
@@ -236,6 +237,7 @@
    },
    {
     "mode": "4.5K WS",
+    "container": "R3D",
     "width": 4480,
     "height": 1920,
     "areaMm": null,
@@ -264,6 +266,7 @@
    },
    {
     "mode": "4K 16:9",
+    "container": "R3D",
     "width": 4096,
     "height": 2304,
     "areaMm": null,
@@ -292,6 +295,7 @@
    },
    {
     "mode": "4K HD",
+    "container": "R3D",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -320,6 +324,7 @@
    },
    {
     "mode": "4K ANA (2:1 anamorphic)",
+    "container": "R3D",
     "width": 2764,
     "height": 2304,
     "areaMm": null,
@@ -348,6 +353,7 @@
    },
    {
     "mode": "3K 2:1",
+    "container": "R3D",
     "width": 3072,
     "height": 1536,
     "areaMm": null,
@@ -378,6 +384,7 @@
    },
    {
     "mode": "3K 16:9",
+    "container": "R3D",
     "width": 3072,
     "height": 1728,
     "areaMm": null,
@@ -408,6 +415,7 @@
    },
    {
     "mode": "3K ANA (2:1 anamorphic)",
+    "container": "R3D",
     "width": 2074,
     "height": 1728,
     "areaMm": null,
@@ -438,6 +446,7 @@
    },
    {
     "mode": "2K 2:1",
+    "container": "R3D",
     "width": 2048,
     "height": 1024,
     "areaMm": null,
@@ -468,6 +477,7 @@
    },
    {
     "mode": "2K 16:9",
+    "container": "R3D",
     "width": 2048,
     "height": 1152,
     "areaMm": null,
@@ -498,6 +508,7 @@
    },
    {
     "mode": "2K ANA (2:1 anamorphic)",
+    "container": "R3D",
     "width": 1382,
     "height": 1152,
     "areaMm": null,

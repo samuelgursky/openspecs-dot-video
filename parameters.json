@@ -149,9 +149,10 @@
       "label": "Capture frame rate",
       "fields": [
         "modes[].maxFps",
-        "maxFps"
+        "maxFps",
+        "modes[].captureRates"
       ],
-      "definition": "The number of frames captured per second. Maximum values depend on the mode and the documented conditions.",
+      "definition": "The number of frames captured per second. Maximum values depend on the mode and the documented conditions. Separately listed rates are selectable capture speeds.",
       "unit": "fps"
     },
     {
@@ -175,7 +176,8 @@
         "modes[].mbpsByFps",
         "modes[].mbpsBasisFps",
         "modes[].mbpsListedFrameRatesOnly",
-        "modes[].mbpsScalesWithFps"
+        "modes[].mbpsScalesWithFps",
+        "modes[].bitrateSettingsMbps"
       ],
       "definition": "Amount of encoded data per second. Rate-specific entries retain their frame rate. A range can span several quality settings.",
       "unit": "Mb/s",
@@ -335,6 +337,24 @@
         "timecode.clockDrift"
       ],
       "definition": "The manufacturer’s specification for how far the internal timecode clock can depart from a reference over a stated interval."
+    },
+    {
+      "id": "recording.container",
+      "label": "Recording container",
+      "fields": [
+        "modes[].container"
+      ],
+      "definition": "File wrapper for a recording, for example MOV or MP4. Two modes can use the same codec in different containers."
+    },
+    {
+      "id": "recording.camera-wide",
+      "label": "Camera-wide recording specifications",
+      "fields": [
+        "videoRecording.container",
+        "videoRecording.codecs",
+        "videoRecording.maxBitrateMbps"
+      ],
+      "definition": "Supported wrappers, codec families and maximum video data rate for the camera as a whole. A mode can have a lower ceiling or a narrower choice of codecs."
     }
   ]
 }

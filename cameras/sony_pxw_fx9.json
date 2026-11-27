@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -268,6 +268,7 @@
   "modes": [
    {
     "mode": "DCI 4K XAVC-I (FFcrop 5K / S35 4K Scan)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -296,6 +297,7 @@
    },
    {
     "mode": "DCI 4K XAVC-I (FFcrop 5K / S35 4K Scan)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -324,6 +326,7 @@
    },
    {
     "mode": "DCI 4K XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -352,6 +355,7 @@
    },
    {
     "mode": "DCI 4K XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -380,6 +384,7 @@
    },
    {
     "mode": "DCI 4K XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -408,6 +413,7 @@
    },
    {
     "mode": "DCI 4K XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -436,6 +442,7 @@
    },
    {
     "mode": "UHD XAVC-I (FFcrop 5K / S35 4K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -463,6 +470,7 @@
    },
    {
     "mode": "UHD XAVC-I (FFcrop 5K / S35 4K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -490,6 +498,7 @@
    },
    {
     "mode": "UHD XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -517,6 +526,7 @@
    },
    {
     "mode": "UHD XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -544,6 +554,7 @@
    },
    {
     "mode": "UHD XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -571,6 +582,7 @@
    },
    {
     "mode": "HD XAVC-I (FFcrop 5K / S35 4K / FF 2K / S35 2K / S16 2K Scan)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -598,6 +610,7 @@
    },
    {
     "mode": "HD XAVC-I (FFcrop 5K / S35 4K / FF 2K / S35 2K / S16 2K Scan)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -625,6 +638,7 @@
    },
    {
     "mode": "HD XAVC-I 1080i",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -652,6 +666,7 @@
    },
    {
     "mode": "HD XAVC-I 1080i",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -679,6 +694,7 @@
    },
    {
     "mode": "HD XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -706,6 +722,7 @@
    },
    {
     "mode": "HD XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -733,6 +750,7 @@
    },
    {
     "mode": "HD XAVC-I (FF 6K Scan)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -760,6 +778,7 @@
    },
    {
     "mode": "UHD XAVC-L (FFcrop 5K / S35 4K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -787,6 +806,7 @@
    },
    {
     "mode": "UHD XAVC-L (FFcrop 5K / S35 4K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -814,6 +834,7 @@
    },
    {
     "mode": "UHD XAVC-L (FF 6K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -841,6 +862,7 @@
    },
    {
     "mode": "UHD XAVC-L (FF 6K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -868,6 +890,7 @@
    },
    {
     "mode": "UHD XAVC-L (FF 6K Scan)",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -895,6 +918,7 @@
    },
    {
     "mode": "HD XAVC-L 50 (scan mode per system frequency)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -926,6 +950,7 @@
    },
    {
     "mode": "HD XAVC-L 35 (scan mode per system frequency)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -957,6 +982,7 @@
    },
    {
     "mode": "HD XAVC-L 25 1080i",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -985,6 +1011,7 @@
    },
    {
     "mode": "HD MPEG HD422",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1014,6 +1041,7 @@
    },
    {
     "mode": "HD MPEG HD422",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1042,6 +1070,7 @@
    },
    {
     "mode": "HD XAVC-L 50 1080i",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1070,6 +1099,7 @@
    },
    {
     "mode": "HD XAVC-L 35 1080i",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1098,6 +1128,7 @@
    },
    {
     "mode": "XAVC Proxy 1920x1080 9 Mbps",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1125,6 +1156,7 @@
    },
    {
     "mode": "XAVC Proxy 1920x1080 9 Mbps (interlaced)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1153,6 +1185,7 @@
    },
    {
     "mode": "XAVC Proxy 1280x720 9 Mbps",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1184,6 +1217,7 @@
    },
    {
     "mode": "XAVC Proxy 1280x720 6 Mbps",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1215,6 +1249,7 @@
    },
    {
     "mode": "XAVC Proxy 640x360 3 Mbps",
+    "container": "MP4",
     "width": 640,
     "height": 360,
     "areaMm": null,

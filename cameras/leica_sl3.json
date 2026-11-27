@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -196,6 +196,7 @@
   "modes": [
    {
     "mode": "MOV C8K H.265 10-bit 4:2:0 Long GOP (35 mm)",
+    "container": "MOV",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -226,6 +227,7 @@
    },
    {
     "mode": "MOV 8K H.265 10-bit 4:2:0 Long GOP (35 mm)",
+    "container": "MOV",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -256,6 +258,7 @@
    },
    {
     "mode": "MOV C4K H.264 10-bit 4:2:2 ALL-I (35 mm / APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -290,6 +293,7 @@
    },
    {
     "mode": "MOV 4K H.264 10-bit 4:2:2 ALL-I (35 mm / APS-C)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -324,6 +328,7 @@
    },
    {
     "mode": "MOV Full HD H.264 10-bit 4:2:2 ALL-I (35 mm all rates / APS-C to 59.94p)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -360,6 +365,11 @@
    },
    {
     "mode": "MOV Full HD Slow Motion H.265 10-bit 4:2:0 Long GOP (35 mm)",
+    "container": "MOV",
+    "captureRates": [
+     100,
+     119.88
+    ],
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -388,6 +398,7 @@
    },
    {
     "mode": "MOV C4K Apple ProRes 422 HQ (35 mm / APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -427,6 +438,7 @@
    },
    {
     "mode": "MOV C6K Apple ProRes 422 HQ (35 mm)",
+    "container": "MOV",
     "width": 5776,
     "height": 3056,
     "areaMm": null,
@@ -462,6 +474,7 @@
    },
    {
     "mode": "MOV Full HD Apple ProRes 422 HQ (35 mm / APS-C)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -501,6 +514,7 @@
    },
    {
     "mode": "MP4 8K H.265 10-bit 4:2:0 Long GOP (35 mm)",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -530,6 +544,7 @@
    },
    {
     "mode": "MP4 4K H.265 10-bit 4:2:0 Long GOP (35 mm / APS-C)",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -558,6 +573,7 @@
    },
    {
     "mode": "MP4 Full HD H.264 8-bit 4:2:0 Long GOP (35 mm / APS-C)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -589,6 +605,7 @@
    },
    {
     "mode": "MOV 5.8K 4:3 H.265 10-bit 4:2:0 Long GOP (35 mm / APS-C)",
+    "container": "MOV",
     "width": 5824,
     "height": 4368,
     "areaMm": null,
@@ -620,6 +637,7 @@
    },
    {
     "mode": "MOV C4K H.265 10-bit 4:2:2 Long GOP (35 mm / APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -655,6 +673,7 @@
    },
    {
     "mode": "MOV 4K H.265 10-bit 4:2:2 Long GOP (35 mm / APS-C)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -690,6 +709,7 @@
    },
    {
     "mode": "MOV Full HD H.265 10-bit 4:2:2 Long GOP (35 mm all rates / APS-C to 59.94p)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -727,6 +747,7 @@
    },
    {
     "mode": "MOV (proxy) 2K H.265 10-bit 4:2:0 Long GOP",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -760,6 +781,7 @@
    },
    {
     "mode": "MOV (proxy) Full HD H.265 10-bit 4:2:0 Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -793,6 +815,7 @@
    },
    {
     "mode": "MP4 4K H.264 8-bit 4:2:0 Long GOP (35 mm / APS-C)",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,

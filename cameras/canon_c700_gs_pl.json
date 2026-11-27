@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -391,6 +391,7 @@
   "modes": [
    {
     "mode": "Super 35mm - 4.2K Cinema RAW to Codex CDX-36150 Recorder",
+    "container": "RMF",
     "width": 4272,
     "height": 2376,
     "areaMm": null,
@@ -421,6 +422,7 @@
    },
    {
     "mode": "Super 16mm (cropped) - 2K Cinema RAW to Codex CDX-36150 Recorder",
+    "container": "RMF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -452,6 +454,7 @@
    },
    {
     "mode": "Super 35mm - CFast XF-AVC Intra-frame, YCbCr 4:2:2 10 bit, 4096x2160 / 3840x2160",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -484,6 +487,7 @@
    },
    {
     "mode": "Super 35mm - CFast XF-AVC Intra-frame, RGB 4:4:4 12 bit",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -516,6 +520,7 @@
    },
    {
     "mode": "Super 35mm / Super 16mm (cropped) - CFast XF-AVC Long GOP, YCbCr 4:2:2 10 bit",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -548,6 +553,7 @@
    },
    {
     "mode": "Super 35mm - Apple ProRes 4444 XQ to Codex CDX-36150 Recorder",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -577,6 +583,7 @@
    },
    {
     "mode": "Super 35mm - CFast Apple ProRes 4444, RGB 4:4:4 12 bit",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -606,6 +613,7 @@
    },
    {
     "mode": "Super 35mm - CFast Apple ProRes 422 HQ, 4K/UHD",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -633,6 +641,7 @@
    },
    {
     "mode": "Super 16mm (cropped) - CFast Apple ProRes 422",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -663,6 +672,7 @@
    },
    {
     "mode": "SD card XF-AVC Proxy Long GOP",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -695,6 +705,7 @@
    },
    {
     "mode": "Super 35mm - CFast XF-AVC Intra-frame, RGB 4:4:4 10 bit",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -727,6 +738,7 @@
    },
    {
     "mode": "Super 35mm - CFast Apple ProRes 422 HQ, 2K/Full HD",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -756,6 +768,7 @@
    },
    {
     "mode": "Super 35mm - 4K Cinema RAW to Codex CDX-36150 Recorder",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -786,6 +799,7 @@
    },
    {
     "mode": "Super 35mm - 4K Cinema RAW output over SDI OUT to an external recorder",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -816,6 +830,7 @@
    },
    {
     "mode": "Super 35mm - Apple ProRes 422 HQ 4K/UHD to Codex CDX-36150 Recorder",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -845,6 +860,7 @@
    },
    {
     "mode": "Super 35mm / Super 16mm (cropped) - Apple ProRes 4444 to Codex CDX-36150 Recorder",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -874,6 +890,7 @@
    },
    {
     "mode": "Super 35mm / Super 16mm (cropped) - Apple ProRes 422 HQ 2K/Full HD to Codex CDX-36150 Recorder",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -904,6 +921,7 @@
    },
    {
     "mode": "Super 35mm - CFast XF-AVC Intra-frame, YCbCr 4:2:2 10 bit, 2048x1080 / 1920x1080",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -936,6 +954,7 @@
    },
    {
     "mode": "Super 16mm (cropped) - CFast XF-AVC Intra-frame, YCbCr 4:2:2 10 bit, 2048x1080 / 1920x1080",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -968,6 +987,7 @@
    },
    {
     "mode": "Super 35mm - 4K Cinema RAW to Codex CDX-36150 Recorder — 12-bit",
+    "container": "RMF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,

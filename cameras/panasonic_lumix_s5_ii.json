@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -210,6 +210,7 @@
   "modes": [
    {
     "mode": "6K Open Gate (3:2)",
+    "container": "MOV",
     "width": 5952,
     "height": 3968,
     "areaMm": null,
@@ -240,6 +241,7 @@
    },
    {
     "mode": "6K 17:9",
+    "container": "MOV",
     "width": 5952,
     "height": 3136,
     "areaMm": null,
@@ -270,6 +272,7 @@
    },
    {
     "mode": "5.9K 16:9",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -300,6 +303,7 @@
    },
    {
     "mode": "C4K Full-Frame",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -330,6 +334,7 @@
    },
    {
     "mode": "C4K Full-Frame",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -360,6 +365,7 @@
    },
    {
     "mode": "C4K APS-C Crop",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -390,6 +396,7 @@
    },
    {
     "mode": "C4K APS-C Crop",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -420,6 +427,7 @@
    },
    {
     "mode": "C4K APS-C Crop",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -450,6 +458,7 @@
    },
    {
     "mode": "C4K APS-C Crop",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -480,6 +489,7 @@
    },
    {
     "mode": "UHD 4K Full-Frame",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -510,6 +520,7 @@
    },
    {
     "mode": "UHD 4K Full-Frame",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -540,6 +551,7 @@
    },
    {
     "mode": "UHD 4K Full-Frame",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -569,6 +581,7 @@
    },
    {
     "mode": "UHD 4K Full-Frame",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -598,6 +611,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -628,6 +642,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -658,6 +673,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -686,6 +702,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -716,6 +733,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -746,6 +764,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -775,6 +794,7 @@
    },
    {
     "mode": "UHD 4K APS-C Crop",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -804,6 +824,7 @@
    },
    {
     "mode": "3.3K Anamorphic 4:3",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -834,6 +855,7 @@
    },
    {
     "mode": "3.3K Anamorphic 4:3",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -864,6 +886,7 @@
    },
    {
     "mode": "3.3K Anamorphic 4:3",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -893,6 +916,7 @@
    },
    {
     "mode": "3.3K Anamorphic 4:3",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -922,6 +946,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -952,6 +977,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -982,6 +1008,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1011,6 +1038,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1041,6 +1069,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1071,6 +1100,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1099,6 +1129,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1127,6 +1158,7 @@
    },
    {
     "mode": "FHD Full-Frame",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1155,6 +1187,7 @@
    },
    {
     "mode": "MP4(Lite) 3:2",
+    "container": "MP4",
     "width": 3840,
     "height": 2560,
     "areaMm": null,
@@ -1184,6 +1217,7 @@
    },
    {
     "mode": "MP4(Lite) 3:2 APS-C",
+    "container": "MP4",
     "width": 3840,
     "height": 2560,
     "areaMm": null,
@@ -1213,6 +1247,7 @@
    },
    {
     "mode": "External 5.9K RAW",
+    "container": "HDMI RAW output (external recorder dependent)",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -1242,6 +1277,7 @@
    },
    {
     "mode": "External 4.1K RAW APS-C",
+    "container": "HDMI RAW output (external recorder dependent)",
     "width": 4128,
     "height": 2176,
     "areaMm": null,
@@ -1273,6 +1309,7 @@
    },
    {
     "mode": "External 3.5K RAW Anamorphic",
+    "container": "HDMI RAW output (external recorder dependent)",
     "width": 3536,
     "height": 2656,
     "areaMm": null,
@@ -1303,6 +1340,7 @@
    },
    {
     "mode": "FHD S&Q LongGOP 100",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1328,6 +1366,7 @@
    },
    {
     "mode": "C4K S&Q LongGOP 150 (APS-C)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1353,6 +1392,7 @@
    },
    {
     "mode": "UHD 4K S&Q LongGOP 150 (APS-C)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,

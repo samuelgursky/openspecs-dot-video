@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -197,6 +197,7 @@
   "modes": [
    {
     "mode": "Base internal MP4 / AVCHD recording family (launch)",
+    "container": "MP4 / AVCHD",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -229,6 +230,7 @@
    },
    {
     "mode": "Firmware Ver.1.6 5K MOV recording family",
+    "container": "MOV",
     "width": 4992,
     "height": 3744,
     "areaMm": null,
@@ -259,6 +261,7 @@
    },
    {
     "mode": "HDMI 3840 × 2160 10-bit 4:2:2 50/59.94p",
+    "container": "HDMI",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -286,6 +289,7 @@
    },
    {
     "mode": "HDMI 3840 × 2160 8-bit 4:2:0 50/59.94p",
+    "container": "HDMI",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -313,6 +317,7 @@
    },
    {
     "mode": "HDMI 3840 × 2160 8-bit",
+    "container": "HDMI",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -340,6 +345,7 @@
    },
    {
     "mode": "HDMI 1920 × 1080 8-bit",
+    "container": "HDMI",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

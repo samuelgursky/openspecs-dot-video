@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -290,6 +290,7 @@
   "modes": [
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -329,6 +330,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -372,6 +374,7 @@
    },
    {
     "mode": "Super 16mm cropped 2K DCI",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -412,6 +415,7 @@
    },
    {
     "mode": "Super 16mm cropped 2K DCI",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -452,6 +456,7 @@
    },
    {
     "mode": "Super 16mm cropped 2K DCI",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -492,6 +497,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -525,6 +531,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -558,6 +565,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -596,6 +604,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -628,6 +637,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -660,6 +670,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -694,6 +705,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -728,6 +740,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -766,6 +779,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -799,6 +813,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -832,6 +847,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -870,6 +886,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -902,6 +919,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -934,6 +952,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -968,6 +987,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1002,6 +1022,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1040,6 +1061,7 @@
    },
    {
     "mode": "2K DCI Super 35mm",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1071,6 +1093,7 @@
    },
    {
     "mode": "2K DCI Super 35mm",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1106,6 +1129,7 @@
    },
    {
     "mode": "2K DCI Super 35mm",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1145,6 +1169,7 @@
    },
    {
     "mode": "Full HD Super 35mm",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1176,6 +1201,7 @@
    },
    {
     "mode": "Full HD Super 35mm",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1211,6 +1237,7 @@
    },
    {
     "mode": "Full HD Super 35mm",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1250,6 +1277,7 @@
    },
    {
     "mode": "Full HD Super 35mm / Super 16mm selectable",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1281,6 +1309,7 @@
    },
    {
     "mode": "Full HD Super 35mm / Super 16mm selectable",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1312,6 +1341,7 @@
    },
    {
     "mode": "720p Super 35mm / Super 16mm selectable",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1343,6 +1373,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -1377,6 +1408,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -1415,6 +1447,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -1449,6 +1482,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -1487,6 +1521,7 @@
    },
    {
     "mode": "Super 35mm 4K DCI",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -1529,6 +1564,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1563,6 +1599,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1601,6 +1638,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1635,6 +1673,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1673,6 +1712,7 @@
    },
    {
     "mode": "Super 35mm UHD",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -1715,6 +1755,7 @@
    },
    {
     "mode": "2K DCI Super 35mm",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1754,6 +1795,7 @@
    },
    {
     "mode": "2K DCI Super 35mm",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1783,6 +1825,7 @@
    },
    {
     "mode": "2K DCI Super 35mm",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1812,6 +1855,7 @@
    },
    {
     "mode": "Full HD Super 35mm",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1851,6 +1895,7 @@
    },
    {
     "mode": "Full HD Super 35mm",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1882,6 +1927,7 @@
    },
    {
     "mode": "Full HD Super 35mm",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1913,6 +1959,7 @@
    },
    {
     "mode": "720p Super 35mm / Super 16mm selectable",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1944,6 +1991,7 @@
    },
    {
     "mode": "720p Super 35mm / Super 16mm selectable",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1969,6 +2017,7 @@
    },
    {
     "mode": "720p Super 35mm / Super 16mm selectable",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1994,6 +2043,7 @@
    },
    {
     "mode": "2K DCI Super 16mm (Cropped)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2025,6 +2075,7 @@
    },
    {
     "mode": "2K DCI Super 16mm (Cropped)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2060,6 +2111,7 @@
    },
    {
     "mode": "2K DCI Super 16mm (Cropped)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2099,6 +2151,7 @@
    },
    {
     "mode": "Full HD Super 16mm (Cropped)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2130,6 +2183,7 @@
    },
    {
     "mode": "Full HD Super 16mm (Cropped)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2165,6 +2219,7 @@
    },
    {
     "mode": "Full HD Super 16mm (Cropped)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2204,6 +2259,7 @@
    },
    {
     "mode": "2K DCI Super 16mm (Cropped)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2243,6 +2299,7 @@
    },
    {
     "mode": "2K DCI Super 16mm (Cropped)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2272,6 +2329,7 @@
    },
    {
     "mode": "2K DCI Super 16mm (Cropped)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -2301,6 +2359,7 @@
    },
    {
     "mode": "Full HD Super 16mm (Cropped)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2340,6 +2399,7 @@
    },
    {
     "mode": "Full HD Super 16mm (Cropped)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2371,6 +2431,7 @@
    },
    {
     "mode": "Full HD Super 16mm (Cropped)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

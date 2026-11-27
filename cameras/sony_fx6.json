@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -322,6 +322,7 @@
   "modes": [
    {
     "mode": "XAVC-I DCI4K",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -361,6 +362,7 @@
    },
    {
     "mode": "XAVC-I QFHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -398,6 +400,7 @@
    },
    {
     "mode": "XAVC-I HD",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -435,6 +438,7 @@
    },
    {
     "mode": "XAVC-L QFHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -472,6 +476,7 @@
    },
    {
     "mode": "XAVC-L HD 50",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -503,6 +508,7 @@
    },
    {
     "mode": "XAVC-L HD 35",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -534,6 +540,7 @@
    },
    {
     "mode": "XAVC Proxy HD",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -565,6 +572,7 @@
    },
    {
     "mode": "External SDI RAW / RAW & XAVC-I",
+    "container": "External RAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -594,6 +602,7 @@
    },
    {
     "mode": "External HDMI RAW / RAW(HDMI) & XAVC-I",
+    "container": "External RAW",
     "width": 4240,
     "height": 2392,
     "areaMm": null,
@@ -624,6 +633,7 @@
    },
    {
     "mode": "XAVC-I DCI4K · FF S&Q",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -654,6 +664,7 @@
    },
    {
     "mode": "XAVC-I QFHD · FF S&Q",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -683,6 +694,7 @@
    },
    {
     "mode": "XAVC-I HD · FF S&Q",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -712,6 +724,7 @@
    },
    {
     "mode": "XAVC-L QFHD · FF S&Q",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -741,6 +754,7 @@
    },
    {
     "mode": "XAVC-L HD 50 · FF S&Q",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -770,6 +784,7 @@
    },
    {
     "mode": "XAVC-L HD 35 · FF S&Q",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -799,6 +814,7 @@
    },
    {
     "mode": "XAVC-I HD · S35 S&Q",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -828,6 +844,7 @@
    },
    {
     "mode": "XAVC-L HD 50 · S35 S&Q",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -857,6 +874,7 @@
    },
    {
     "mode": "XAVC-L HD 35 · S35 S&Q",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -886,6 +904,7 @@
    },
    {
     "mode": "External SDI RAW UHD · FF S&Q",
+    "container": "External RAW",
     "width": 3840,
     "height": 2160,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -303,6 +303,7 @@
   "modes": [
    {
     "mode": "Full frame 8K Cinema RAW Light ST",
+    "container": "CRM",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -338,6 +339,7 @@
    },
    {
     "mode": "Full frame 8K Cinema RAW Light LT",
+    "container": "CRM",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -377,6 +379,7 @@
    },
    {
     "mode": "Super 35mm 5.9K Cinema RAW Light HQ",
+    "container": "CRM",
     "width": 5952,
     "height": 3140,
     "areaMm": null,
@@ -413,6 +416,7 @@
    },
    {
     "mode": "Super 35mm 5.9K Cinema RAW Light ST",
+    "container": "CRM",
     "width": 5952,
     "height": 3140,
     "areaMm": null,
@@ -452,6 +456,7 @@
    },
    {
     "mode": "Super 35mm 5.9K Cinema RAW Light LT",
+    "container": "CRM",
     "width": 5952,
     "height": 3140,
     "areaMm": null,
@@ -491,6 +496,7 @@
    },
    {
     "mode": "Super 16mm 3K Cinema RAW Light HQ",
+    "container": "CRM",
     "width": 2976,
     "height": 1570,
     "areaMm": null,
@@ -531,6 +537,7 @@
    },
    {
     "mode": "Super 16mm 3K Cinema RAW Light ST",
+    "container": "CRM",
     "width": 2976,
     "height": 1570,
     "areaMm": null,
@@ -570,6 +577,7 @@
    },
    {
     "mode": "Super 16mm 3K Cinema RAW Light LT",
+    "container": "CRM",
     "width": 2976,
     "height": 1570,
     "areaMm": null,
@@ -609,6 +617,7 @@
    },
    {
     "mode": "Full frame 4K XF-AVC Intra",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -644,6 +653,7 @@
    },
    {
     "mode": "Full frame 4K XF-AVC Long GOP",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -679,6 +689,7 @@
    },
    {
     "mode": "Full frame / Super 35mm / Super 16mm 2K-FHD XF-AVC Intra",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -714,6 +725,7 @@
    },
    {
     "mode": "Full frame / Super 35mm / Super 16mm 2K-FHD XF-AVC Long GOP",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -748,6 +760,7 @@
    },
    {
     "mode": "Full frame / Super 16mm 720p XF-AVC Long GOP",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -778,6 +791,7 @@
    },
    {
     "mode": "Full frame 8K MP4 HEVC",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -811,6 +825,7 @@
    },
    {
     "mode": "Full frame 4K MP4 HEVC",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -848,6 +863,7 @@
    },
    {
     "mode": "Full frame / Super 35mm / Super 16mm 2K-FHD MP4 HEVC",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -883,6 +899,7 @@
    },
    {
     "mode": "Full frame 4K MP4 H.264",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -917,6 +934,7 @@
    },
    {
     "mode": "Full frame / Super 35mm / Super 16mm 2K-FHD MP4 H.264",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -951,6 +969,7 @@
    },
    {
     "mode": "Super 16mm 720p MP4 H.265 4:2:2 10-bit",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -979,6 +998,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K XF-AVC Intra",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1014,6 +1034,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K XF-AVC Long GOP",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1049,6 +1070,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K MP4 HEVC",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1086,6 +1108,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4K MP4 H.264",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1120,6 +1143,7 @@
    },
    {
     "mode": "Full frame 8K UHD MP4 HEVC",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -1153,6 +1177,7 @@
    },
    {
     "mode": "Full frame / Super 16mm (Cropped) 1920x1080 XF-AVC Intra-frame interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1183,6 +1208,7 @@
    },
    {
     "mode": "Full frame / Super 16mm (Cropped) 1920x1080 XF-AVC Long GOP interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1213,6 +1239,7 @@
    },
    {
     "mode": "Super 16mm 720p MP4 H.265 4:2:0 10-bit",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -1241,6 +1268,7 @@
    },
    {
     "mode": "Super 16mm 720p MP4 H.264 4:2:0 8-bit",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,

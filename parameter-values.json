@@ -1,0 +1,452 @@
+{
+  "format": 1,
+  "terms": [
+    {
+      "id": "arri.logc3",
+      "label": "LogC3",
+      "manufacturer": "ARRI",
+      "definition": "ARRI’s logarithmic curve for the ALEV3 sensor family. A LogC3 display transform converts the recorded tonal values for viewing.",
+      "sources": [
+        {
+          "title": "ARRI LogC reference",
+          "url": "https://www.arri.com/en/learn/camera-systems/image-science/log-c"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "LogC3"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "LogC3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arri.logc4",
+      "label": "LogC4",
+      "manufacturer": "ARRI",
+      "definition": "ARRI’s logarithmic curve for its REVEAL image-processing system. It encodes scene brightness for grading and has its own display transform.",
+      "sources": [
+        {
+          "title": "ARRI LogC reference",
+          "url": "https://www.arri.com/en/learn/camera-systems/image-science/log-c"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "LogC4"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "LogC4"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "LogC4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arri.reveal",
+      "label": "REVEAL Color Science",
+      "manufacturer": "ARRI",
+      "definition": "ARRI’s image-processing system for converting sensor data into color images. It includes debayering, ARRI Wide Gamut 4, LogC4 and display transforms.",
+      "sources": [
+        {
+          "title": "ARRI REVEAL Color Science",
+          "url": "https://www.arri.com/en/learn/camera-systems/image-science/reveal-color-science"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.pipeline",
+          "values": [
+            "ARRI REVEAL Color Science"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blackmagic.gen5-film",
+      "label": "Gen 5 Film",
+      "manufacturer": "Blackmagic Design",
+      "definition": "The Film curve in Blackmagic Design’s Generation 5 color science maps sensor brightness into tonal values for grading.",
+      "sources": [
+        {
+          "title": "Blackmagic Design Generation 5 Color Science",
+          "url": "https://www.blackmagicdesign.com/products/blackmagicursacineimmersive"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "Gen 5 Film"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "Gen 5 Film"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canon.log2",
+      "label": "Canon Log 2",
+      "manufacturer": "Canon",
+      "definition": "Canon’s logarithmic curve with fine tonal gradation in the shadows. Canon recommends it for footage that will receive extensive color grading.",
+      "sources": [
+        {
+          "title": "Canon Log 2 and Canon Log 3 settings",
+          "url": "https://cam.start.canon/en/C018/guide2/html/CP-02_Settings_0030.html"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "Canon Log 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canon.log3",
+      "label": "Canon Log 3",
+      "manufacturer": "Canon",
+      "definition": "Canon’s logarithmic curve for footage that will be color graded. Canon Log 3 retains a broad highlight range and needs less shadow adjustment than Canon Log 2.",
+      "sources": [
+        {
+          "title": "Canon Log 2 and Canon Log 3 settings",
+          "url": "https://cam.start.canon/en/C018/guide2/html/CP-02_Settings_0030.html"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "Canon Log 3"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "Canon Log 3"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "Canon Log 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dji.d-log-m",
+      "label": "D-Log M",
+      "manufacturer": "DJI",
+      "definition": "DJI’s low-contrast color mode for footage that will be color graded. On Osmo Pocket 3 it supports 10-bit recording.",
+      "sources": [
+        {
+          "title": "DJI Osmo Pocket 3 color modes",
+          "url": "https://www.dji.com/osmo-pocket-3"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "D-Log M"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "D-Log M"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fujifilm.f-log",
+      "label": "F-Log",
+      "manufacturer": "Fujifilm",
+      "definition": "Fujifilm’s logarithmic curve maps scene exposure to recorded code values. Its data sheet specifies the curve and the conversion back to linear light.",
+      "sources": [
+        {
+          "title": "Fujifilm F-Log data sheet",
+          "url": "https://dl.fujifilm-x.com/support/lut/F-Log_DataSheet_E_Ver.1.0.pdf"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "F-Log"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "F-Log"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "F-Log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fujifilm.f-log2",
+      "label": "F-Log2",
+      "manufacturer": "Fujifilm",
+      "definition": "Fujifilm’s second F-Log curve uses its own mapping from scene exposure to recorded code values. Use the F-Log2 transform when converting the image to linear light.",
+      "sources": [
+        {
+          "title": "Fujifilm F-Log2 data sheet",
+          "url": "https://dl.fujifilm-x.com/technical-data/F-Log2_DataSheet_E_Ver.1.1.pdf"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "F-Log2"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "F-Log2"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "F-Log2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nikon.n-log",
+      "label": "N-Log",
+      "manufacturer": "Nikon",
+      "definition": "Nikon’s logarithmic curve preserves tonal detail for color grading. A viewing transform converts the low-contrast image for a conventional display.",
+      "sources": [
+        {
+          "title": "Nikon N-Log recording guide",
+          "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/what-is-nikon-n-log-and-should-i-use-it-to-record-video"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "N-Log"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "N-Log"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "N-Log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "panasonic.v-log",
+      "label": "V-Log",
+      "manufacturer": "Panasonic",
+      "definition": "Panasonic’s logarithmic curve for encoding scene brightness. The reference specifies the relationship between exposure and the recorded signal used in grading.",
+      "sources": [
+        {
+          "title": "Panasonic V-Log and V-Gamut reference",
+          "url": "https://pro-av.panasonic.net/en/cinema_camera_varicam_eva/support/pdf/VARICAM_V-Log_V-Gamut.pdf"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "V-Log"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "V-Log"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "V-Log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red.ipp2",
+      "label": "IPP2",
+      "manufacturer": "RED",
+      "definition": "RED’s Image Processing Pipeline 2 uses REDWideGamutRGB and Log3G10 as the working color space and gamma curve. The output transform prepares the image for the intended display.",
+      "sources": [
+        {
+          "title": "RED Image Pipeline operating guide",
+          "url": "https://docs.red.com/955-0160/WEAPONMONSTRO8KVVOperationGuide/en-us/Content/5_Advanced_Menus/Image/ImagePipline.htm"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.pipeline",
+          "values": [
+            "IPP2",
+            "IPP2 (Image Processing Pipeline 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red.log3g10",
+      "label": "Log3G10",
+      "manufacturer": "RED",
+      "definition": "The logarithmic gamma curve RED uses in IPP2. It encodes brightness in the REDWideGamutRGB working color space before the output transform.",
+      "sources": [
+        {
+          "title": "RED Image Pipeline operating guide",
+          "url": "https://docs.red.com/955-0160/WEAPONMONSTRO8KVVOperationGuide/en-us/Content/5_Advanced_Menus/Image/ImagePipline.htm"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "Log3G10"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "Log3G10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "red.redwidegamutrgb",
+      "label": "REDWideGamutRGB",
+      "manufacturer": "RED",
+      "definition": "The working color space RED uses in IPP2. The pipeline pairs these color primaries with the Log3G10 brightness curve.",
+      "sources": [
+        {
+          "title": "RED Image Pipeline operating guide",
+          "url": "https://docs.red.com/955-0160/WEAPONMONSTRO8KVVOperationGuide/en-us/Content/5_Advanced_Menus/Image/ImagePipline.htm"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.gamut",
+          "values": [
+            "REDWideGamutRGB"
+          ]
+        },
+        {
+          "field": "colorScience.nativeColorSpace",
+          "values": [
+            "REDWideGamutRGB"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamut",
+          "values": [
+            "REDWideGamutRGB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sony.s-log3",
+      "label": "S-Log3",
+      "manufacturer": "Sony",
+      "definition": "Sony’s logarithmic gamma curve for footage that will be graded. The selected color mode separately determines how the camera records color.",
+      "sources": [
+        {
+          "title": "Sony Picture Profile gamma and color modes",
+          "url": "https://helpguide.sony.net/ilc/2310/v1/en/contents/0412D_picture_profile.html"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.logCurve",
+          "values": [
+            "S-Log3"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamma",
+          "values": [
+            "S-Log3"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.label",
+          "values": [
+            "S-Log3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sony.s-gamut3-cine",
+      "label": "S-Gamut3.Cine",
+      "manufacturer": "Sony",
+      "definition": "Sony’s color mode for an S-Log3 workflow intended for digital cinema grading. It defines the recorded color gamut.",
+      "sources": [
+        {
+          "title": "Sony Picture Profile gamma and color modes",
+          "url": "https://helpguide.sony.net/ilc/2310/v1/en/contents/0412D_picture_profile.html"
+        }
+      ],
+      "matches": [
+        {
+          "field": "colorScience.gamut",
+          "values": [
+            "S-Gamut3.Cine"
+          ]
+        },
+        {
+          "field": "colorScience.encodings.gamut",
+          "values": [
+            "S-Gamut3.Cine"
+          ]
+        }
+      ]
+    }
+  ]
+}

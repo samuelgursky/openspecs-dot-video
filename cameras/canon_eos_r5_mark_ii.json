@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -268,6 +268,7 @@
   "modes": [
    {
     "mode": "8K-D RAW Standard RAW",
+    "container": "CRM",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -298,6 +299,7 @@
    },
    {
     "mode": "8K-D RAW Light RAW",
+    "container": "CRM",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -326,6 +328,7 @@
    },
    {
     "mode": "8K-D RAW Light RAW",
+    "container": "CRM",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -353,6 +356,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 422 10-bit High Quality Intra",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -381,6 +385,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 422 10-bit Standard Intra",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -408,6 +413,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 422 10-bit Light Intra",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -435,6 +441,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -465,6 +472,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 420 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -495,6 +503,7 @@
    },
    {
     "mode": "8K-U XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -524,6 +533,7 @@
    },
    {
     "mode": "4K-D SRAW Standard RAW",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -551,6 +561,7 @@
    },
    {
     "mode": "4K-D SRAW Standard RAW",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -586,6 +597,7 @@
    },
    {
     "mode": "4K-D SRAW Light RAW",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -613,6 +625,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit High Quality Intra",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -644,6 +657,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Standard Intra (High Frame Rate)",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -675,6 +689,7 @@
    },
    {
     "mode": "4K-D XF-HEVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -703,6 +718,7 @@
    },
    {
     "mode": "4K-D XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -733,6 +749,7 @@
    },
    {
     "mode": "4K-D XF-HEVC S 420 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -761,6 +778,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 420 8-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -789,6 +807,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Standard Intra",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -824,6 +843,7 @@
    },
    {
     "mode": "4K-U XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -852,6 +872,7 @@
    },
    {
     "mode": "2K-D XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -884,6 +905,7 @@
    },
    {
     "mode": "2K-D XF-AVC S 422 10-bit Standard Intra",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -923,6 +945,7 @@
    },
    {
     "mode": "FHD XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -954,6 +977,7 @@
    },
    {
     "mode": "FHD XF-AVC S 420 8-bit Standard LGOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -985,6 +1009,7 @@
    },
    {
     "mode": "FHD XF-HEVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1013,6 +1038,7 @@
    },
    {
     "mode": "FHD XF-HEVC S 420 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1041,6 +1067,7 @@
    },
    {
     "mode": "FHD XF-AVC S 422 10-bit Standard Intra (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1072,6 +1099,7 @@
    },
    {
     "mode": "8K-U XF-HEVC S 420 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -1101,6 +1129,7 @@
    },
    {
     "mode": "4K-D XF-HEVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1129,6 +1158,7 @@
    },
    {
     "mode": "4K-D XF-HEVC S 420 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1157,6 +1187,7 @@
    },
    {
     "mode": "4K-D XF-HEVC S 420 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1187,6 +1218,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 420 8-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1215,6 +1247,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 420 8-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1245,6 +1278,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit High Quality Intra",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1280,6 +1314,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Standard Intra",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1311,6 +1346,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Light Intra (High Frame Rate)",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1342,6 +1378,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Light Intra",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1373,6 +1410,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Light Intra",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1408,6 +1446,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1436,6 +1475,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1464,6 +1504,7 @@
    },
    {
     "mode": "4K-D XF-AVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1494,6 +1535,7 @@
    },
    {
     "mode": "2K-D XF-AVC S 422 10-bit Standard Intra (High Frame Rate)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1525,6 +1567,7 @@
    },
    {
     "mode": "FHD XF-AVC S 422 10-bit Standard Intra (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1556,6 +1599,7 @@
    },
    {
     "mode": "FHD XF-HEVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1584,6 +1628,7 @@
    },
    {
     "mode": "FHD XF-HEVC S 420 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1612,6 +1657,7 @@
    },
    {
     "mode": "FHD XF-AVC S 422 10-bit Standard LGOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1643,6 +1689,7 @@
    },
    {
     "mode": "8K-D RAW Light RAW",
+    "container": "CRM",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -1676,6 +1723,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 422 10-bit Standard Intra",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -1709,6 +1757,7 @@
    },
    {
     "mode": "8K-D XF-HEVC S 422 10-bit Light Intra",
+    "container": "MP4",
     "width": 8192,
     "height": 4320,
     "areaMm": null,
@@ -1742,6 +1791,7 @@
    },
    {
     "mode": "8K-U XF-HEVC S 422 10-bit Standard Intra",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -1775,6 +1825,7 @@
    },
    {
     "mode": "8K-U XF-HEVC S 422 10-bit Light Intra",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -1808,6 +1859,7 @@
    },
    {
     "mode": "4K-D SRAW Standard RAW",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1837,6 +1889,7 @@
    },
    {
     "mode": "4K-D SRAW Light RAW",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1874,6 +1927,7 @@
    },
    {
     "mode": "2K-D XF-AVC S 420 8-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1905,6 +1959,7 @@
    },
    {
     "mode": "2K-D XF-AVC S 420 8-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1936,6 +1991,7 @@
    },
    {
     "mode": "2K-D XF-AVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1967,6 +2023,7 @@
    },
    {
     "mode": "2K-D XF-AVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1998,6 +2055,7 @@
    },
    {
     "mode": "FHD XF-AVC S 420 8-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2029,6 +2087,7 @@
    },
    {
     "mode": "FHD XF-AVC S 420 8-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2060,6 +2119,7 @@
    },
    {
     "mode": "FHD XF-AVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2091,6 +2151,7 @@
    },
    {
     "mode": "FHD XF-AVC S 422 10-bit Standard LGOP (High Frame Rate)",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2122,6 +2183,7 @@
    },
    {
     "mode": "8K-U XF-HEVC S 422 10-bit High Quality Intra",
+    "container": "MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,

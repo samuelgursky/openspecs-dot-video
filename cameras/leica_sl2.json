@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -184,6 +184,7 @@
   "modes": [
    {
     "mode": "MOV 5K open-gate (4:3) H.265 10-bit 4:2:0",
+    "container": "MOV",
     "width": 4992,
     "height": 3744,
     "areaMm": null,
@@ -213,6 +214,7 @@
    },
    {
     "mode": "MOV C4K H.265 10-bit high-frame-rate",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -243,6 +245,7 @@
    },
    {
     "mode": "MOV C4K H.264 4:2:2 10-bit up to 29.97p",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -273,6 +276,7 @@
    },
    {
     "mode": "MOV C4K H.264 high-frame-rate",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -301,6 +305,7 @@
    },
    {
     "mode": "MOV 4K H.265 10-bit high-frame-rate",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -331,6 +336,7 @@
    },
    {
     "mode": "MOV 4K H.264 4:2:2 10-bit up to 29.97p",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -361,6 +367,7 @@
    },
    {
     "mode": "MOV 4K H.264 high-frame-rate",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -389,6 +396,7 @@
    },
    {
     "mode": "MOV FHD H.265 10-bit high-frame-rate",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -417,6 +425,7 @@
    },
    {
     "mode": "MOV FHD H.264 4:2:2 10-bit All-I up to 59.94p",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -448,6 +457,7 @@
    },
    {
     "mode": "MOV FHD Slow Motion H.264 8-bit 4:2:0",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -478,6 +488,7 @@
    },
    {
     "mode": "MP4 4K H.264 8-bit 4:2:0",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -509,6 +520,7 @@
    },
    {
     "mode": "MP4 4K H.265 10-bit high-frame-rate",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -537,6 +549,7 @@
    },
    {
     "mode": "MP4 FHD H.264 8-bit 4:2:0 up to 59.94p",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -568,6 +581,7 @@
    },
    {
     "mode": "MP4 FHD Slow Motion H.264 8-bit 4:2:0",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

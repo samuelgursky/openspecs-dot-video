@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -201,6 +201,7 @@
   "modes": [
    {
     "mode": "Anamorphic 4K 59.94p H.264 150 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -228,6 +229,7 @@
    },
    {
     "mode": "Anamorphic 4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -255,6 +257,7 @@
    },
    {
     "mode": "Anamorphic 4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -282,6 +285,7 @@
    },
    {
     "mode": "Anamorphic 4K 29.97p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -309,6 +313,7 @@
    },
    {
     "mode": "Anamorphic 4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -336,6 +341,7 @@
    },
    {
     "mode": "Anamorphic 4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -363,6 +369,7 @@
    },
    {
     "mode": "Anamorphic 4K 23.976p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -390,6 +397,7 @@
    },
    {
     "mode": "C4K 59.94p H.265 200 Mbps 4:2:0 10-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -417,6 +425,7 @@
    },
    {
     "mode": "C4K 59.94p H.264 150 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -444,6 +453,7 @@
    },
    {
     "mode": "C4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -471,6 +481,7 @@
    },
    {
     "mode": "C4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -498,6 +509,7 @@
    },
    {
     "mode": "C4K 29.97p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -525,6 +537,7 @@
    },
    {
     "mode": "C4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -552,6 +565,7 @@
    },
    {
     "mode": "C4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -579,6 +593,7 @@
    },
    {
     "mode": "C4K 23.976p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -606,6 +621,7 @@
    },
    {
     "mode": "UHD 59.94p H.265 200 Mbps 4:2:0 10-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -633,6 +649,7 @@
    },
    {
     "mode": "UHD 59.94p H.264 150 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -660,6 +677,7 @@
    },
    {
     "mode": "UHD 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -687,6 +705,7 @@
    },
    {
     "mode": "UHD 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -714,6 +733,7 @@
    },
    {
     "mode": "UHD 29.97p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -741,6 +761,7 @@
    },
    {
     "mode": "UHD 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -768,6 +789,7 @@
    },
    {
     "mode": "UHD 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -795,6 +817,7 @@
    },
    {
     "mode": "UHD 23.976p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -822,6 +845,7 @@
    },
    {
     "mode": "FHD 59.94p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -849,6 +873,7 @@
    },
    {
     "mode": "FHD 59.94p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -876,6 +901,7 @@
    },
    {
     "mode": "FHD 59.94p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -903,6 +929,7 @@
    },
    {
     "mode": "FHD 29.97p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -930,6 +957,7 @@
    },
    {
     "mode": "FHD 29.97p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -957,6 +985,7 @@
    },
    {
     "mode": "FHD 29.97p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -984,6 +1013,7 @@
    },
    {
     "mode": "FHD 23.976p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1011,6 +1041,7 @@
    },
    {
     "mode": "FHD 23.976p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1038,6 +1069,7 @@
    },
    {
     "mode": "FHD 23.976p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1065,6 +1097,7 @@
    },
    {
     "mode": "Anamorphic 4K 50.00p H.265 200 Mbps 4:2:0 10-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1092,6 +1125,7 @@
    },
    {
     "mode": "Anamorphic 4K 50.00p H.264 150 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1119,6 +1153,7 @@
    },
    {
     "mode": "Anamorphic 4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1146,6 +1181,7 @@
    },
    {
     "mode": "Anamorphic 4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1173,6 +1209,7 @@
    },
    {
     "mode": "Anamorphic 4K 25.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1200,6 +1237,7 @@
    },
    {
     "mode": "C4K 50.00p H.265 200 Mbps 4:2:0 10-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1227,6 +1265,7 @@
    },
    {
     "mode": "C4K 50.00p H.264 150 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1254,6 +1293,7 @@
    },
    {
     "mode": "C4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1281,6 +1321,7 @@
    },
    {
     "mode": "C4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1308,6 +1349,7 @@
    },
    {
     "mode": "C4K 25.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1335,6 +1377,7 @@
    },
    {
     "mode": "UHD 50.00p H.265 200 Mbps 4:2:0 10-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1362,6 +1405,7 @@
    },
    {
     "mode": "UHD 50.00p H.264 150 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1389,6 +1433,7 @@
    },
    {
     "mode": "UHD 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1416,6 +1461,7 @@
    },
    {
     "mode": "UHD 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1443,6 +1489,7 @@
    },
    {
     "mode": "UHD 25.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1470,6 +1517,7 @@
    },
    {
     "mode": "FHD 50.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1497,6 +1545,7 @@
    },
    {
     "mode": "FHD 50.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1524,6 +1573,7 @@
    },
    {
     "mode": "FHD 50.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1551,6 +1601,7 @@
    },
    {
     "mode": "FHD 25.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1578,6 +1629,7 @@
    },
    {
     "mode": "FHD 25.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1605,6 +1657,7 @@
    },
    {
     "mode": "FHD 25.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1632,6 +1685,7 @@
    },
    {
     "mode": "Anamorphic 4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1659,6 +1713,7 @@
    },
    {
     "mode": "Anamorphic 4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1686,6 +1741,7 @@
    },
    {
     "mode": "Anamorphic 4K 24.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1713,6 +1769,7 @@
    },
    {
     "mode": "C4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1740,6 +1797,7 @@
    },
    {
     "mode": "C4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1767,6 +1825,7 @@
    },
    {
     "mode": "C4K 24.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1794,6 +1853,7 @@
    },
    {
     "mode": "UHD 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1821,6 +1881,7 @@
    },
    {
     "mode": "UHD 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1848,6 +1909,7 @@
    },
    {
     "mode": "UHD 24.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1875,6 +1937,7 @@
    },
    {
     "mode": "FHD 24.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1902,6 +1965,7 @@
    },
    {
     "mode": "FHD 24.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1929,6 +1993,7 @@
    },
    {
     "mode": "FHD 24.00p H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1956,6 +2021,7 @@
    },
    {
     "mode": "UHD 59.94p H.265 100 Mbps 4:2:0 10-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1983,6 +2049,7 @@
    },
    {
     "mode": "UHD 29.97p H.265 72 Mbps 4:2:0 10-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2010,6 +2077,7 @@
    },
    {
     "mode": "UHD 23.976p H.265 72 Mbps 4:2:0 10-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2037,6 +2105,7 @@
    },
    {
     "mode": "UHD 29.97p H.264 100 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2064,6 +2133,7 @@
    },
    {
     "mode": "UHD 23.976p H.264 100 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2091,6 +2161,7 @@
    },
    {
     "mode": "FHD 59.94p H.264 28 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2118,6 +2189,7 @@
    },
    {
     "mode": "FHD 29.97p H.264 20 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2145,6 +2217,7 @@
    },
    {
     "mode": "FHD 23.976p H.264 24 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2172,6 +2245,7 @@
    },
    {
     "mode": "UHD 50.00p H.265 100 Mbps 4:2:0 10-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2199,6 +2273,7 @@
    },
    {
     "mode": "UHD 25.00p H.265 72 Mbps 4:2:0 10-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2226,6 +2301,7 @@
    },
    {
     "mode": "UHD 25.00p H.264 100 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2253,6 +2329,7 @@
    },
    {
     "mode": "FHD 50.00p H.264 28 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2280,6 +2357,7 @@
    },
    {
     "mode": "FHD 25.00p H.264 20 Mbps 4:2:0 8-bit MP4",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2307,6 +2385,7 @@
    },
    {
     "mode": "VFR 4K (3840x2160) 29.97p playback 2-60fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2334,6 +2413,7 @@
    },
    {
     "mode": "VFR 4K (3840x2160) 23.976p playback 2-60fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2361,6 +2441,7 @@
    },
    {
     "mode": "VFR FHD 59.94p playback 2-240fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2388,6 +2469,7 @@
    },
    {
     "mode": "VFR FHD 29.97p playback 2-240fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2415,6 +2497,7 @@
    },
    {
     "mode": "VFR FHD 23.976p playback 2-240fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2442,6 +2525,7 @@
    },
    {
     "mode": "VFR 4K (3840x2160) 25.00p playback 2-60fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2469,6 +2553,7 @@
    },
    {
     "mode": "VFR FHD 50.00p playback 2-240fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2496,6 +2581,7 @@
    },
    {
     "mode": "VFR FHD 25.00p playback 2-240fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2523,6 +2609,7 @@
    },
    {
     "mode": "VFR 4K (3840x2160) 24.00p playback 2-60fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2550,6 +2637,7 @@
    },
    {
     "mode": "VFR FHD 24.00p playback 2-240fps H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2577,6 +2665,7 @@
    },
    {
     "mode": "C4K 29.97 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2604,6 +2693,7 @@
    },
    {
     "mode": "C4K 23.976 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2631,6 +2721,7 @@
    },
    {
     "mode": "Anamorphic 4K 29.97 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2658,6 +2749,7 @@
    },
    {
     "mode": "Anamorphic 4K 23.976 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2685,6 +2777,7 @@
    },
    {
     "mode": "C4K 25.0 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2712,6 +2805,7 @@
    },
    {
     "mode": "Anamorphic 4K 25.0 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2739,6 +2833,7 @@
    },
    {
     "mode": "C4K 24.0 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2766,6 +2861,7 @@
    },
    {
     "mode": "Anamorphic 4K 24.0 VFR (Variable Frame Rate) H.264 100 Mbps 4:2:0 8-bit",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,

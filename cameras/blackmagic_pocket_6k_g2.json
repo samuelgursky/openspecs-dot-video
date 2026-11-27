@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -188,6 +188,7 @@
   "modes": [
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -222,6 +223,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -256,6 +258,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -290,6 +293,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -324,6 +328,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -358,6 +363,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -392,6 +398,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -426,6 +433,7 @@
    },
    {
     "mode": "6K",
+    "container": "BRAW",
     "width": 6144,
     "height": 3456,
     "areaMm": null,
@@ -460,6 +468,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -496,6 +505,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -532,6 +542,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -568,6 +579,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -604,6 +616,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -640,6 +653,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -676,6 +690,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -712,6 +727,7 @@
    },
    {
     "mode": "6K 2.4:1",
+    "container": "BRAW",
     "width": 6144,
     "height": 2560,
     "areaMm": null,
@@ -748,6 +764,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -784,6 +801,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -820,6 +838,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -856,6 +875,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -892,6 +912,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -928,6 +949,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -964,6 +986,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -1000,6 +1023,7 @@
    },
    {
     "mode": "5.7K 17:9",
+    "container": "BRAW",
     "width": 5744,
     "height": 3024,
     "areaMm": null,
@@ -1036,6 +1060,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1072,6 +1097,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1108,6 +1134,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1144,6 +1171,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1180,6 +1208,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1216,6 +1245,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1252,6 +1282,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1288,6 +1319,7 @@
    },
    {
     "mode": "4K DCI",
+    "container": "BRAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1324,6 +1356,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1360,6 +1393,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1396,6 +1430,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1432,6 +1467,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1468,6 +1504,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1504,6 +1541,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1540,6 +1578,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1576,6 +1615,7 @@
    },
    {
     "mode": "3.7K Anamorphic 6:5",
+    "container": "BRAW",
     "width": 3728,
     "height": 3104,
     "areaMm": null,
@@ -1612,6 +1652,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1649,6 +1690,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1686,6 +1728,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1723,6 +1766,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1760,6 +1804,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1797,6 +1842,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1834,6 +1880,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1871,6 +1918,7 @@
    },
    {
     "mode": "2.8K 17:9",
+    "container": "BRAW",
     "width": 2880,
     "height": 1512,
     "areaMm": null,
@@ -1908,6 +1956,7 @@
    },
    {
     "mode": "4K DCI ProRes 422 HQ (5.7K Scaled)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1943,6 +1992,7 @@
    },
    {
     "mode": "4K DCI ProRes 422 (5.7K Scaled)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1978,6 +2028,7 @@
    },
    {
     "mode": "4K DCI ProRes 422 LT (5.7K Scaled)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2013,6 +2064,7 @@
    },
    {
     "mode": "4K DCI ProRes Proxy (5.7K Scaled)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2048,6 +2100,7 @@
    },
    {
     "mode": "Ultra HD ProRes 422 HQ (Full Sensor)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2081,6 +2134,7 @@
    },
    {
     "mode": "Ultra HD ProRes 422 (Full Sensor)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2114,6 +2168,7 @@
    },
    {
     "mode": "Ultra HD ProRes 422 LT (Full Sensor)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2147,6 +2202,7 @@
    },
    {
     "mode": "Ultra HD ProRes Proxy (Full Sensor)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2180,6 +2236,7 @@
    },
    {
     "mode": "Ultra HD ProRes 422 HQ (5.7K Scaled)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2215,6 +2272,7 @@
    },
    {
     "mode": "Ultra HD ProRes 422 (5.7K Scaled)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2250,6 +2308,7 @@
    },
    {
     "mode": "Ultra HD ProRes 422 LT (5.7K Scaled)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2285,6 +2344,7 @@
    },
    {
     "mode": "Ultra HD ProRes Proxy (5.7K Scaled)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2320,6 +2380,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 HQ (Full Sensor)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2353,6 +2414,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 (Full Sensor)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2386,6 +2448,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 LT (Full Sensor)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2419,6 +2482,7 @@
    },
    {
     "mode": "HD 1080p ProRes Proxy (Full Sensor)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2452,6 +2516,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 HQ (5.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2487,6 +2552,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 (5.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2522,6 +2588,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 LT (5.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2557,6 +2624,7 @@
    },
    {
     "mode": "HD 1080p ProRes Proxy (5.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2592,6 +2660,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 HQ (2.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2627,6 +2696,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 (2.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2662,6 +2732,7 @@
    },
    {
     "mode": "HD 1080p ProRes 422 LT (2.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2697,6 +2768,7 @@
    },
    {
     "mode": "HD 1080p ProRes Proxy (2.7K Scaled)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

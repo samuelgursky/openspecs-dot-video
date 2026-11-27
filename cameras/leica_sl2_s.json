@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -199,6 +199,7 @@
   "modes": [
    {
     "mode": "MOV C4K H.264 10-bit 4:2:2 up to 29.97p",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -229,6 +230,7 @@
    },
    {
     "mode": "MOV 4K H.264 10-bit 4:2:2 up to 29.97p",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -259,6 +261,7 @@
    },
    {
     "mode": "MOV C4K H.265 10-bit APS-C high-frame-rate",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -290,6 +293,7 @@
    },
    {
     "mode": "MOV 4K H.265 10-bit APS-C high-frame-rate",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -319,6 +323,7 @@
    },
    {
     "mode": "MOV FHD H.264 10-bit 4:2:2 up to 59.94p",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -350,6 +355,7 @@
    },
    {
     "mode": "MOV FHD H.265 10-bit high-frame-rate",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -379,6 +385,7 @@
    },
    {
     "mode": "FHD Slow Motion H.264 8-bit 4:2:0 100-180p",
+    "container": "MOV / MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -409,6 +416,7 @@
    },
    {
     "mode": "MP4 4K H.264 8-bit 4:2:0",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -440,6 +448,7 @@
    },
    {
     "mode": "MP4 4K H.265 10-bit APS-C high-frame-rate",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -469,6 +478,7 @@
    },
    {
     "mode": "MP4 FHD H.264 8-bit 4:2:0 up to 59.94p",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -500,6 +510,7 @@
    },
    {
     "mode": "RAW C4K 12-bit HDMI",
+    "container": "HDMI RAW",
     "width": 4128,
     "height": 2176,
     "areaMm": null,
@@ -529,6 +540,7 @@
    },
    {
     "mode": "MOV C4K H.264 APS-C high-frame-rate (8-bit SD / 10-bit HDMI)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -557,6 +569,7 @@
    },
    {
     "mode": "MOV 4K H.264 APS-C high-frame-rate (8-bit SD / 10-bit HDMI)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -585,6 +598,7 @@
    },
    {
     "mode": "MOV 4K 47.95/48p APS-C 10-bit 4:2:0 (codec as printed by Leica: H.264)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -176,6 +176,7 @@
   "modes": [
    {
     "mode": "Internal CinemaDNG UHD 4K 12-bit",
+    "container": "CinemaDNG",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -211,6 +212,7 @@
    },
    {
     "mode": "Internal CinemaDNG FHD 12-bit",
+    "container": "CinemaDNG",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -254,6 +256,7 @@
    },
    {
     "mode": "Internal MOV H.264 UHD 4K ALL-I/GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -284,6 +287,7 @@
    },
    {
     "mode": "Internal MOV H.264 FHD ALL-I/GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -319,6 +323,7 @@
    },
    {
     "mode": "External HDMI 12-bit RAW",
+    "container": "HDMI RAW",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -344,6 +349,7 @@
    },
    {
     "mode": "External HDMI 4:2:2 8-bit UHD 4K",
+    "container": "HDMI",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -371,6 +377,7 @@
    },
    {
     "mode": "Internal CinemaDNG UHD 4K 10-bit",
+    "container": "CinemaDNG",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -406,6 +413,7 @@
    },
    {
     "mode": "Internal CinemaDNG UHD 4K 8-bit",
+    "container": "CinemaDNG",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -441,6 +449,7 @@
    },
    {
     "mode": "Internal CinemaDNG FHD 10-bit",
+    "container": "CinemaDNG",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -486,6 +495,7 @@
    },
    {
     "mode": "Internal CinemaDNG FHD 8-bit",
+    "container": "CinemaDNG",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -531,6 +541,7 @@
    },
    {
     "mode": "External HDMI 4:2:2 8-bit FHD",
+    "container": "HDMI",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -206,6 +206,7 @@
   "modes": [
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3984,
     "areaMm": [
@@ -237,6 +238,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3172,
     "areaMm": [
@@ -271,6 +273,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 2520,
     "areaMm": [
@@ -307,6 +310,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3700,
     "areaMm": [
@@ -340,6 +344,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -372,6 +377,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 2400,
     "areaMm": [
@@ -408,6 +414,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 3700,
     "areaMm": [
@@ -441,6 +448,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -475,6 +483,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2160,
     "areaMm": [
@@ -511,6 +520,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 4608,
     "height": 3700,
     "areaMm": [
@@ -544,6 +554,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2460,
     "areaMm": [
@@ -577,6 +588,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "DNG",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -610,6 +622,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -646,6 +659,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3456,
     "height": 2460,
     "areaMm": [
@@ -679,6 +693,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 2460,
     "areaMm": [
@@ -712,6 +727,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2700,
     "areaMm": [
@@ -747,6 +763,7 @@
    },
    {
     "mode": "S35",
+    "container": "DNG",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -786,6 +803,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 1720,
     "areaMm": [
@@ -825,6 +843,7 @@
    },
    {
     "mode": "S35",
+    "container": "DNG",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -864,6 +883,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -904,6 +924,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3712,
     "height": 2700,
     "areaMm": [
@@ -939,6 +960,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3328,
     "height": 2700,
     "areaMm": [
@@ -974,6 +996,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 2688,
     "height": 2688,
     "areaMm": [
@@ -1009,6 +1032,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": [
@@ -1047,6 +1071,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": [
@@ -1086,6 +1111,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -1124,6 +1150,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": [
@@ -1163,6 +1190,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1620,
     "areaMm": null,
@@ -1199,6 +1227,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1200,
     "areaMm": null,
@@ -1236,6 +1265,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1620,
     "areaMm": null,
@@ -1272,6 +1302,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1200,
     "areaMm": null,
@@ -1309,6 +1340,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1347,6 +1379,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": null,
@@ -1386,6 +1419,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1424,6 +1458,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": null,
@@ -1535,6 +1570,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3984,
     "areaMm": [
@@ -1566,6 +1602,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3984,
     "areaMm": [
@@ -1597,6 +1634,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3984,
     "areaMm": [
@@ -1628,6 +1666,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3984,
     "areaMm": [
@@ -1659,6 +1698,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3172,
     "areaMm": [
@@ -1693,6 +1733,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3172,
     "areaMm": [
@@ -1727,6 +1768,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3172,
     "areaMm": [
@@ -1761,6 +1803,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 3172,
     "areaMm": [
@@ -1795,6 +1838,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 2520,
     "areaMm": [
@@ -1831,6 +1875,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 2520,
     "areaMm": [
@@ -1867,6 +1912,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 2520,
     "areaMm": [
@@ -1903,6 +1949,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 6016,
     "height": 2520,
     "areaMm": [
@@ -1939,6 +1986,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3700,
     "areaMm": [
@@ -1972,6 +2020,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3700,
     "areaMm": [
@@ -2005,6 +2054,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3700,
     "areaMm": [
@@ -2038,6 +2088,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3700,
     "areaMm": [
@@ -2071,6 +2122,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -2103,6 +2155,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -2135,6 +2188,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -2167,6 +2221,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -2199,6 +2254,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 2400,
     "areaMm": [
@@ -2235,6 +2291,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 2400,
     "areaMm": [
@@ -2271,6 +2328,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 2400,
     "areaMm": [
@@ -2307,6 +2365,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5760,
     "height": 2400,
     "areaMm": [
@@ -2343,6 +2402,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 3700,
     "areaMm": [
@@ -2376,6 +2436,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 3700,
     "areaMm": [
@@ -2409,6 +2470,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 3700,
     "areaMm": [
@@ -2442,6 +2504,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 3700,
     "areaMm": [
@@ -2475,6 +2538,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -2509,6 +2573,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -2543,6 +2608,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -2577,6 +2643,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -2611,6 +2678,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2160,
     "areaMm": [
@@ -2647,6 +2715,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2160,
     "areaMm": [
@@ -2683,6 +2752,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2160,
     "areaMm": [
@@ -2719,6 +2789,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 5120,
     "height": 2160,
     "areaMm": [
@@ -2755,6 +2826,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 4608,
     "height": 3700,
     "areaMm": [
@@ -2788,6 +2860,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 4608,
     "height": 3700,
     "areaMm": [
@@ -2821,6 +2894,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 4608,
     "height": 3700,
     "areaMm": [
@@ -2854,6 +2928,7 @@
    },
    {
     "mode": "Full Frame",
+    "container": "QuickTime MOV",
     "width": 4608,
     "height": 3700,
     "areaMm": [
@@ -2887,6 +2962,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2460,
     "areaMm": [
@@ -2920,6 +2996,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2460,
     "areaMm": [
@@ -2953,6 +3030,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2460,
     "areaMm": [
@@ -2986,6 +3064,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2460,
     "areaMm": [
@@ -3019,6 +3098,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -3051,6 +3131,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -3083,6 +3164,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -3115,6 +3197,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -3147,6 +3230,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -3179,6 +3263,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -3215,6 +3300,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -3251,6 +3337,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -3287,6 +3374,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -3323,6 +3411,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3456,
     "height": 2460,
     "areaMm": [
@@ -3356,6 +3445,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3456,
     "height": 2460,
     "areaMm": [
@@ -3389,6 +3479,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3456,
     "height": 2460,
     "areaMm": [
@@ -3422,6 +3513,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3456,
     "height": 2460,
     "areaMm": [
@@ -3455,6 +3547,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 2460,
     "areaMm": [
@@ -3488,6 +3581,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 2460,
     "areaMm": [
@@ -3521,6 +3615,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 2460,
     "areaMm": [
@@ -3554,6 +3649,7 @@
    },
    {
     "mode": "Full Frame Oversample",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 2460,
     "areaMm": [
@@ -3587,6 +3683,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2700,
     "areaMm": [
@@ -3622,6 +3719,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2700,
     "areaMm": [
@@ -3657,6 +3755,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2700,
     "areaMm": [
@@ -3692,6 +3791,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2700,
     "areaMm": [
@@ -3727,6 +3827,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -3765,6 +3866,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -3803,6 +3905,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -3841,6 +3944,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -3879,6 +3983,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -3917,6 +4022,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 1720,
     "areaMm": [
@@ -3956,6 +4062,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 1720,
     "areaMm": [
@@ -3995,6 +4102,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 1720,
     "areaMm": [
@@ -4034,6 +4142,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 4096,
     "height": 1720,
     "areaMm": [
@@ -4073,6 +4182,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -4111,6 +4221,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -4149,6 +4260,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -4187,6 +4299,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -4225,6 +4338,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -4263,6 +4377,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -4303,6 +4418,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -4343,6 +4459,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -4383,6 +4500,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3840,
     "height": 1600,
     "areaMm": [
@@ -4423,6 +4541,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3712,
     "height": 2700,
     "areaMm": [
@@ -4458,6 +4577,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3712,
     "height": 2700,
     "areaMm": [
@@ -4493,6 +4613,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3712,
     "height": 2700,
     "areaMm": [
@@ -4528,6 +4649,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3712,
     "height": 2700,
     "areaMm": [
@@ -4563,6 +4685,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3328,
     "height": 2700,
     "areaMm": [
@@ -4598,6 +4721,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3328,
     "height": 2700,
     "areaMm": [
@@ -4633,6 +4757,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3328,
     "height": 2700,
     "areaMm": [
@@ -4668,6 +4793,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 3328,
     "height": 2700,
     "areaMm": [
@@ -4703,6 +4829,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 2688,
     "height": 2688,
     "areaMm": [
@@ -4738,6 +4865,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 2688,
     "height": 2688,
     "areaMm": [
@@ -4773,6 +4901,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 2688,
     "height": 2688,
     "areaMm": [
@@ -4808,6 +4937,7 @@
    },
    {
     "mode": "S35",
+    "container": "QuickTime MOV",
     "width": 2688,
     "height": 2688,
     "areaMm": [
@@ -4843,6 +4973,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": [
@@ -4881,6 +5012,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": [
@@ -4919,6 +5051,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": [
@@ -4957,6 +5090,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": [
@@ -4995,6 +5129,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": [
@@ -5034,6 +5169,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": [
@@ -5073,6 +5209,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": [
@@ -5112,6 +5249,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": [
@@ -5151,6 +5289,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -5189,6 +5328,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -5227,6 +5367,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -5265,6 +5406,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": [
@@ -5303,6 +5445,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": [
@@ -5342,6 +5485,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": [
@@ -5381,6 +5525,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": [
@@ -5420,6 +5565,7 @@
    },
    {
     "mode": "S35 Oversample",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": [
@@ -5459,6 +5605,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1620,
     "areaMm": null,
@@ -5495,6 +5642,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1620,
     "areaMm": null,
@@ -5531,6 +5679,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1620,
     "areaMm": null,
@@ -5567,6 +5716,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1620,
     "areaMm": null,
@@ -5603,6 +5753,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1200,
     "areaMm": null,
@@ -5640,6 +5791,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1200,
     "areaMm": null,
@@ -5677,6 +5829,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1200,
     "areaMm": null,
@@ -5714,6 +5867,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 3072,
     "height": 1200,
     "areaMm": null,
@@ -5751,6 +5905,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1620,
     "areaMm": null,
@@ -5787,6 +5942,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1620,
     "areaMm": null,
@@ -5823,6 +5979,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1620,
     "areaMm": null,
@@ -5859,6 +6016,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1620,
     "areaMm": null,
@@ -5895,6 +6053,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1200,
     "areaMm": null,
@@ -5932,6 +6091,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1200,
     "areaMm": null,
@@ -5969,6 +6129,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1200,
     "areaMm": null,
@@ -6006,6 +6167,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2944,
     "height": 1200,
     "areaMm": null,
@@ -6043,6 +6205,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -6081,6 +6244,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -6119,6 +6283,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -6157,6 +6322,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -6195,6 +6361,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": null,
@@ -6234,6 +6401,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": null,
@@ -6273,6 +6441,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": null,
@@ -6312,6 +6481,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 2048,
     "height": 860,
     "areaMm": null,
@@ -6351,6 +6521,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -6389,6 +6560,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -6427,6 +6599,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -6465,6 +6638,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -6503,6 +6677,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": null,
@@ -6542,6 +6717,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": null,
@@ -6581,6 +6757,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": null,
@@ -6620,6 +6797,7 @@
    },
    {
     "mode": "Other Cropping",
+    "container": "QuickTime MOV",
     "width": 1920,
     "height": 800,
     "areaMm": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -203,6 +203,7 @@
   "modes": [
    {
     "mode": "MOV FULL 6K 23.976p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5952,
     "height": 3968,
     "areaMm": null,
@@ -230,6 +231,7 @@
    },
    {
     "mode": "MOV FULL 5.4K 29.97p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5376,
     "height": 3584,
     "areaMm": null,
@@ -257,6 +259,7 @@
    },
    {
     "mode": "MOV FULL 5.9K 29.97p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -284,6 +287,7 @@
    },
    {
     "mode": "MOV FULL 5.9K 23.976p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -311,6 +315,7 @@
    },
    {
     "mode": "MOV FULL C4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -338,6 +343,7 @@
    },
    {
     "mode": "MOV FULL C4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -365,6 +371,7 @@
    },
    {
     "mode": "MOV FULL C4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -392,6 +399,7 @@
    },
    {
     "mode": "MOV FULL 4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -419,6 +427,7 @@
    },
    {
     "mode": "MOV FULL 4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -446,6 +455,7 @@
    },
    {
     "mode": "MOV FULL 4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -473,6 +483,7 @@
    },
    {
     "mode": "MOV FULL C4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -500,6 +511,7 @@
    },
    {
     "mode": "MOV FULL C4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -527,6 +539,7 @@
    },
    {
     "mode": "MOV FULL C4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -554,6 +567,7 @@
    },
    {
     "mode": "MOV FULL 4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -581,6 +595,7 @@
    },
    {
     "mode": "MOV FULL 4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -608,6 +623,7 @@
    },
    {
     "mode": "MOV FULL 4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -635,6 +651,7 @@
    },
    {
     "mode": "MOV FULL FHD 119.88p H.265 150 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -662,6 +679,7 @@
    },
    {
     "mode": "MOV FULL FHD 59.94p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -689,6 +707,7 @@
    },
    {
     "mode": "MOV FULL FHD 59.94p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -716,6 +735,7 @@
    },
    {
     "mode": "MOV FULL FHD 59.94p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -743,6 +763,7 @@
    },
    {
     "mode": "MOV FULL FHD 59.94i H.264 100 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -770,6 +791,7 @@
    },
    {
     "mode": "MOV FULL FHD 59.94i H.264 50 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -797,6 +819,7 @@
    },
    {
     "mode": "MOV FULL FHD 47.95p H.265 100 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -824,6 +847,7 @@
    },
    {
     "mode": "MOV FULL FHD 29.97p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -851,6 +875,7 @@
    },
    {
     "mode": "MOV FULL FHD 29.97p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -878,6 +903,7 @@
    },
    {
     "mode": "MOV FULL FHD 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -905,6 +931,7 @@
    },
    {
     "mode": "MOV FULL FHD 23.976p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -932,6 +959,7 @@
    },
    {
     "mode": "MOV FULL FHD 23.976p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -959,6 +987,7 @@
    },
    {
     "mode": "MOV FULL FHD 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -986,6 +1015,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 59.94p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1013,6 +1043,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 59.94p H.264 150 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1040,6 +1071,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 47.95p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1067,6 +1099,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1094,6 +1127,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1121,6 +1155,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1148,6 +1183,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1175,6 +1211,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1202,6 +1239,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1229,6 +1267,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 59.94p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1256,6 +1295,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 59.94p H.264 150 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1283,6 +1323,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 47.95p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1310,6 +1351,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1337,6 +1379,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1364,6 +1407,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1391,6 +1435,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1418,6 +1463,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1445,6 +1491,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1472,6 +1519,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 47.95p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1499,6 +1547,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 29.97p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1526,6 +1575,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 29.97p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1553,6 +1603,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1580,6 +1631,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 23.976p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1607,6 +1659,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 23.976p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1634,6 +1687,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -1661,6 +1715,7 @@
    },
    {
     "mode": "MOV S35 mm FHD 119.88p H.265 150 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1688,6 +1743,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 59.94p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1715,6 +1771,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 59.94p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1742,6 +1799,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 59.94p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1769,6 +1827,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 59.94i H.264 100 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1796,6 +1855,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 59.94i H.264 50 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1823,6 +1883,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 47.95p H.265 100 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1850,6 +1911,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 29.97p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1877,6 +1939,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 29.97p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1904,6 +1967,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1931,6 +1995,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 23.976p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1958,6 +2023,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 23.976p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1985,6 +2051,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2012,6 +2079,7 @@
    },
    {
     "mode": "MOV FULL 5.4K 25.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5376,
     "height": 3584,
     "areaMm": null,
@@ -2039,6 +2107,7 @@
    },
    {
     "mode": "MOV FULL 5.9K 25.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -2066,6 +2135,7 @@
    },
    {
     "mode": "MOV FULL C4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2093,6 +2163,7 @@
    },
    {
     "mode": "MOV FULL C4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2120,6 +2191,7 @@
    },
    {
     "mode": "MOV FULL C4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2147,6 +2219,7 @@
    },
    {
     "mode": "MOV FULL 4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2174,6 +2247,7 @@
    },
    {
     "mode": "MOV FULL 4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2201,6 +2275,7 @@
    },
    {
     "mode": "MOV FULL 4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2228,6 +2303,7 @@
    },
    {
     "mode": "MOV FULL FHD 100.00p H.265 150 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2255,6 +2331,7 @@
    },
    {
     "mode": "MOV FULL FHD 50.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2282,6 +2359,7 @@
    },
    {
     "mode": "MOV FULL FHD 50.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2309,6 +2387,7 @@
    },
    {
     "mode": "MOV FULL FHD 50.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2336,6 +2415,7 @@
    },
    {
     "mode": "MOV FULL FHD 50.00i H.264 100 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2363,6 +2443,7 @@
    },
    {
     "mode": "MOV FULL FHD 50.00i H.264 50 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2390,6 +2471,7 @@
    },
    {
     "mode": "MOV FULL FHD 25.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2417,6 +2499,7 @@
    },
    {
     "mode": "MOV FULL FHD 25.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2444,6 +2527,7 @@
    },
    {
     "mode": "MOV FULL FHD 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2471,6 +2555,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 50.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2498,6 +2583,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 50.00p H.264 150 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2525,6 +2611,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2552,6 +2639,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2579,6 +2667,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -2606,6 +2695,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 50.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2633,6 +2723,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 50.00p H.264 150 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2660,6 +2751,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2687,6 +2779,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2714,6 +2807,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -2741,6 +2835,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 50.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2768,6 +2863,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 50.00p H.264 150 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2795,6 +2891,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 25.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2822,6 +2919,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 25.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2849,6 +2947,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -2876,6 +2975,7 @@
    },
    {
     "mode": "MOV S35 mm FHD 100.00p H.265 150 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2903,6 +3003,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 50.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2930,6 +3031,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 50.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2957,6 +3059,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 50.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -2984,6 +3087,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 50.00i H.264 100 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3011,6 +3115,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 50.00i H.264 50 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3038,6 +3143,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 25.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3065,6 +3171,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 25.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3092,6 +3199,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3119,6 +3227,7 @@
    },
    {
     "mode": "MOV FULL 6K 24.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5952,
     "height": 3968,
     "areaMm": null,
@@ -3146,6 +3255,7 @@
    },
    {
     "mode": "MOV FULL 5.9K 24.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -3173,6 +3283,7 @@
    },
    {
     "mode": "MOV FULL C4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3200,6 +3311,7 @@
    },
    {
     "mode": "MOV FULL C4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3227,6 +3339,7 @@
    },
    {
     "mode": "MOV FULL C4K 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3254,6 +3367,7 @@
    },
    {
     "mode": "MOV FULL 4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3281,6 +3395,7 @@
    },
    {
     "mode": "MOV FULL 4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3308,6 +3423,7 @@
    },
    {
     "mode": "MOV FULL 4K 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3335,6 +3451,7 @@
    },
    {
     "mode": "MOV FULL FHD 48.00p H.265 100 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3362,6 +3479,7 @@
    },
    {
     "mode": "MOV FULL FHD 24.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3389,6 +3507,7 @@
    },
    {
     "mode": "MOV FULL FHD 24.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3416,6 +3535,7 @@
    },
    {
     "mode": "MOV FULL FHD 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3443,6 +3563,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 48.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3470,6 +3591,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3497,6 +3619,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3524,6 +3647,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL C4K 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -3551,6 +3675,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 48.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3578,6 +3703,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3605,6 +3731,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3632,6 +3759,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL 4K 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3659,6 +3787,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 48.00p H.265 200 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3686,6 +3815,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 24.00p H.264 400 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3713,6 +3843,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 24.00p H.264 150 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3740,6 +3871,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL Anamorphic 4K 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -3767,6 +3899,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 48.00p H.265 100 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3794,6 +3927,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 24.00p H.264 200 Mbps 4:2:2 10-bit ALL-Intra",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3821,6 +3955,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 24.00p H.264 100 Mbps 4:2:2 10-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3848,6 +3983,7 @@
    },
    {
     "mode": "MOV S35 mm / PIXEL/PIXEL FHD 24.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -3875,6 +4011,7 @@
    },
    {
     "mode": "MP4 FULL 4K 29.97p H.265 72 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3902,6 +4039,7 @@
    },
    {
     "mode": "MP4 FULL 4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3929,6 +4067,7 @@
    },
    {
     "mode": "MP4 FULL 4K 23.976p H.265 72 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3956,6 +4095,7 @@
    },
    {
     "mode": "MP4 FULL 4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -3983,6 +4123,7 @@
    },
    {
     "mode": "MP4 FULL FHD 59.94p H.264 28 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4010,6 +4151,7 @@
    },
    {
     "mode": "MP4 FULL FHD 29.97p H.264 20 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4037,6 +4179,7 @@
    },
    {
     "mode": "MP4 FULL FHD 23.976p H.264 24 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4064,6 +4207,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 59.94p H.265 100 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4091,6 +4235,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 29.97p H.265 72 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4118,6 +4263,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 29.97p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4145,6 +4291,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 23.976p H.265 72 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4172,6 +4319,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 23.976p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4199,6 +4347,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL FHD 59.94p H.264 28 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4226,6 +4375,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL FHD 29.97p H.264 20 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4253,6 +4403,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL FHD 23.976p H.264 24 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4280,6 +4431,7 @@
    },
    {
     "mode": "MP4 FULL 4K 25.00p H.265 72 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4307,6 +4459,7 @@
    },
    {
     "mode": "MP4 FULL 4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4334,6 +4487,7 @@
    },
    {
     "mode": "MP4 FULL FHD 50.00p H.264 28 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4361,6 +4515,7 @@
    },
    {
     "mode": "MP4 FULL FHD 25.00p H.264 20 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4388,6 +4543,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 50.00p H.265 100 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4415,6 +4571,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 25.00p H.265 72 Mbps 4:2:0 10-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4442,6 +4599,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL 4K 25.00p H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4469,6 +4627,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL FHD 50.00p H.264 28 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4496,6 +4655,7 @@
    },
    {
     "mode": "MP4 S35 mm / PIXEL/PIXEL FHD 25.00p H.264 20 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4523,6 +4683,7 @@
    },
    {
     "mode": "VFR FULL FHD 59.94p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4550,6 +4711,7 @@
    },
    {
     "mode": "VFR FULL FHD 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4577,6 +4739,7 @@
    },
    {
     "mode": "VFR FULL FHD 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4604,6 +4767,7 @@
    },
    {
     "mode": "VFR S35 mm C4K 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -4631,6 +4795,7 @@
    },
    {
     "mode": "VFR S35 mm C4K 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -4658,6 +4823,7 @@
    },
    {
     "mode": "VFR S35 mm 4K 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4685,6 +4851,7 @@
    },
    {
     "mode": "VFR S35 mm 4K 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4712,6 +4879,7 @@
    },
    {
     "mode": "VFR S35 mm Anamorphic 4K 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -4739,6 +4907,7 @@
    },
    {
     "mode": "VFR S35 mm Anamorphic 4K 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -4766,6 +4935,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL C4K 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -4793,6 +4963,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL C4K 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -4820,6 +4991,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL 4K 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4847,6 +5019,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL 4K 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -4874,6 +5047,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL Anamorphic 4K 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -4901,6 +5075,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL Anamorphic 4K 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -4928,6 +5103,7 @@
    },
    {
     "mode": "VFR S35 mm FHD 59.94p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4955,6 +5131,7 @@
    },
    {
     "mode": "VFR S35 mm FHD 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -4982,6 +5159,7 @@
    },
    {
     "mode": "VFR S35 mm FHD 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5009,6 +5187,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL FHD 29.97p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5036,6 +5215,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL FHD 23.976p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5063,6 +5243,7 @@
    },
    {
     "mode": "VFR FULL FHD 50.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5090,6 +5271,7 @@
    },
    {
     "mode": "VFR FULL FHD 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5117,6 +5299,7 @@
    },
    {
     "mode": "VFR S35 mm C4K 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -5144,6 +5327,7 @@
    },
    {
     "mode": "VFR S35 mm 4K 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -5171,6 +5355,7 @@
    },
    {
     "mode": "VFR S35 mm Anamorphic 4K 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -5198,6 +5383,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL C4K 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -5225,6 +5411,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL 4K 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -5252,6 +5439,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL Anamorphic 4K 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -5279,6 +5467,7 @@
    },
    {
     "mode": "VFR S35 mm FHD 50.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5306,6 +5495,7 @@
    },
    {
     "mode": "VFR S35 mm FHD 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5333,6 +5523,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL FHD 25.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5360,6 +5551,7 @@
    },
    {
     "mode": "VFR FULL FHD 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5387,6 +5579,7 @@
    },
    {
     "mode": "VFR S35 mm C4K 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -5414,6 +5607,7 @@
    },
    {
     "mode": "VFR S35 mm 4K 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -5441,6 +5635,7 @@
    },
    {
     "mode": "VFR S35 mm Anamorphic 4K 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -5468,6 +5663,7 @@
    },
    {
     "mode": "VFR S35 mm FHD 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -5495,6 +5691,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL C4K 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -5522,6 +5719,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL 4K 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -5549,6 +5747,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL Anamorphic 4K 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -5576,6 +5775,7 @@
    },
    {
     "mode": "VFR PIXEL/PIXEL FHD 24.00p playback H.264 100 Mbps 4:2:0 8-bit Long GOP",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

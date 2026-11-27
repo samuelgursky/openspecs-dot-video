@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -316,6 +316,7 @@
   "modes": [
    {
     "mode": "4K DCI XF-AVC Intra 10-bit",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -346,6 +347,7 @@
    },
    {
     "mode": "UHD XF-AVC Intra 10-bit",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -376,6 +378,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra RGB 4:4:4 12-bit",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -406,6 +409,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra RGB 4:4:4 10-bit",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -436,6 +440,7 @@
    },
    {
     "mode": "HD XF-AVC Intra RGB 4:4:4 12-bit",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -466,6 +471,7 @@
    },
    {
     "mode": "HD XF-AVC Intra RGB 4:4:4 10-bit",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -496,6 +502,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra YCbCr 4:2:2 160 Mbps",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -526,6 +533,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra YCbCr 4:2:2 310 Mbps",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -554,6 +562,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Intra YCbCr 4:2:2 Slow & Fast Motion (crop), 60-120 fps",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -586,6 +595,7 @@
    },
    {
     "mode": "HD XF-AVC Intra YCbCr 4:2:2 160 Mbps Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -616,6 +626,7 @@
    },
    {
     "mode": "HD XF-AVC Intra YCbCr 4:2:2 310 Mbps Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -644,6 +655,7 @@
    },
    {
     "mode": "HD XF-AVC Intra YCbCr 4:2:2 160 Mbps Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -672,6 +684,7 @@
    },
    {
     "mode": "HD XF-AVC Intra YCbCr 4:2:2 Slow & Fast Motion (crop), 60-120 fps",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -704,6 +717,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Long GOP 10-bit",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -736,6 +750,7 @@
    },
    {
     "mode": "HD XF-AVC Long GOP 10-bit Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -768,6 +783,7 @@
    },
    {
     "mode": "HD XF-AVC Long GOP 10-bit Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -796,6 +812,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Proxy 24 Mbps",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -826,6 +843,7 @@
    },
    {
     "mode": "2K DCI XF-AVC Proxy 35 Mbps",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -854,6 +872,7 @@
    },
    {
     "mode": "HD XF-AVC Proxy 24 Mbps Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -884,6 +903,7 @@
    },
    {
     "mode": "HD XF-AVC Proxy 35 Mbps Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -912,6 +932,7 @@
    },
    {
     "mode": "HD XF-AVC Proxy 24 Mbps Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -940,6 +961,7 @@
    },
    {
     "mode": "4K DCI Canon RAW 10-bit (external, REC OUT / MON. 3G-SDI)",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -967,6 +989,7 @@
    },
    {
     "mode": "UHD Canon RAW 10-bit (external, REC OUT / MON. 3G-SDI)",
+    "container": "External recorder dependent via 3G-SDI",
     "width": 3840,
     "height": 2160,
     "areaMm": null,

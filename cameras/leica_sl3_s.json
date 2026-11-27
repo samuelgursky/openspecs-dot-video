@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -212,6 +212,7 @@
   "modes": [
    {
     "mode": "MP4 4K UHD H.265 10-bit 4:2:0 (APS-C)",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -240,6 +241,7 @@
    },
    {
     "mode": "MP4 4K UHD H.264 8-bit 4:2:0 (35 mm)",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -269,6 +271,7 @@
    },
    {
     "mode": "MP4 Full HD H.264 8-bit 4:2:0",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -300,6 +303,7 @@
    },
    {
     "mode": "MOV 6K Open Gate H.265 10-bit 4:2:0 (3:2)",
+    "container": "MOV",
     "width": 5952,
     "height": 3968,
     "areaMm": null,
@@ -330,6 +334,7 @@
    },
    {
     "mode": "MOV C6K H.265 10-bit 4:2:0 (17:9)",
+    "container": "MOV",
     "width": 5952,
     "height": 3136,
     "areaMm": null,
@@ -360,6 +365,7 @@
    },
    {
     "mode": "MOV 6K H.265 10-bit 4:2:0 (16:9)",
+    "container": "MOV",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -390,6 +396,7 @@
    },
    {
     "mode": "MOV C4K H.264 10-bit 4:2:2 ALL-I (17:9)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -424,6 +431,7 @@
    },
    {
     "mode": "MOV C4K H.265 10-bit 4:2:0 Long GOP (17:9)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -458,6 +466,7 @@
    },
    {
     "mode": "MOV 4K UHD H.264 10-bit 4:2:2 ALL-I (16:9)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -492,6 +501,7 @@
    },
    {
     "mode": "MOV 4K UHD H.265 10-bit 4:2:0 Long GOP (16:9)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -526,6 +536,7 @@
    },
    {
     "mode": "MOV 3.3K H.264 10-bit 4:2:2 ALL-I (4:3, APS-C)",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -559,6 +570,7 @@
    },
    {
     "mode": "MOV 3.3K H.265 10-bit 4:2:0 Long GOP (4:3, APS-C)",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -592,6 +604,7 @@
    },
    {
     "mode": "MOV Full HD H.264 10-bit 4:2:2 ALL-I (16:9)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -628,6 +641,7 @@
    },
    {
     "mode": "MOV Full HD H.265 10-bit 4:2:0 Long GOP (16:9)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -664,6 +678,13 @@
    },
    {
     "mode": "MOV Full HD Slow Motion H.265 10-bit 4:2:0 (16:9)",
+    "container": "MOV",
+    "captureRates": [
+     100,
+     119.88,
+     150,
+     179.82
+    ],
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -692,6 +713,7 @@
    },
    {
     "mode": "MOV ProRes 422 HQ C6K (17:9)",
+    "container": "MOV",
     "width": 5776,
     "height": 3056,
     "areaMm": null,
@@ -727,6 +749,7 @@
    },
    {
     "mode": "MOV ProRes 422 HQ 3.3K (4:3, APS-C)",
+    "container": "MOV",
     "width": 3328,
     "height": 2496,
     "areaMm": null,
@@ -764,6 +787,7 @@
    },
    {
     "mode": "MOV ProRes 422 HQ C4K (17:9)",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -803,6 +827,7 @@
    },
    {
     "mode": "MOV ProRes 422 HQ Full HD (16:9)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -842,6 +867,7 @@
    },
    {
     "mode": "HDMI RAW 6K Open Gate (3:2)",
+    "container": "HDMI RAW",
     "width": 6000,
     "height": 4000,
     "areaMm": null,
@@ -868,6 +894,7 @@
    },
    {
     "mode": "HDMI RAW 6K (16:9)",
+    "container": "HDMI RAW",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
@@ -894,6 +921,7 @@
    },
    {
     "mode": "HDMI RAW C4K (17:9)",
+    "container": "HDMI RAW",
     "width": 4128,
     "height": 2176,
     "areaMm": null,
@@ -922,6 +950,7 @@
    },
    {
     "mode": "HDMI RAW 3.5K (4:3)",
+    "container": "HDMI RAW",
     "width": 3536,
     "height": 2656,
     "areaMm": null,
@@ -949,6 +978,7 @@
    },
    {
     "mode": "MOV Proxy 2K (17:9)",
+    "container": "MOV",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -981,6 +1011,7 @@
    },
    {
     "mode": "MOV Proxy 1.9K (4:3)",
+    "container": "MOV",
     "width": 1920,
     "height": 1440,
     "areaMm": null,
@@ -1013,6 +1044,7 @@
    },
    {
     "mode": "MOV Proxy 1.9K (3:2)",
+    "container": "MOV",
     "width": 1920,
     "height": 1280,
     "areaMm": null,
@@ -1045,6 +1077,7 @@
    },
    {
     "mode": "MOV Proxy Full HD (16:9)",
+    "container": "MOV",
     "width": 1920,
     "height": 1080,
     "areaMm": null,

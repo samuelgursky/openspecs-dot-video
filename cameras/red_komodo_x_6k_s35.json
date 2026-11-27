@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -170,6 +170,7 @@
   "modes": [
    {
     "mode": "6K 17:9 REDCODE RAW",
+    "container": "R3D",
     "width": 6144,
     "height": 3240,
     "areaMm": [
@@ -215,6 +216,7 @@
    },
    {
     "mode": "4K Apple ProRes 422 dedicated recording family",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -246,6 +248,7 @@
    },
    {
     "mode": "4K Apple ProRes 4444 dedicated recording family",
+    "container": "MOV",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -277,6 +280,7 @@
    },
    {
     "mode": "6K 2:1 REDCODE RAW",
+    "container": "R3D",
     "width": 6144,
     "height": 3072,
     "areaMm": [
@@ -311,6 +315,7 @@
    },
    {
     "mode": "6K 2.4:1 REDCODE RAW",
+    "container": "R3D",
     "width": 6144,
     "height": 2592,
     "areaMm": [
@@ -345,6 +350,7 @@
    },
    {
     "mode": "6K 16:9 REDCODE RAW",
+    "container": "R3D",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -379,6 +385,7 @@
    },
    {
     "mode": "6K 1:1 REDCODE RAW",
+    "container": "R3D",
     "width": 3240,
     "height": 3240,
     "areaMm": [
@@ -413,6 +420,7 @@
    },
    {
     "mode": "5K 16:9 REDCODE RAW",
+    "container": "R3D",
     "width": 4800,
     "height": 2700,
     "areaMm": [
@@ -447,6 +455,7 @@
    },
    {
     "mode": "4K 16:9 REDCODE RAW",
+    "container": "R3D",
     "width": 3840,
     "height": 2160,
     "areaMm": [
@@ -481,6 +490,7 @@
    },
    {
     "mode": "6K 4:3 2x REDCODE RAW",
+    "container": "R3D",
     "width": 4320,
     "height": 3240,
     "areaMm": [
@@ -515,6 +525,7 @@
    },
    {
     "mode": "6K 6:5 2x REDCODE RAW",
+    "container": "R3D",
     "width": 3888,
     "height": 3240,
     "areaMm": [
@@ -549,6 +560,7 @@
    },
    {
     "mode": "6K 1:1 2x REDCODE RAW",
+    "container": "R3D",
     "width": 3240,
     "height": 3240,
     "areaMm": [
@@ -583,6 +595,7 @@
    },
    {
     "mode": "6K 3:2 1.8x REDCODE RAW",
+    "container": "R3D",
     "width": 4860,
     "height": 3240,
     "areaMm": [
@@ -617,6 +630,7 @@
    },
    {
     "mode": "6K 4:3 1.8x REDCODE RAW",
+    "container": "R3D",
     "width": 4320,
     "height": 3240,
     "areaMm": [
@@ -651,6 +665,7 @@
    },
    {
     "mode": "6K 3:2 1.6x REDCODE RAW",
+    "container": "R3D",
     "width": 4860,
     "height": 3240,
     "areaMm": [
@@ -685,6 +700,7 @@
    },
    {
     "mode": "6K 16:9 1.5x REDCODE RAW",
+    "container": "R3D",
     "width": 5760,
     "height": 3240,
     "areaMm": [
@@ -719,6 +735,7 @@
    },
    {
     "mode": "6K 17:9 1.3x REDCODE RAW",
+    "container": "R3D",
     "width": 6144,
     "height": 3240,
     "areaMm": [
@@ -753,6 +770,7 @@
    },
    {
     "mode": "6K 17:9 1.25x REDCODE RAW",
+    "container": "R3D",
     "width": 6144,
     "height": 3240,
     "areaMm": [
@@ -787,6 +805,7 @@
    },
    {
     "mode": "5K 17:9 REDCODE RAW",
+    "container": "R3D",
     "width": 5120,
     "height": 2700,
     "areaMm": [
@@ -821,6 +840,7 @@
    },
    {
     "mode": "4K 17:9 REDCODE RAW",
+    "container": "R3D",
     "width": 4096,
     "height": 2160,
     "areaMm": [
@@ -855,6 +875,7 @@
    },
    {
     "mode": "2K 17:9 REDCODE RAW",
+    "container": "R3D",
     "width": 2048,
     "height": 1080,
     "areaMm": [

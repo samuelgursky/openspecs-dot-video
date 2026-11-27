@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -244,6 +244,7 @@
   "modes": [
    {
     "mode": "8192 x 3456 8K 2.4:1",
+    "container": "MOV",
     "width": 8192,
     "height": 3456,
     "areaMm": null,
@@ -272,6 +273,7 @@
    },
    {
     "mode": "7680 x 4320 8K UHD",
+    "container": "MOV",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -301,6 +303,7 @@
    },
    {
     "mode": "6144 x 3240 6K DCI",
+    "container": "MOV",
     "width": 6144,
     "height": 3240,
     "areaMm": null,
@@ -330,6 +333,7 @@
    },
    {
     "mode": "5760 x 3240 6K UHD",
+    "container": "MOV",
     "width": 5760,
     "height": 3240,
     "areaMm": null,
@@ -359,6 +363,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD (crop)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -391,6 +396,7 @@
    },
    {
     "mode": "3392 x 1908 Super16 (16:9)",
+    "container": "MOV",
     "width": 3392,
     "height": 1908,
     "areaMm": null,
@@ -421,6 +427,7 @@
    },
    {
     "mode": "8192 x 3456 8K 2.4:1",
+    "container": "MOV / MP4",
     "width": 8192,
     "height": 3456,
     "areaMm": null,
@@ -451,6 +458,7 @@
    },
    {
     "mode": "8192 x 3456 8K 2.4:1",
+    "container": "MOV / MP4",
     "width": 8192,
     "height": 3456,
     "areaMm": null,
@@ -481,6 +489,7 @@
    },
    {
     "mode": "7680 x 4320 8K UHD",
+    "container": "MOV",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -510,6 +519,7 @@
    },
    {
     "mode": "7680 x 4320 8K UHD",
+    "container": "MOV / MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -541,6 +551,7 @@
    },
    {
     "mode": "7680 x 4320 8K UHD",
+    "container": "MOV / MP4",
     "width": 7680,
     "height": 4320,
     "areaMm": null,
@@ -572,6 +583,7 @@
    },
    {
     "mode": "6144 x 3240 6K DCI",
+    "container": "MOV / MP4",
     "width": 6144,
     "height": 3240,
     "areaMm": null,
@@ -603,6 +615,7 @@
    },
    {
     "mode": "6144 x 3240 6K DCI",
+    "container": "MOV / MP4",
     "width": 6144,
     "height": 3240,
     "areaMm": null,
@@ -634,6 +647,7 @@
    },
    {
     "mode": "5760 x 3240 6K UHD",
+    "container": "MOV / MP4",
     "width": 5760,
     "height": 3240,
     "areaMm": null,
@@ -665,6 +679,7 @@
    },
    {
     "mode": "5760 x 3240 6K UHD",
+    "container": "MOV / MP4",
     "width": 5760,
     "height": 3240,
     "areaMm": null,
@@ -696,6 +711,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD",
+    "container": "MOV / MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -728,6 +744,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD (crop)",
+    "container": "MOV / MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -762,6 +779,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD (crop)",
+    "container": "MOV / MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -796,6 +814,7 @@
    },
    {
     "mode": "3392 x 1908 Super16 (16:9)",
+    "container": "MOV / MP4",
     "width": 3392,
     "height": 1908,
     "areaMm": null,
@@ -829,6 +848,7 @@
    },
    {
     "mode": "3392 x 1908 Super16 (16:9)",
+    "container": "MOV / MP4",
     "width": 3392,
     "height": 1908,
     "areaMm": null,
@@ -862,6 +882,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD (supersampled)",
+    "container": "MOV",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -891,6 +912,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD (supersampled)",
+    "container": "MOV / MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -922,6 +944,7 @@
    },
    {
     "mode": "3840 x 2160 4K UHD (supersampled)",
+    "container": "MOV / MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,

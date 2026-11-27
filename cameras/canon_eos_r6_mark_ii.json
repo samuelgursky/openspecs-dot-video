@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -123,6 +123,7 @@
   "modes": [
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "4K UHD IPB (Standard), 8-bit",
     "width": 3840,
     "height": 2160,
@@ -162,6 +163,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "4K UHD IPB (Light), 8-bit",
     "width": 3840,
     "height": 2160,
@@ -201,6 +203,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "Full HD IPB (Standard), 8-bit",
     "width": 1920,
     "height": 1080,
@@ -240,6 +243,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "Full HD IPB (Light), 8-bit",
     "width": 1920,
     "height": 1080,
@@ -279,6 +283,13 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     100,
+     119.88,
+     150,
+     179.82
+    ],
     "recordingLabel": "Full HD High Frame Rate IPB (Standard), 8-bit",
     "offSpeed": true,
     "width": 1920,
@@ -315,6 +326,13 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     100,
+     119.88,
+     150,
+     179.82
+    ],
     "recordingLabel": "Full HD High Frame Rate IPB (Light), 8-bit",
     "offSpeed": true,
     "width": 1920,
@@ -351,6 +369,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "4K UHD IPB (Standard), 10-bit",
     "width": 3840,
     "height": 2160,
@@ -390,6 +409,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "4K UHD IPB (Light), 10-bit",
     "width": 3840,
     "height": 2160,
@@ -429,6 +449,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "Full HD IPB (Standard), 10-bit",
     "width": 1920,
     "height": 1080,
@@ -468,6 +489,7 @@
    },
    {
     "mode": null,
+    "container": "MP4",
     "recordingLabel": "Full HD IPB (Light), 10-bit",
     "width": 1920,
     "height": 1080,
@@ -507,6 +529,13 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     100,
+     119.88,
+     150,
+     179.82
+    ],
     "recordingLabel": "Full HD High Frame Rate IPB (Standard), 10-bit",
     "offSpeed": true,
     "width": 1920,
@@ -543,6 +572,13 @@
    },
    {
     "mode": null,
+    "container": "MP4",
+    "captureRates": [
+     100,
+     119.88,
+     150,
+     179.82
+    ],
     "recordingLabel": "Full HD High Frame Rate IPB (Light), 10-bit",
     "offSpeed": true,
     "width": 1920,

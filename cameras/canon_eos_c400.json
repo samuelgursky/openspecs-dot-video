@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -262,6 +262,7 @@
   "modes": [
    {
     "mode": "6K Full Frame Cinema RAW Light HQ",
+    "container": "CRM",
     "width": 6000,
     "height": 3164,
     "areaMm": [
@@ -301,6 +302,7 @@
    },
    {
     "mode": "6K Full Frame Cinema RAW Light ST",
+    "container": "CRM",
     "width": 6000,
     "height": 3164,
     "areaMm": [
@@ -343,6 +345,7 @@
    },
    {
     "mode": "6K Full Frame Cinema RAW Light LT",
+    "container": "CRM",
     "width": 6000,
     "height": 3164,
     "areaMm": [
@@ -385,6 +388,7 @@
    },
    {
     "mode": "Super 35mm Cinema RAW Light HQ",
+    "container": "CRM",
     "width": 4368,
     "height": 2304,
     "areaMm": [
@@ -428,6 +432,7 @@
    },
    {
     "mode": "Super 35mm Cinema RAW Light ST",
+    "container": "CRM",
     "width": 4368,
     "height": 2304,
     "areaMm": [
@@ -470,6 +475,7 @@
    },
    {
     "mode": "Super 35mm Cinema RAW Light LT",
+    "container": "CRM",
     "width": 4368,
     "height": 2304,
     "areaMm": [
@@ -512,6 +518,7 @@
    },
    {
     "mode": "Super 16mm Cinema RAW Light HQ",
+    "container": "CRM",
     "width": 2184,
     "height": 1152,
     "areaMm": [
@@ -555,6 +562,7 @@
    },
    {
     "mode": "Super 16mm Cinema RAW Light ST",
+    "container": "CRM",
     "width": 2184,
     "height": 1152,
     "areaMm": [
@@ -597,6 +605,7 @@
    },
    {
     "mode": "Super 16mm Cinema RAW Light LT",
+    "container": "CRM",
     "width": 2184,
     "height": 1152,
     "areaMm": [
@@ -639,6 +648,7 @@
    },
    {
     "mode": "XF-AVC YCC422 10-bit Family",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -708,6 +718,7 @@
    },
    {
     "mode": "XF-AVC S YCC420 8-bit Family",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -747,6 +758,7 @@
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit Family",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -786,6 +798,7 @@
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit Family",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -825,6 +838,7 @@
    },
    {
     "mode": "XF-AVC S YCC422 10-bit Family",
+    "container": "MP4",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -894,6 +908,7 @@
    },
    {
     "mode": "Full Frame 3:2 Cinema RAW Light HQ",
+    "container": "CRM",
     "width": 6000,
     "height": 4000,
     "areaMm": null,
@@ -931,6 +946,7 @@
    },
    {
     "mode": "Full Frame 3:2 Cinema RAW Light ST",
+    "container": "CRM",
     "width": 6000,
     "height": 4000,
     "areaMm": null,
@@ -967,6 +983,7 @@
    },
    {
     "mode": "Full Frame 3:2 Cinema RAW Light LT",
+    "container": "CRM",
     "width": 6000,
     "height": 4000,
     "areaMm": null,
@@ -1003,6 +1020,7 @@
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 3840x2160",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1072,6 +1090,7 @@
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 2048x1080",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1129,6 +1148,7 @@
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 1920x1080",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1186,6 +1206,7 @@
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 1920x1080i",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1225,6 +1246,7 @@
    },
    {
     "mode": "XF-AVC S YCC420 8-bit, 3840x2160",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1264,6 +1286,7 @@
    },
    {
     "mode": "XF-AVC S YCC420 8-bit, 2048x1080",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1303,6 +1326,7 @@
    },
    {
     "mode": "XF-AVC S YCC420 8-bit, 1920x1080",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1342,6 +1366,7 @@
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit, 3840x2160",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1381,6 +1406,7 @@
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit, 2048x1080",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1420,6 +1446,7 @@
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit, 1920x1080",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1459,6 +1486,7 @@
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit, 3840x2160",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1498,6 +1526,7 @@
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit, 2048x1080",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1537,6 +1566,7 @@
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit, 1920x1080",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1576,6 +1606,7 @@
    },
    {
     "mode": "XF-AVC S YCC422 10-bit, 3840x2160",
+    "container": "MP4",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -1645,6 +1676,7 @@
    },
    {
     "mode": "XF-AVC S YCC422 10-bit, 2048x1080",
+    "container": "MP4",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1702,6 +1734,7 @@
    },
    {
     "mode": "XF-AVC S YCC422 10-bit, 1920x1080",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1759,6 +1792,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4096x2160 Cinema RAW Light ST (Slow & Fast 120 fps only)",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -1798,6 +1832,7 @@
    },
    {
     "mode": "Super 35mm (Cropped) 4096x2160 Cinema RAW Light LT (Slow & Fast 120 fps only)",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,

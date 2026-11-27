@@ -35,6 +35,24 @@ def check_glossary(root, cameras):
                 raise ValueError(f"{ident}: duplicate or unknown public field {path}")
             fields.add(path)
 
+    vocabulary = json.loads((root / "parameter-values.json").read_bytes())
+    if vocabulary["format"] != 1 or not vocabulary["terms"]:
+        raise ValueError("unsupported or empty manufacturer vocabulary")
+    matches = set()
+    for term in vocabulary["terms"]:
+        ident = term["id"]
+        if ident in ids or not re.fullmatch(r"[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*", ident):
+            raise ValueError(f"duplicate or invalid manufacturer term {ident}")
+        ids.add(ident)
+        if not term["manufacturer"] or not term["definition"] or not term["matches"] or not term["sources"]:
+            raise ValueError(f"incomplete manufacturer term {ident}")
+        for selector in term["matches"]:
+            for value in selector["values"]:
+                key = (term["manufacturer"], selector["field"], value)
+                if not value.strip() or key in matches:
+                    raise ValueError(f"duplicate or empty manufacturer value {key}")
+                matches.add(key)
+
 
 def check_catalog(root):
     dataset = json.loads((root / "cameras.json").read_bytes())

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -193,6 +193,7 @@
   "modes": [
    {
     "mode": "S35 HD 16:9 MPEG-2 HQ 1920x1080 Progressive",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -222,6 +223,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG-2 HQ 1920x1080 Interlaced",
+    "container": "MP4",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -250,6 +252,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG-2 HQ 1440x1080 Progressive",
+    "container": "MP4",
     "width": 1440,
     "height": 1080,
     "areaMm": null,
@@ -279,6 +282,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG-2 HQ 1280x720 Progressive",
+    "container": "MP4",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -310,6 +314,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG-2 SP 1440x1080 Interlaced",
+    "container": "MP4",
     "width": 1440,
     "height": 1080,
     "areaMm": null,
@@ -338,6 +343,7 @@
    },
    {
     "mode": "SD DVCAM 720x480 (NTSC)",
+    "container": "AVI (DV-AVI Type 2)",
     "width": 720,
     "height": 480,
     "areaMm": null,
@@ -365,6 +371,7 @@
    },
    {
     "mode": "SD DVCAM 720x576 (PAL)",
+    "container": "AVI (DV-AVI Type 2)",
     "width": 720,
     "height": 576,
     "areaMm": null,
@@ -392,6 +399,7 @@
    },
    {
     "mode": "S35 HD 16:9 Dual-Link HD-SDI 4:2:2 10-bit 1080 50P/59.94P output",
+    "container": "External (no internal recording)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -417,6 +425,7 @@
    },
    {
     "mode": "S35 HD 16:9 Dual-Link / 3G-SDI RGB 4:4:4 10-bit + S-Log (CBK-RGB01)",
+    "container": "External (no internal recording)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -446,6 +455,7 @@
    },
    {
     "mode": "S35 HD 16:9 MPEG-2 HQ 1440x1080 Interlaced",
+    "container": "MP4",
     "width": 1440,
     "height": 1080,
     "areaMm": null,
@@ -474,6 +484,7 @@
    },
    {
     "mode": "S35 HD 16:9 HD-SDI YPbPr 4:2:2 10-bit + S-Log output (1.5G dual/single link or 3G, CBK-RGB01)",
+    "container": "External (no internal recording)",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -505,6 +516,7 @@
    },
    {
     "mode": "SD DVCAM 720x480 (NTSC) PsF",
+    "container": "AVI (DV-AVI Type 2)",
     "width": 720,
     "height": 480,
     "areaMm": null,
@@ -532,6 +544,7 @@
    },
    {
     "mode": "SD DVCAM 720x576 (PAL) PsF",
+    "container": "AVI (DV-AVI Type 2)",
     "width": 720,
     "height": 576,
     "areaMm": null,

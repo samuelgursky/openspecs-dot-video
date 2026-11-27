@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c5ddd6ae",
+ "release": "2026-11-27-fca9c0d6",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c5ddd6ae",
+ "sourceCommit": "fca9c0d6",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -312,6 +312,7 @@
   "modes": [
    {
     "mode": "Cinema RAW Light [RAW] 4K DCI (Super 35mm)",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -352,6 +353,7 @@
    },
    {
     "mode": "XF-AVC Intra 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -391,6 +393,7 @@
    },
    {
     "mode": "XF-AVC Long GOP 4K DCI",
+    "container": "MXF",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -423,6 +426,7 @@
    },
    {
     "mode": "XF-AVC Intra 4K UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -462,6 +466,7 @@
    },
    {
     "mode": "XF-AVC Long GOP 4K UHD",
+    "container": "MXF",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -494,6 +499,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW] 2K DCI (Super 16mm cropped)",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -534,6 +540,7 @@
    },
    {
     "mode": "XF-AVC Intra 2K DCI",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -566,6 +573,7 @@
    },
    {
     "mode": "XF-AVC Long GOP 2K DCI",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -598,6 +606,7 @@
    },
    {
     "mode": "XF-AVC Proxy 2K DCI (SD card)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -630,6 +639,7 @@
    },
    {
     "mode": "XF-AVC Intra Full HD Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -662,6 +672,7 @@
    },
    {
     "mode": "XF-AVC Long GOP Full HD Progressive",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -694,6 +705,7 @@
    },
    {
     "mode": "XF-AVC Full HD Interlaced",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -722,6 +734,7 @@
    },
    {
     "mode": "XF-AVC Proxy Full HD (SD card)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -754,6 +767,7 @@
    },
    {
     "mode": "XF-AVC HD 720p",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
@@ -782,6 +796,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW HQ] 4K DCI (Super 35mm)",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -822,6 +837,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW ST] 4K DCI (Super 35mm)",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -862,6 +878,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW LT] 4K DCI (Super 35mm)",
+    "container": "CRM",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
@@ -902,6 +919,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW HQ] 2K DCI (Super 16mm cropped)",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -942,6 +960,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW ST] 2K DCI (Super 16mm cropped)",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -982,6 +1001,7 @@
    },
    {
     "mode": "Cinema RAW Light [RAW LT] 2K DCI (Super 16mm cropped)",
+    "container": "CRM",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1022,6 +1042,7 @@
    },
    {
     "mode": "XF-AVC Intra 2K DCI (Super 16mm cropped)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1054,6 +1075,7 @@
    },
    {
     "mode": "XF-AVC Long GOP 2K DCI (Super 16mm cropped)",
+    "container": "MXF",
     "width": 2048,
     "height": 1080,
     "areaMm": null,
@@ -1086,6 +1108,7 @@
    },
    {
     "mode": "XF-AVC Intra Full HD (Super 16mm cropped)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1118,6 +1141,7 @@
    },
    {
     "mode": "XF-AVC Long GOP Full HD (Super 16mm cropped)",
+    "container": "MXF",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -1150,6 +1174,7 @@
    },
    {
     "mode": "XF-AVC Proxy HD 720p (SD card)",
+    "container": "MXF",
     "width": 1280,
     "height": 720,
     "areaMm": null,
