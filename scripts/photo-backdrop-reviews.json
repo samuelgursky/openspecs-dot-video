@@ -1,0 +1,66 @@
+{
+  "panasonic_lumix_bs1h": {
+    "sha256": "8ee0ba8870505c084ccc1e9992c089a8100c0103628ab1a2b86b6c40659caecd",
+    "background": "transparent",
+    "source": "https://panasonic.jp/dc/products/DC-BS1H/spec.html",
+    "src": "https://panasonicjp.scene7.com/is/image/panasonicjp/BS1H_body_front_K?fmt=png-alpha",
+    "credit": "Panasonic",
+    "reason": "Close front view of the camera body on its original transparent surround."
+  },
+  "red_dsmc2_dragon_x": {
+    "sha256": "f86a9fc0381550af6ee5ea4f25e20a5a73ea71a9e70136012cdbe507a659f714",
+    "background": "transparent",
+    "source": "https://docs.reddigitalcinema.com/955-0182_v7.4/V7_4_Rev-B_DSMC2-DRAGON-X_OperationGuide/Content/1_Intro/OverviewHTM.htm",
+    "src": "https://docs.reddigitalcinema.com/955-0182_v7.4/V7_4_Rev-B_DSMC2-DRAGON-X_OperationGuide/Content/Resources/Images/Dragon-X_6K_front_crop_384x448.png",
+    "credit": "RED",
+    "reason": "Close front view of the camera body on its original transparent surround."
+  },
+  "red_dsmc2_helium_8k": {
+    "sha256": "b437be398fea2ebf31ed930c91d3b8ba885c04259d356baaa7698d398624c7b8",
+    "background": "transparent",
+    "source": "https://docs.reddigitalcinema.com/955-0168_v7.4/DSMC2_HELIUM_7_4/en-us/Content/1_Intro/OverviewHTM.htm",
+    "src": "https://docs.reddigitalcinema.com/955-0168_v7.4/DSMC2_HELIUM_7_4/en-us/Content/Resources/Images/DSMC2_HELIUM_front_crop_308x348.png",
+    "credit": "RED",
+    "reason": "Close front view of the camera body on its original transparent surround."
+  },
+  "red_epic_w_helium_8k": {
+    "sha256": "30ea876aecb235aadda2d99e2a51e7866c044be233eb4d31a7b15fd74804faff",
+    "background": "transparent",
+    "source": "https://web.archive.org/web/20180328045735/http://www.red.com/products/epic-w",
+    "src": "https://red-ui.s3.amazonaws.com/media/epicw-8k/epic_w_helium_front.png",
+    "credit": "RED",
+    "reason": "Close front view of the camera body on its original transparent surround."
+  },
+  "red_gemini_5k": {
+    "sha256": "7438a052e6536c1fd447a7bd452db56be76e5194cba3c61586640bb5c2246dc8",
+    "background": "transparent",
+    "source": "https://docs.reddigitalcinema.com/955-0169_v7.4/DSMC2_GEMINI_7_4/en-us/Content/1_Intro/OverviewHTM.htm",
+    "src": "https://docs.reddigitalcinema.com/955-0169_v7.4/DSMC2_GEMINI_7_4/en-us/Content/Resources/Images/DSMC2_GEMINI_front_crop_323x377.png",
+    "credit": "RED",
+    "reason": "Close front view of the camera body on its original transparent surround."
+  },
+  "red_monstro_8k": {
+    "sha256": "564ea17f695a3f0c7b8a089fd8a84a514a6a776f3e94a068743ac9d691ef2a6f",
+    "background": "transparent",
+    "source": "https://docs.reddigitalcinema.com/955-0167_v7.4/DSMC2_MONSTRO_7_4/en-us/Content/1_Intro/OverviewHTM.htm",
+    "src": "https://docs.reddigitalcinema.com/955-0167_v7.4/DSMC2_MONSTRO_7_4/en-us/Content/Resources/Images/DSMC2_MONSTRO_front_crop_349x398.png",
+    "credit": "RED",
+    "reason": "Close front view of the camera body on its original transparent surround."
+  },
+  "sony_fx30": {
+    "sha256": "0f8efd723419cdac319add7e22c38e453254a9467262d83fd49ae50881c56f3b",
+    "background": "white",
+    "source": "https://www.sony.jp/pro-cam/products/ILME-FX30/",
+    "src": "https://www.sony.jp/products/picture/ILME-FX30.jpg",
+    "credit": "Sony",
+    "reason": "Closely framed camera body on its original white studio background."
+  },
+  "z_cam_e2_s6": {
+    "sha256": "e1af1b8f809959e4c0bf7a6e41ce0d0a4afcb18d0fb9d0264f0b8e3a69bc04a5",
+    "background": "white",
+    "source": "https://www.z-cam.com/products/professional-cameras/e2-s6/",
+    "src": "https://www.z-cam.com/wp-content/uploads/2019/08/E2-S6-Front-201988.jpg",
+    "credit": "Z CAM",
+    "reason": "Closely framed camera body on its original white studio background."
+  }
+}
