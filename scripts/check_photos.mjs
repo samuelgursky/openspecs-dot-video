@@ -134,8 +134,7 @@ function inspectWebP(bytes) {
   return frame;
 }
 
-function decode(bytes) {
-  const [width, height] = inspectWebP(bytes);
+function decode(bytes, width, height) {
   const result = spawnSync('dwebp', ['-quiet', '-pam', '-o', '-', '--', '-'], {
     input: bytes,
     maxBuffer: width * height * 4 + 8192,
@@ -155,7 +154,6 @@ function decode(bytes) {
     'Unexpected decoder output',
   );
   const pixels = result.stdout.subarray(end + 7);
-  requireCheck(pixels.length === width * height * depth, 'Incomplete decoded photo');
   return { width, height, depth, pixels };
 }
 
@@ -231,10 +229,21 @@ function pixelEvidence({ width, height, depth, pixels }) {
   };
 }
 
-export function checkPhoto(id, photo, bytes) {
+export function checkPhoto(id, photo, bytes, decodeImage = decode) {
   const hash = createHash('sha256').update(bytes).digest('hex');
   requireCheck(hash === photo.sha256, 'Image bytes differ from the reviewed SHA-256');
-  const e = pixelEvidence(decode(bytes));
+  const [width, height] = inspectWebP(bytes);
+  const decoded = decodeImage(bytes, width, height);
+  requireCheck(
+    decoded?.width === width &&
+      decoded.height === height &&
+      [3, 4].includes(decoded.depth) &&
+      ArrayBuffer.isView(decoded.pixels) &&
+      decoded.pixels.BYTES_PER_ELEMENT === 1 &&
+      decoded.pixels.byteLength === width * height * decoded.depth,
+    'Invalid decoded photo dimensions or byte length',
+  );
+  const e = pixelEvidence(decoded);
   requireCheck(e.subject >= 0.012, 'No substantial visible camera subject');
   if (photo.background === 'transparent') {
     requireCheck(
@@ -276,7 +285,7 @@ async function download(url, limit, expectedType) {
   return Buffer.concat(chunks);
 }
 
-export async function run({ catalog, workspace, site }) {
+export async function run({ catalog, workspace, site, decodeImage }) {
   requireCheck(Boolean(site) !== Boolean(workspace), 'Select one of --site URL or --workspace PATH');
   const data = JSON.parse(
     /^https?:\/\//.test(catalog) ? await download(catalog, 32 * 1024 * 1024) : readFileSync(catalog),
@@ -313,7 +322,7 @@ export async function run({ catalog, workspace, site }) {
       const bytes = site
         ? await download(new URL(p.path, site), maxAssetBytes, 'image/webp')
         : readFileSync(resolve(workspace, 'public', p.path.slice(1)));
-      checkPhoto(id, p, bytes);
+      checkPhoto(id, p, bytes, decodeImage);
     } catch (error) {
       failures.push(`${id}: ${error.message}`);
     }

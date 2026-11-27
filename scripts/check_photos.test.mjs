@@ -158,3 +158,26 @@ test('checks the remote manifest, MIME type and each served image against its di
     rmSync(file, { recursive: true, force: true });
   }
 });
+
+test('expects the same frame geometry, complete byte buffer and visible subject from alternative decoders', () => {
+  const pixels = new Uint8ClampedArray(64 * 64 * 4);
+  const p = photo(whitePhoto, 'white');
+  assert.throws(
+    () => checkPhoto(id, p, whitePhoto, () => ({ width: 12, height: 12, depth: 4, pixels })),
+    /decoded photo/,
+  );
+  assert.throws(
+    () =>
+      checkPhoto(id, p, whitePhoto, () => ({
+        width: 64,
+        height: 64,
+        depth: 4,
+        pixels: pixels.subarray(0, 30),
+      })),
+    /decoded photo/,
+  );
+  assert.throws(
+    () => checkPhoto(id, p, whitePhoto, () => ({ width: 64, height: 64, depth: 4, pixels })),
+    /No substantial visible/,
+  );
+});
