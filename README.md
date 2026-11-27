@@ -29,9 +29,7 @@ If you changed the data, say so: "Camera data adapted from OpenSpecs.Video, CC B
 
 ## Where the figures come from
 
-Only from the manufacturer: operation manuals, firmware release notes, help guides and official spec pages, in that order of trust. Netflix
-approval comes from Netflix's camera list. Retailers, reviews, forums and encyclopedias are never used. Each camera's `sources` lists the
-documents behind it, with the date each was read. A figure no manufacturer document supports is `null`, never estimated.
+Use the manufacturer's operation manual, firmware notes, help guide or specification sheet for technical claims. Netflix approval comes from Netflix's camera list. Each camera lists its source documents. New and changed specifications require evidence for the specific value and recording configuration. The historical field audit flags missing or overly broad citations for review. Where the schema supports a calculated value, the evidence record identifies its inputs and calculation.
 
 This is the camera database of [CineMath](https://www.cinemath.app), the calculator app for filmmakers; the app uses the same figures.
 
@@ -45,8 +43,7 @@ Please don't send pull requests that edit the JSON: the files are generated, and
 
 ## Releases
 
-The data is regenerated from the source records whenever a verified fix lands. Each commit here is one release; `release` in the header
-names it.
+The data is regenerated from the source records whenever a verified fix lands. The `release` header identifies a camera data release. Changes to the QC tooling can keep the same release identifier.
 
 ### Automatic release checks
 
@@ -54,4 +51,4 @@ Every push and pull request checks the dataset against the individual files, the
 
 After a change reaches `main`, the production workflow follows the old Browse links, checks camera IDs and both model choosers, and compares each published camera and its tags to this revision. It also verifies the Ed25519 signature on CineMath’s matching update and checks the size, hash and ID of every signed camera. A two-hour catch-up checks for a new website deployment or a reissued signed version between catalog pushes. Results and downloadable receipts appear in [camera catalog checks](https://github.com/samuelgursky/openspecs-dot-video/actions/workflows/catalog.yml).
 
-CineMath publishes its signed data first. The public catalog selects that release. Supported iOS and Mac clients download compatible camera records through their existing updater. Native updater tests run in CineMath’s private release workflow.
+CineMath publishes its signed data first. The public catalog selects that release. Supported iOS and Mac clients download compatible camera records through their existing updater. An independent checker installs pending releases using the production iOS and Mac updaters, then checks the installed files and a repeat sync.
