@@ -65,3 +65,28 @@ The GH6 and GH7 also withdraw physical pixel pitch and native photosite dimensio
 | Sony FX3 | 4 | 0 | 0 | 0 |
 | Sony FX6 (ILME-FX6V) | 1 | 0 | 0 | 3 |
 | Sony FX9 | 1 | 0 | 0 | 0 |
+
+## Manufacturer locations for public catalog values
+
+These rows link reviewed values in the compact catalog to a manufacturer table, manual page or named section.
+
+| Camera | Parameter | Catalog value | Manufacturer location |
+| --- | --- | --- | --- |
+| Canon EOS C300 | Effective photosite height (px) | 2160 | [PDF p. 10, EOS C300 Specifications, Imaging Sensor table, Effective Pixels / Total Pixels / Sensor Size rows](<https://downloads.canon.com/cinemaeos/eos-c300-brochure-011113.pdf>) · [PDF p. 3, §2 The Photosite Sampling Lattice, Figure 2](<https://downloads.canon.com/CDLC/EOS_C300_RGB_Resolution_Considerations_in_New_CMOS_Sensor_12-19-2011.pdf>) |
+| Canon EOS C300 | Effective photosite width (px) | 3840 | [PDF p. 10, EOS C300 Specifications, Imaging Sensor table, Effective Pixels / Total Pixels / Sensor Size rows](<https://downloads.canon.com/cinemaeos/eos-c300-brochure-011113.pdf>) · [PDF p. 3, §2 The Photosite Sampling Lattice, Figure 2](<https://downloads.canon.com/CDLC/EOS_C300_RGB_Resolution_Considerations_in_New_CMOS_Sensor_12-19-2011.pdf>) |
+| Canon EOS C300 | Photosite pitch (µm) | 6.4 | [PDF p. 10, EOS C300 Specifications, Imaging Sensor table, Effective Pixels / Total Pixels / Sensor Size rows](<https://downloads.canon.com/cinemaeos/eos-c300-brochure-011113.pdf>) · [PDF p. 2, Technology, Canon Super 35mm CMOS Sensor](<https://downloads.canon.com/nw/brochures/pdf/camera/brochures/canon-cinemaeos-c300c300pl-product-page.pdf>) |
+| Panasonic LUMIX DC-GH5 | Hybrid Log Gamma transfer curve | HLG | [Photo Style / Hybrid Log Gamma](<https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-dc-gh5/>) |
+| Panasonic LUMIX DC-GH5 | Log curve | V-Log L | [Photo Style / V-Log L, upgrade key footnote](<https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-dc-gh5/>) |
+| Panasonic LUMIX DC-GH5 | Sensor diagonal (mm, calculated from the published width and height) | 21.64 | [Image Sensor / Image Sensor Size, 4:3](<https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-dc-gh5/>) |
+| Panasonic LUMIX DC-GH5M2 | Gamut | V-Gamut | [p. 397, Recording Log Video / V-Log L curve characteristics](<https://eww.pavc.panasonic.co.jp/dscoi/DC-GH5M2/pdf/DC-GH5M2_DVQP2461_full_eng.pdf>) · [Pre-installed V-Log L / V-Log L View Assist, V-Gamut characteristics](<https://www.panasonic.com/au/consumer/lumix-cameras-video-cameras/lumix-g-cameras-learn/article/gh5m2-video-recording-features.html>) |
+| Panasonic LUMIX DC-GH5M2 | Hybrid Log Gamma transfer curve | HLG | [Photo Style / Hybrid Log Gamma](<https://help.na.panasonic.com/answers/features-and-specifications-lumix-s-series-model-dc-gh5m2/>) |
+| Panasonic LUMIX DC-GH5S | Genlock | No | [DC-GH5S column, IN/OUT, Genlock IN (shared dash across four GH cameras)](<https://help.na.panasonic.com/answers/model-comparison-dc-gh5m2-dc-gh5-dc-gh5s-dc-gh6-dc-bgh1/>) · [pp. 60–61, Synchronizing the time code with an external device](<https://help.na.panasonic.com/wp-content/uploads/2023/02/DCGH5S_DVQX1356ZA_ENG.pdf>) |
+| Panasonic LUMIX DC-GH5S | Hybrid Log Gamma transfer curve | HLG | [pp. 189–190, (Hybrid Log Gamma), HDR motion picture recording](<https://eww.pavc.panasonic.co.jp/dscoi/DC-GH5S/E_/DC-GH5S_DVQP1442ZE_full_eng.pdf>) |
+| Panasonic LUMIX DC-GH5S | Log curve | V-Log L | [Launch announcement, V-LogL paragraph on recording and 12-stop dynamic range](<https://na.panasonic.ca/news/panasonic-canada-announces-new-lumix-dc-gh5s>) |
+| Panasonic LUMIX DC-GH5S | Sensor diagonal (mm, calculated from the published width and height) | 21.64 | [TYPE, Image sensor size, 4:3 aspect ratio](<https://www.panasonic.com/nz/support/product-archives/product-archives-consumer/cameras-camcorders/lumix-g-mirrorless-dslm-cameras/dc-gh5s.html>) |
+| Panasonic LUMIX DC-GH5S | Sensor format | Micro Four Thirds / Four Thirds-type | [仕様・スペック, レンズマウント and 撮像素子 rows](<https://panasonic.jp/dc/products/DC-GH5S/spec.html>) |
+| Panasonic LUMIX DC-GH5S | Sensor height (mm) | 13 | [TYPE, Image sensor size, 4:3 aspect ratio](<https://www.panasonic.com/nz/support/product-archives/product-archives-consumer/cameras-camcorders/lumix-g-mirrorless-dslm-cameras/dc-gh5s.html>) |
+| Panasonic LUMIX DC-GH5S | Timecode in | Yes | [DC-GH5S Specifications, TC IN/OUT, supplied BNC/flash socket connection](<https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-dc-gh5s/>) |
+| Panasonic LUMIX DC-GH5S | Timecode out | Yes | [DC-GH5S Specifications, TC IN/OUT, supplied BNC/flash socket connection](<https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-dc-gh5s/>) |
+| Panasonic LUMIX DC-GH5S | V-Log L transfer curve | V-Log L | [Launch announcement, V-LogL paragraph on recording and 12-stop dynamic range](<https://na.panasonic.ca/news/panasonic-canada-announces-new-lumix-dc-gh5s>) |
+| Panasonic LUMIX DC-GH6 | Sensor height (mm) | 13 | [Image Sensor, Type row, sensor dimensions](<https://help.na.panasonic.com/answers/specifications-sheet-for-lumix-g-series-dc-gh6>) |
