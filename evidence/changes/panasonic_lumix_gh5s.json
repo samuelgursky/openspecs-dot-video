@@ -1,0 +1,11 @@
+[
+  {
+    "source": "https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-dc-gh5s/",
+    "locator": "Image sensor and Picture size (Still Pictures), 4:3 [L]",
+    "basis": "withdrawn",
+    "statement": "The specification distinguishes sensor pixel counts from still output dimensions. It does not establish a physical photosite pitch.",
+    "fields": {
+      "/sensor/pixelPitchUm": null
+    }
+  }
+]

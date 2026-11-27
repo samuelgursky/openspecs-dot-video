@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c837276c",
+ "release": "2026-11-27-fcb41a1e",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c837276c",
+ "sourceCommit": "fcb41a1e",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,11 +22,8 @@
    "widthMm": 17.3,
    "heightMm": 13,
    "diagonalMm": 21.64,
-   "photosites": [
-    5776,
-    4336
-   ],
-   "pixelPitchUm": 2.99,
+   "photosites": null,
+   "pixelPitchUm": null,
    "readout": "Rolling Shutter"
   },
   "colorScience": {

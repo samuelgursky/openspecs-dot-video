@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c837276c",
+ "release": "2026-11-27-fcb41a1e",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c837276c",
+ "sourceCommit": "fcb41a1e",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -201,6 +201,12 @@
     "publisher": "Blackmagic Design",
     "url": "https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/techspecs/physical-specifications/blackmagic-pocket-cinema-camera-4k-imperial-xl.jpg",
     "accessed": "2026-04-30"
+   },
+   {
+    "title": "Blackmagic RAW technology overview",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicraw",
+    "accessed": "2026-11-27"
    },
    {
     "title": "Cameras & Image Capture: Requirements and Best Practices",

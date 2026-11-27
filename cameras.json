@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-c837276c",
+ "release": "2026-11-27-fcb41a1e",
  "exportedAt": "2026-11-27",
- "sourceCommit": "c837276c",
+ "sourceCommit": "fcb41a1e",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27637,6 +27637,12 @@
      "publisher": "Blackmagic Design",
      "url": "https://images.blackmagicdesign.com/images/products/blackmagicpocketcinemacamera/techspecs/physical-specifications/blackmagic-pocket-cinema-camera-4k-imperial-xl.jpg",
      "accessed": "2026-04-30"
+    },
+    {
+     "title": "Blackmagic RAW technology overview",
+     "publisher": "Blackmagic Design",
+     "url": "https://www.blackmagicdesign.com/products/blackmagicraw",
+     "accessed": "2026-11-27"
     },
     {
      "title": "Cameras & Image Capture: Requirements and Best Practices",
@@ -163744,7 +163750,7 @@
    },
    "colorScience": {
     "logCurve": "V-Log L",
-    "gamut": "V-Gamut",
+    "gamut": null,
     "nativeColorSpace": null,
     "pipeline": null,
     "encodings": [
@@ -163785,7 +163791,7 @@
       "label": "V-Log L",
       "kind": "log",
       "gamma": "V-Log L",
-      "gamut": "V-Gamut",
+      "gamut": null,
       "firmware": null
      },
      {
@@ -163912,6 +163918,12 @@
      "publisher": "Panasonic",
      "url": "https://help.na.panasonic.com/camera-camcorder/lumix-g-series/dc-gh5/",
      "accessed": "2026-09-09"
+    },
+    {
+     "title": "Panasonic DC-GH5 DMW-SFU1GU activation instructions",
+     "publisher": "Panasonic",
+     "url": "https://help.na.panasonic.com/answers/how-to-activate-v-log-l-dmw-sfu1gu-dc-gh5/",
+     "accessed": "2026-11-27"
     },
     {
      "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
@@ -169119,7 +169131,7 @@
     "heightMm": 13,
     "diagonalMm": 21.64,
     "photosites": null,
-    "pixelPitchUm": 4.7,
+    "pixelPitchUm": null,
     "readout": "Rolling Shutter"
    },
    "colorScience": {
@@ -174100,11 +174112,8 @@
     "widthMm": 17.3,
     "heightMm": 13,
     "diagonalMm": 21.64,
-    "photosites": [
-     5776,
-     4336
-    ],
-    "pixelPitchUm": 2.99,
+    "photosites": null,
+    "pixelPitchUm": null,
     "readout": "Rolling Shutter"
    },
    "colorScience": {
@@ -178718,11 +178727,8 @@
     "widthMm": 17.3,
     "heightMm": 13,
     "diagonalMm": 21.64,
-    "photosites": [
-     5776,
-     4336
-    ],
-    "pixelPitchUm": 2.99,
+    "photosites": null,
+    "pixelPitchUm": null,
     "readout": "Rolling Shutter"
    },
    "colorScience": {

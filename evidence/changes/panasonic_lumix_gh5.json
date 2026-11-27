@@ -1,0 +1,12 @@
+[
+  {
+    "source": "https://help.na.panasonic.com/answers/how-to-activate-v-log-l-dmw-sfu1gu-dc-gh5/",
+    "locator": "DC-GH5 activation guide, DMW-SFU1GU description and transfer-curve / LUT guidance",
+    "basis": "withdrawn",
+    "statement": "The manufacturer documents the V-Log L transfer curve. The reviewed model-specific sources do not establish the encoding primaries.",
+    "fields": {
+      "/colorScience/gamut": null,
+      "/colorScience/encodings/4/gamut": null
+    }
+  }
+]

@@ -45,6 +45,8 @@ Please don't send pull requests that edit the JSON: the files are generated, and
 
 The data is regenerated from the source records whenever a verified fix lands. The `release` header identifies a camera data release. Changes to the QC tooling can keep the same release identifier.
 
+The [November 27 field review](evidence/field-review-2026-11-27.md) records the results for 548 previously flagged citations and identifies outstanding questions.
+
 ### Automatic release checks
 
 Every push and pull request checks the dataset against the individual files, the manufacturer evidence, the glossary, and the current studio photo inventory. Changed technical values need a model-specific manufacturer document and a scoped review of the new value. A new recording-mode field needs a glossary definition. New untagged manufacturer wording appears in the check summary for review. The source-evidence artifact identifies the affected cameras and fields. Photo checks decode each WebP, verify the credited image digest, and test for an exterior white or transparent background. Prepare credited photos on the website before a catalog adds a model.

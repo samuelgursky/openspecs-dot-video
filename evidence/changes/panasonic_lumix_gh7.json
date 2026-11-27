@@ -1,0 +1,12 @@
+[
+  {
+    "source": "https://help.na.panasonic.com/answers/features-and-specifications-lumix-g-series-model-dc-gh7/",
+    "locator": "Image sensor / effective pixels and Recording pixels (still image), 4:3 [L] 5776 × 4336",
+    "basis": "withdrawn",
+    "statement": "The listed 5776 × 4336 size describes the large still image. The manufacturer distinguishes this output from sensor pixel counts. Native photosite axes and physical pitch remain unverified.",
+    "fields": {
+      "/sensor/photosites": null,
+      "/sensor/pixelPitchUm": null
+    }
+  }
+]

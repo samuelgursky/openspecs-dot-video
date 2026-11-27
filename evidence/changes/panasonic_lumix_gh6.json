@@ -1,0 +1,12 @@
+[
+  {
+    "source": "https://panasonic.jp/dc/products/DC-GH6/spec.html",
+    "locator": "撮像素子 (sensor) and 記録画素数（静止画） (still-image recording pixels), 4:3 [L] 5776 × 4336",
+    "basis": "withdrawn",
+    "statement": "The listed 5776 × 4336 size describes the large still image. The manufacturer distinguishes this output from sensor pixel counts. Native photosite axes and physical pitch remain unverified.",
+    "fields": {
+      "/sensor/photosites": null,
+      "/sensor/pixelPitchUm": null
+    }
+  }
+]
