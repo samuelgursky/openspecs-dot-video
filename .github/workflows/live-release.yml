@@ -1,0 +1,45 @@
+name: Verify live camera release
+on:
+  workflow_call:
+    inputs:
+      catalog_ref:
+        description: Published OpenSpecs revision whose bytes should be live
+        type: string
+        required: true
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: samuelgursky/openspecs-dot-video
+          ref: ${{ inputs.catalog_ref || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Install WebP decoder and signature verifier
+        run: sudo apt-get update -qq && sudo apt-get install -y webp python3-cryptography
+      - name: Verify Browse, glossary and signed CineMath sync
+        run: /usr/bin/python3 scripts/check_live_release.py --report live-release.json
+      - name: Verify every published product photo
+        if: ${{ !cancelled() }}
+        run: node scripts/check_photos.mjs --catalog cameras.json --site https://www.openspecs.video
+      - name: Record the checked release
+        if: ${{ !cancelled() && hashFiles('live-release.json') != '' }}
+        run: |
+          echo '### Live camera release' >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat live-release.json >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() && hashFiles('live-release.json') != '' }}
+        with:
+          name: live-camera-release
+          path: live-release.json
