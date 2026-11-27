@@ -122,7 +122,8 @@
       "label": "Recording codec",
       "fields": [
         "modes[].codec",
-        "modes[].compression"
+        "modes[].compression",
+        "modes[].codecProfilesByFps"
       ],
       "definition": "Codec family and, when documented, its compression profile. The manufacturer’s profile names stay with the mode."
     },

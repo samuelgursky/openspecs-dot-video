@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-fca9c0d6",
+ "release": "2026-11-27-c837276c",
  "exportedAt": "2026-11-27",
- "sourceCommit": "fca9c0d6",
+ "sourceCommit": "c837276c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -2654,6 +2654,12 @@
      "publisher": "ARRI",
      "url": "https://www.arri.com/resource/blob/410964/8c471b4b4f621ff613980da56873e859/alexa-35-sup-6-2-0-user-manual-en-data.pdf",
      "accessed": "2026-11-27"
+    },
+    {
+     "title": "ARRI Formats and Resolutions Overview v6.3, p. 2, ALEXA 35 Live drive limits",
+     "publisher": "ARRI",
+     "url": "https://www.arri.com/resource/blob/405022/a7f09a1b2b341f7231be2503b9660c84/2026-07-arri-formatsandresolutionsoverview-v6-3-data.pdf#page=2",
+     "accessed": "2026-11-27"
     }
    ],
    "modes": [
@@ -3237,16 +3243,7 @@
      "maxFps": 120,
      "slowQuick": false,
      "sqMaxFps": null,
-     "fpsByMedia": [
-      {
-       "media": "Codex Compact Drive 1TB",
-       "max": 100
-      },
-      {
-       "media": "Codex Compact Drive 2TB",
-       "max": 120
-      }
-     ],
+     "fpsByMedia": null,
      "overdriveFpsByMedia": null,
      "mbps": [
       1581.57,
