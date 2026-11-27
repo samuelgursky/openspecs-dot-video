@@ -1,0 +1,584 @@
+{
+ "name": "OpenSpecs.Video camera dataset",
+ "format": 1,
+ "release": "2026-11-27-c5ddd6ae",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "c5ddd6ae",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "canon_eos_r6_mark_ii",
+  "manufacturer": "Canon",
+  "model": "EOS R6 Mark II",
+  "name": "Canon EOS R6 Mark II",
+  "type": "mirrorless",
+  "releaseYear": 2022,
+  "status": null,
+  "sensor": {
+   "format": "Full Frame",
+   "widthMm": 36,
+   "heightMm": 24,
+   "diagonalMm": null,
+   "photosites": null,
+   "pixelPitchUm": null,
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "sdr",
+     "label": "BT.709",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "clog3",
+     "label": "Canon Log 3",
+     "kind": "log",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hdr_pq",
+     "label": "HDR PQ",
+     "kind": "hdr_pq",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264 / MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "BT.709"
+     ],
+     "restrictions": null
+    },
+    {
+     "codec": "H.265 / HEVC",
+     "raw": false,
+     "options": [
+      "Canon Log 3",
+      "HDR PQ"
+     ],
+     "restrictions": null
+    }
+   ],
+   "luts": null
+  },
+  "slowAndQuick": null,
+  "maxFps": 179.82,
+  "netflixApproved": null,
+  "lastVerified": "2026-11-27",
+  "sources": [
+   {
+    "title": "Manufacturer model identity and release",
+    "publisher": "Canon",
+    "url": "https://global.canon/en/c-museum/product/dslr905.html",
+    "accessed": null
+   },
+   {
+    "title": "Canon advanced user guide — specifications",
+    "publisher": "Canon",
+    "url": "https://cam.start.canon/en/C012/manual/html/UG-10_Reference_0100.html",
+    "accessed": null
+   },
+   {
+    "title": "Canon advanced user guide — movie recording size and duration",
+    "publisher": "Canon",
+    "url": "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-2_0040.html",
+    "accessed": null
+   },
+   {
+    "title": "Canon advanced user guide — high frame rate",
+    "publisher": "Canon",
+    "url": "https://cam.start.canon/en/C012/manual/html/UG-04_Shooting-2_0050.html",
+    "accessed": null
+   },
+   {
+    "title": "Canon technical specifications — movie file format and color",
+    "publisher": "Canon",
+    "url": "https://downloads.canon.com/nw/camera/products/eos/r6-markii/R6-MarkII-SpecSheet.pdf",
+    "accessed": null
+   },
+   {
+    "title": "Manufacturer firmware release",
+    "publisher": "Canon",
+    "url": "https://www.canon.com.au/support/support-news/firmware-updates/eos-r6-mark-ii-firmware-version-1-7-0",
+    "accessed": null
+   }
+  ],
+  "modes": [
+   {
+    "mode": null,
+    "recordingLabel": "4K UHD IPB (Standard), 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / MPEG-4 AVC",
+    "bitDepth": 8,
+    "captureCondition": "Canon Log and HDR PQ off. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     120,
+     230
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 120,
+     "50": 230,
+     "23.976": 120,
+     "29.97": 120,
+     "59.94": 230
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "4K UHD IPB (Light), 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / MPEG-4 AVC",
+    "bitDepth": 8,
+    "captureCondition": "Canon Log and HDR PQ off. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     120
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 60,
+     "50": 120,
+     "23.976": 60,
+     "29.97": 60,
+     "59.94": 120
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD IPB (Standard), 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / MPEG-4 AVC",
+    "bitDepth": 8,
+    "captureCondition": "Canon Log and HDR PQ off. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     60
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 30,
+     "50": 60,
+     "23.976": 30,
+     "29.97": 30,
+     "59.94": 60
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD IPB (Light), 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / MPEG-4 AVC",
+    "bitDepth": 8,
+    "captureCondition": "Canon Log and HDR PQ off. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     12,
+     35
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 12,
+     "50": 35,
+     "23.976": 12,
+     "29.97": 12,
+     "59.94": 35
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD High Frame Rate IPB (Standard), 8-bit",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / MPEG-4 AVC",
+    "bitDepth": 8,
+    "captureCondition": "Canon Log and HDR PQ off. Silent slow motion. Capture at 119.88/100 fps for up to 90 min, or 179.82/150 fps for up to 60 min. Files play at 29.97/25 fps.",
+    "chroma": "4:2:0",
+    "maxFps": 179.82,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     120,
+     180
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "100": 120,
+     "150": 180,
+     "119.88": 120,
+     "179.82": 180
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD High Frame Rate IPB (Light), 8-bit",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264 / MPEG-4 AVC",
+    "bitDepth": 8,
+    "captureCondition": "Canon Log and HDR PQ off. Silent slow motion. Capture at 119.88/100 fps for up to 90 min, or 179.82/150 fps for up to 60 min. Files play at 29.97/25 fps.",
+    "chroma": "4:2:0",
+    "maxFps": 179.82,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     70,
+     105
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "100": 70,
+     "150": 105,
+     "119.88": 70,
+     "179.82": 105
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "4K UHD IPB (Standard), 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / HEVC",
+    "bitDepth": 10,
+    "captureCondition": "Canon Log 3 or HDR PQ enabled. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     170,
+     340
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 170,
+     "50": 340,
+     "23.976": 170,
+     "29.97": 170,
+     "59.94": 340
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "4K UHD IPB (Light), 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / HEVC",
+    "bitDepth": 10,
+    "captureCondition": "Canon Log 3 or HDR PQ enabled. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     85,
+     170
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 85,
+     "50": 170,
+     "23.976": 85,
+     "29.97": 85,
+     "59.94": 170
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD IPB (Standard), 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / HEVC",
+    "bitDepth": 10,
+    "captureCondition": "Canon Log 3 or HDR PQ enabled. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     45,
+     90
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 45,
+     "50": 90,
+     "23.976": 45,
+     "29.97": 45,
+     "59.94": 90
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD IPB (Light), 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / HEVC",
+    "bitDepth": 10,
+    "captureCondition": "Canon Log 3 or HDR PQ enabled. Canon groups the full and cropped frame settings in this bitrate table. Maximum single clip is 6 hours, subject to temperature, media and power.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     28,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 28,
+     "50": 50,
+     "23.976": 28,
+     "29.97": 28,
+     "59.94": 50
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD High Frame Rate IPB (Standard), 10-bit",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / HEVC",
+    "bitDepth": 10,
+    "captureCondition": "Canon Log 3 or HDR PQ enabled. Silent slow motion. Capture at 119.88/100 fps for up to 90 min, or 179.82/150 fps for up to 60 min. Files play at 29.97/25 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 179.82,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     180,
+     270
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "100": 180,
+     "150": 270,
+     "119.88": 180,
+     "179.82": 270
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "Full HD High Frame Rate IPB (Light), 10-bit",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265 / HEVC",
+    "bitDepth": 10,
+    "captureCondition": "Canon Log 3 or HDR PQ enabled. Silent slow motion. Capture at 119.88/100 fps for up to 90 min, or 179.82/150 fps for up to 60 min. Files play at 29.97/25 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 179.82,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "100": 100,
+     "150": 150,
+     "119.88": 100,
+     "179.82": 150
+    }
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/canon_eos_r6_mark_ii",
+  "timecode": null
+ }
+}

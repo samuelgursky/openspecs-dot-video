@@ -1,0 +1,670 @@
+{
+ "name": "OpenSpecs.Video camera dataset",
+ "format": 1,
+ "release": "2026-11-27-c5ddd6ae",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "c5ddd6ae",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_zv_e10_ii",
+  "manufacturer": "Sony",
+  "model": "ZV-E10 II",
+  "name": "Sony ZV-E10 II",
+  "type": "mirrorless",
+  "releaseYear": 2024,
+  "status": null,
+  "sensor": {
+   "format": "APS-C",
+   "widthMm": 23.3,
+   "heightMm": 15.5,
+   "diagonalMm": null,
+   "photosites": null,
+   "pixelPitchUm": null,
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog3",
+     "label": "S-Log3",
+     "kind": "log",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC HS (H.265)",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    },
+    {
+     "codec": "XAVC S (H.264)",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    },
+    {
+     "codec": "XAVC S-I (H.264)",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    }
+   ],
+   "luts": null
+  },
+  "slowAndQuick": null,
+  "maxFps": 240,
+  "netflixApproved": null,
+  "lastVerified": "2026-11-27",
+  "sources": [
+   {
+    "title": "Manufacturer model identity and release",
+    "publisher": "Sony",
+    "url": "https://www.sony.eu/presscentre/sony-introduces-the-next-generation-zv-e10-ii-and-e-pz-16-50mm-f35-56-oss-ii-camera-kit-for-content-creators",
+    "accessed": null
+   },
+   {
+    "title": "Sony specifications",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-zv-e-series/zv-e10m2/specifications",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — Movie Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2430/v1/en/contents/0412B_movie_setting.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony 4K 120p upgrade license — Movie Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/di/4k120p_2430/v1/en/contents/0412B_movie_setting_4K120p.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony 4K 120p upgrade license — S&Q Settings",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/di/4k120p_2430/v1/en/contents/0412L_s_q_settings_4K120p.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — memory cards",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2430/v1/en/contents/0002H_usable_memory_card.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — Picture Profile",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2430/v1/en/contents/0412D_picture_profile.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — continuous movie recording time",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2430/v1/en/contents/1003C_recordable_time_movie.html",
+    "accessed": null
+   },
+   {
+    "title": "Manufacturer firmware release",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/product/zv-e10m2/downloads",
+    "accessed": null
+   }
+  ],
+  "modes": [
+   {
+    "mode": null,
+    "recordingLabel": "XAVC HS 4K 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "captureCondition": "NTSC: 23.976p, 59.94p. PAL: 50p.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "50": [
+      200,
+      100
+     ],
+     "23.976": [
+      100,
+      50
+     ],
+     "59.94": [
+      200,
+      100
+     ]
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC HS 4K 4:2:0 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "captureCondition": "NTSC: 23.976p, 59.94p. PAL: 50p.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     30,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "50": [
+      150,
+      75,
+      45
+     ],
+     "23.976": [
+      100,
+      50,
+      30
+     ],
+     "59.94": [
+      150,
+      75,
+      45
+     ]
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S 4K 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "captureCondition": "NTSC: 23.976p, 29.97p, 59.94p. PAL: 25p, 50p.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 140,
+     "50": 200,
+     "23.976": 100,
+     "29.97": 140,
+     "59.94": 200
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S 4K 4:2:0 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "captureCondition": "NTSC: 23.976p, 29.97p, 59.94p. PAL: 25p, 50p.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     150
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": [
+      100,
+      60
+     ],
+     "50": 150,
+     "23.976": [
+      100,
+      60
+     ],
+     "29.97": [
+      100,
+      60
+     ],
+     "59.94": 150
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S HD 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "captureCondition": "NTSC: 23.976p, 29.97p, 59.94p. PAL: 25p, 50p.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S HD 4:2:0 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "captureCondition": "NTSC: 23.976p, 29.97p, 59.94p, 119.88p. PAL: 25p, 50p, 100p.",
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     16,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "25": [
+      50,
+      16
+     ],
+     "50": [
+      50,
+      25
+     ],
+     "100": [
+      100,
+      60
+     ],
+     "23.976": 50,
+     "29.97": [
+      50,
+      16
+     ],
+     "59.94": [
+      50,
+      25
+     ],
+     "119.88": [
+      100,
+      60
+     ]
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S-I 4K 4:2:2 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "captureCondition": "NTSC: 23.976p, 29.97p, 59.94p. PAL: 25p, 50p.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     240,
+     600
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 250,
+     "50": 500,
+     "23.976": 240,
+     "29.97": 300,
+     "59.94": 600
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S-I HD 4:2:2 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S-I (H.264)",
+    "bitDepth": 10,
+    "captureCondition": "NTSC: 23.976p, 29.97p, 59.94p. PAL: 25p, 50p.",
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     89,
+     222
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": {
+     "25": 93,
+     "50": 185,
+     "23.976": 89,
+     "29.97": 111,
+     "59.94": 222
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC HS 4K 4:2:2 10-bit (4K 120p upgrade)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "captureCondition": "Requires the model-specific 4K 120p upgrade license. Normal movie recording at 119.88p in NTSC or 100p in PAL.",
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     280,
+     280
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Sony 4K 120p Upgrade License for ZV-E10M2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "100": 280,
+     "119.88": 280
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC HS 4K 4:2:0 10-bit (4K 120p upgrade)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC HS (H.265)",
+    "bitDepth": 10,
+    "captureCondition": "Requires the model-specific 4K 120p upgrade license. Normal movie recording at 119.88p in NTSC or 100p in PAL.",
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Sony 4K 120p Upgrade License for ZV-E10M2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "100": 200,
+     "119.88": 200
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S 4K 4:2:2 10-bit (4K 120p upgrade)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 10,
+    "captureCondition": "Requires the model-specific 4K 120p upgrade license. Normal movie recording at 119.88p in NTSC or 100p in PAL.",
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     280,
+     280
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Sony 4K 120p Upgrade License for ZV-E10M2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "100": 280,
+     "119.88": 280
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S 4K 4:2:0 8-bit (4K 120p upgrade)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": 8,
+    "captureCondition": "Requires the model-specific 4K 120p upgrade license. Normal movie recording at 119.88p in NTSC or 100p in PAL.",
+    "chroma": "4:2:0",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Sony 4K 120p Upgrade License for ZV-E10M2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "100": 200,
+     "119.88": 200
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S HD S&Q 240/200 fps (upgrade)",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Requires the model-specific 4K 120p upgrade license. Silent S&Q captures 240 fps in NTSC or 200 fps in PAL and conforms the file to the selected playback rate.",
+    "chroma": null,
+    "maxFps": 240,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "Sony 4K 120p Upgrade License for ZV-E10M2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_zv_e10_ii",
+  "timecode": null
+ }
+}

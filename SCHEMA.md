@@ -2,7 +2,9 @@
 
 Format 1. Units are in the field names or listed here. `null` always means "the manufacturer doesn't publish it" or "not recorded", never zero.
 
-## Header (every file)
+The [parameter glossary](parameters.json) assigns stable identifiers to catalog fields and manufacturer-specific features. Paths are relative to a camera. `[]` identifies an array element. A tag describes the field or mode where it occurs. Keep any media, firmware, licence and capture conditions with that value. Missing values carry no capability claim.
+
+## Header (every camera file)
 
 | Field | Type | Meaning |
 |---|---|---|
@@ -90,3 +92,5 @@ Each row describes an acquisition or camera-output option. Its codec, recorded d
 | `licensed` | boolean | The mode needs a licence or upgrade at its base rates. |
 | `licenses` | string[] \| null | The licences it always needs. |
 | `highSpeedLicenseAboveFps` | number \| null | Rates above this need a high-speed licence (ARRI); null when none applies. |
+
+A mode may carry `recordingLabel` when the documented recording configuration has a name and its sensor readout name is unknown. `offSpeed: true` identifies retimed capture. Its selectable playback timebases come from separately documented project rates. Licensed configurations include their licence and operating conditions.

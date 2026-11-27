@@ -1,0 +1,489 @@
+{
+ "name": "OpenSpecs.Video camera dataset",
+ "format": 1,
+ "release": "2026-11-27-c5ddd6ae",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "c5ddd6ae",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "sony_zv_1",
+  "manufacturer": "Sony",
+  "model": "ZV-1",
+  "name": "Sony ZV-1",
+  "type": "compact",
+  "releaseYear": 2020,
+  "status": null,
+  "sensor": {
+   "format": "1.0-type",
+   "widthMm": 13.2,
+   "heightMm": 8.8,
+   "diagonalMm": null,
+   "photosites": null,
+   "pixelPitchUm": null,
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog2",
+     "label": "S-Log2",
+     "kind": "log",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog3",
+     "label": "S-Log3",
+     "kind": "log",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC S (H.264)",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    },
+    {
+     "codec": "AVCHD (H.264)",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    }
+   ],
+   "luts": null
+  },
+  "slowAndQuick": null,
+  "maxFps": 1000,
+  "netflixApproved": null,
+  "lastVerified": "2026-11-27",
+  "sources": [
+   {
+    "title": "Manufacturer model identity and release",
+    "publisher": "Sony",
+    "url": "https://sony.mediaroom.com/2020-05-26-Sony-Electronics-Introduces-the-Digital-Camera-ZV-1-A-Newly-Designed-Camera-for-Video-Content-Creators",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — specifications",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/dc/1910/v1/en/contents/TP0002928649.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony ZV-1 product specifications",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/compact-cameras-dsc-zv-series/zv-1/specifications",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — Record Setting (movie)",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/dc/1910/v1/en/contents/TP0002870010.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — high frame rate capture and sensor readout",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/dc/1910/v1/en/contents/TP0002867845.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — recordable movie times",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/dc/1910/v1/en/contents/TP0002870058.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — Picture Profile",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/dc/1910/v1/en/contents/TP0002878810.html",
+    "accessed": null
+   },
+   {
+    "title": "Sony Help Guide — NTSC timecode and frame frequency",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/dc/1910/v1/en/contents/TP0002878815.html",
+    "accessed": null
+   },
+   {
+    "title": "Manufacturer firmware release",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/product/zv-1/downloads",
+    "accessed": null
+   }
+  ],
+  "modes": [
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S 4K",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Frame rates depend on the NTSC/PAL selector. 24p is NTSC only. Continuous 4K capture normally runs about five minutes at the default temperature setting.",
+    "chroma": null,
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "25": [
+      100,
+      60
+     ],
+     "23.976": [
+      100,
+      60
+     ],
+     "29.97": [
+      100,
+      60
+     ]
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "XAVC S HD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Frame rates depend on the NTSC/PAL selector. 24p is NTSC only. At 120p/100p, continuous capture normally runs about five minutes at the default temperature setting.",
+    "chroma": null,
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     16,
+     100
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "25": [
+      50,
+      16
+     ],
+     "50": [
+      50,
+      25
+     ],
+     "100": [
+      100,
+      60
+     ],
+     "23.976": 50,
+     "29.97": [
+      50,
+      16
+     ],
+     "59.94": [
+      50,
+      25
+     ],
+     "119.88": [
+      100,
+      60
+     ]
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "AVCHD 1080 60i/50i",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "AVCHD (H.264)",
+    "bitDepth": null,
+    "captureCondition": "NTSC 60i or PAL 50i. The frame-rate list counts complete interlaced frames.",
+    "chroma": null,
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     17,
+     24
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "25": [
+      24,
+      17
+     ],
+     "29.97": [
+      24,
+      17
+     ]
+    }
+   },
+   {
+    "mode": null,
+    "recordingLabel": "HFR Quality Priority 240/250 fps",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Sensor readout is 1824 × 1026 pixels. Approximate capture duration is 2 seconds. Sony specifies 50 Mbps for the conformed Full HD file. NTSC offers 24p, 30p or 60p playback and PAL offers 25p or 50p. HFR is silent.",
+    "chroma": null,
+    "maxFps": 250,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": null,
+    "recordingLabel": "HFR Quality Priority 480/500 fps",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Sensor readout is 1824 × 616 pixels. Approximate capture duration is 1 seconds. Sony specifies 50 Mbps for the conformed Full HD file. NTSC offers 24p, 30p or 60p playback and PAL offers 25p or 50p. HFR is silent.",
+    "chroma": null,
+    "maxFps": 500,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": null,
+    "recordingLabel": "HFR Quality Priority 960/1000 fps",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Sensor readout is 1244 × 420 pixels. Approximate capture duration is 1 seconds. Sony specifies 50 Mbps for the conformed Full HD file. NTSC offers 24p, 30p or 60p playback and PAL offers 25p or 50p. HFR is silent.",
+    "chroma": null,
+    "maxFps": 1000,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": null,
+    "recordingLabel": "HFR Shoot Time Priority 240/250 fps",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Sensor readout is 1824 × 616 pixels. Approximate capture duration is 3 seconds. Sony specifies 50 Mbps for the conformed Full HD file. NTSC offers 24p, 30p or 60p playback and PAL offers 25p or 50p. HFR is silent.",
+    "chroma": null,
+    "maxFps": 250,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": null,
+    "recordingLabel": "HFR Shoot Time Priority 480/500 fps",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Sensor readout is 1292 × 436 pixels. Approximate capture duration is 3 seconds. Sony specifies 50 Mbps for the conformed Full HD file. NTSC offers 24p, 30p or 60p playback and PAL offers 25p or 50p. HFR is silent.",
+    "chroma": null,
+    "maxFps": 500,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": null,
+    "recordingLabel": "HFR Shoot Time Priority 960/1000 fps",
+    "offSpeed": true,
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC S (H.264)",
+    "bitDepth": null,
+    "captureCondition": "Sensor readout is 912 × 308 pixels. Approximate capture duration is 3 seconds. Sony specifies 50 Mbps for the conformed Full HD file. NTSC offers 24p, 30p or 60p playback and PAL offers 25p or 50p. HFR is silent.",
+    "chroma": null,
+    "maxFps": 1000,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     50,
+     50
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/sony_zv_1",
+  "timecode": null
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "name": "OpenSpecs.Video camera dataset",
+ "format": 1,
+ "release": "2026-11-27-c5ddd6ae",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "c5ddd6ae",
+ "license": "CC-BY-4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
+ "homepage": "https://www.openspecs.video",
+ "documentation": "https://github.com/samuelgursky/openspecs-dot-video/blob/main/SCHEMA.md",
+ "camera": {
+  "id": "blackmagic_studio_camera_4k_pro",
+  "manufacturer": "Blackmagic Design",
+  "model": "Studio Camera 4K Pro",
+  "name": "Blackmagic Design Studio Camera 4K Pro",
+  "type": "broadcast",
+  "releaseYear": 2021,
+  "status": null,
+  "sensor": {
+   "format": "Four Thirds",
+   "widthMm": 17.78,
+   "heightMm": 10,
+   "diagonalMm": null,
+   "photosites": null,
+   "pixelPitchUm": null,
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "braw",
+     "label": "Blackmagic RAW",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Blackmagic RAW",
+     "raw": true,
+     "options": [
+      "Blackmagic RAW"
+     ],
+     "restrictions": "Film gamma is retained in the RAW file. Dynamic-range and LUT choices travel as metadata for decoding."
+    }
+   ],
+   "luts": null
+  },
+  "slowAndQuick": null,
+  "maxFps": 60,
+  "netflixApproved": null,
+  "lastVerified": "2026-11-27",
+  "sources": [
+   {
+    "title": "Blackmagic Studio Cameras installation and operation manual",
+    "publisher": "Blackmagic Design",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicStudioCameraManual4k.pdf",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "Blackmagic RAW technical description",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicraw",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "Blackmagic Camera support download feed",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/api/support/us/downloads.json",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "Blackmagic Design 4K Pro original technical specifications, archived distributor copy",
+    "publisher": "wiltronics.com.au",
+    "url": "https://www.wiltronics.com.au/wp-content/uploads/datasheets/blackmagic-studio-camera-4k-pro-techspecs.pdf",
+    "accessed": "2026-11-27"
+   }
+  ],
+  "modes": [
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "3:1",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1016,
+     1016
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "5:1",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     616,
+     616
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "8:1",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     384,
+     384
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "12:1",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     256,
+     256
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "Q0",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     768,
+     1520
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "Q1",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     512,
+     1224
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "Q3",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     344,
+     872
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Ultra HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Blackmagic RAW",
+    "bitDepth": 12,
+    "compression": "Q5",
+    "chroma": "RAW",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     208,
+     512
+    ],
+    "mbpsBasisFps": 30,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   }
+  ],
+  "url": "https://www.openspecs.video/cameras/blackmagic_studio_camera_4k_pro",
+  "timecode": {
+   "tcIn": null,
+   "tcOut": null,
+   "genlock": null,
+   "clockDrift": null
+  }
+ }
+}

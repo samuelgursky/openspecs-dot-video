@@ -6,6 +6,36 @@ from pathlib import Path
 import re
 
 
+def check_glossary(root, cameras):
+    registry = json.loads((root / "parameters.json").read_bytes())
+    if registry["format"] != 1 or not registry["terms"]:
+        raise ValueError("unsupported or empty parameter glossary")
+    ids = set()
+    fields = set()
+
+    def present(path):
+        nodes = cameras
+        for part in path.split("."):
+            key = part.removesuffix("[]")
+            values = [node[key] for node in nodes if isinstance(node, dict) and key in node]
+            if not values:
+                return False
+            nodes = [child for value in values if isinstance(value, list) for child in value] if part.endswith("[]") else values
+        return True
+
+    for term in registry["terms"]:
+        ident = term["id"]
+        if not re.fullmatch(r"[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*", ident) or ident in ids:
+            raise ValueError(f"invalid or duplicate glossary identifier {ident}")
+        ids.add(ident)
+        if not term["label"].strip() or not term["definition"].strip() or not term["fields"]:
+            raise ValueError(f"incomplete glossary term {ident}")
+        for path in term["fields"]:
+            if path in fields or not present(path):
+                raise ValueError(f"{ident}: duplicate or unknown public field {path}")
+            fields.add(path)
+
+
 def check_catalog(root):
     dataset = json.loads((root / "cameras.json").read_bytes())
     cameras = dataset["cameras"]
@@ -29,6 +59,7 @@ def check_catalog(root):
         if camera["maxFps"] != max(rates, default=None):
             raise ValueError(f"{ident}: camera maximum differs from the published mode maxima")
         total_modes += len(camera["modes"])
+    check_glossary(root, cameras)
     return f"{dataset['release']}: {len(ids)} cameras, {total_modes} modes"
 
 

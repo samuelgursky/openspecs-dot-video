@@ -1,0 +1,340 @@
+{
+  "format": 1,
+  "terms": [
+    {
+      "id": "sensor.format",
+      "label": "Sensor format",
+      "fields": [
+        "sensor.format"
+      ],
+      "definition": "The manufacturer’s size class for the imaging sensor. Cameras in one format class can have different physical dimensions."
+    },
+    {
+      "id": "sensor.size",
+      "label": "Sensor dimensions",
+      "fields": [
+        "sensor.widthMm",
+        "sensor.heightMm"
+      ],
+      "definition": "The documented width and height of the sensor imaging area. A recording mode may use a smaller window.",
+      "unit": "mm"
+    },
+    {
+      "id": "sensor.diagonal",
+      "label": "Sensor diagonal",
+      "fields": [
+        "sensor.diagonalMm"
+      ],
+      "definition": "Distance between opposite corners of the documented sensor area.",
+      "unit": "mm"
+    },
+    {
+      "id": "sensor.photosites",
+      "label": "Photosite grid",
+      "fields": [
+        "sensor.photosites"
+      ],
+      "definition": "Number of light-sensitive sampling sites along the sensor’s horizontal and vertical axes.",
+      "unit": "photosites"
+    },
+    {
+      "id": "sensor.pitch",
+      "label": "Photosite pitch",
+      "fields": [
+        "sensor.pixelPitchUm"
+      ],
+      "definition": "Center-to-center spacing of neighboring photosites.",
+      "unit": "µm"
+    },
+    {
+      "id": "sensor.readout",
+      "label": "Shutter readout",
+      "fields": [
+        "sensor.readout"
+      ],
+      "definition": "How the sensor samples the image over time, such as rolling shutter or global shutter."
+    },
+    {
+      "id": "sensor.derived",
+      "label": "Calculated sensor geometry",
+      "fields": [
+        "sensor.dimensionsCalculated",
+        "sensor.pixelPitchCalculated"
+      ],
+      "definition": "Marks dimensions or pitch calculated from documented inputs. The record identifies which quantity was calculated."
+    },
+    {
+      "id": "image.still",
+      "label": "Largest recorded still",
+      "fields": [
+        "sensor.stillImagePx"
+      ],
+      "definition": "Dimensions of the largest documented still-image file.",
+      "unit": "px"
+    },
+    {
+      "id": "image.video",
+      "label": "Largest recorded video",
+      "fields": [
+        "sensor.videoImagePx"
+      ],
+      "definition": "Dimensions of the largest documented recorded video raster.",
+      "unit": "px"
+    },
+    {
+      "id": "recording.mode",
+      "label": "Recording mode",
+      "fields": [
+        "modes[].mode",
+        "modes[].recordingLabel"
+      ],
+      "definition": "The manufacturer’s name for a capture configuration. Read it with the codec, raster, rate and any operating conditions."
+    },
+    {
+      "id": "recording.raster",
+      "label": "Recorded resolution",
+      "fields": [
+        "modes[].width",
+        "modes[].height"
+      ],
+      "definition": "Width and height of the recorded frame after any in-camera scaling or cropping.",
+      "unit": "px"
+    },
+    {
+      "id": "recording.area",
+      "label": "Active sensor area",
+      "fields": [
+        "modes[].areaMm"
+      ],
+      "definition": "Physical width and height of the sensor region used in this mode.",
+      "unit": "mm"
+    },
+    {
+      "id": "recording.aspect",
+      "label": "Aspect ratio",
+      "fields": [
+        "modes[].aspect"
+      ],
+      "definition": "The recorded frame’s proportions, expressed as width to height."
+    },
+    {
+      "id": "recording.codec",
+      "label": "Recording codec",
+      "fields": [
+        "modes[].codec",
+        "modes[].compression"
+      ],
+      "definition": "Codec family and, when documented, its compression profile. The manufacturer’s profile names stay with the mode."
+    },
+    {
+      "id": "recording.depth",
+      "label": "Bit depth",
+      "fields": [
+        "modes[].bitDepth",
+        "modes[].bitDepthByFps"
+      ],
+      "definition": "Number of bits per encoded sample. Some modes change bit depth at specific frame rates.",
+      "unit": "bits"
+    },
+    {
+      "id": "recording.chroma",
+      "label": "Chroma sampling",
+      "fields": [
+        "modes[].chroma"
+      ],
+      "definition": "The sampling arrangement for color information in a recording. A RAW mosaic carries sensor samples before conversion to component video."
+    },
+    {
+      "id": "recording.capture-rate",
+      "label": "Capture frame rate",
+      "fields": [
+        "modes[].maxFps",
+        "maxFps"
+      ],
+      "definition": "The number of frames captured per second. Maximum values depend on the mode and the documented conditions.",
+      "unit": "fps"
+    },
+    {
+      "id": "recording.project-rate",
+      "label": "Project frame rate",
+      "fields": [
+        "modes[].rates"
+      ],
+      "definition": "Selectable recording or playback timebases. In an off-speed mode the sensor can capture a different number of frames per second.",
+      "unit": "fps",
+      "aliases": [
+        "playback frame rate",
+        "project timebase"
+      ]
+    },
+    {
+      "id": "recording.bitrate",
+      "label": "Recording data rate",
+      "fields": [
+        "modes[].mbps",
+        "modes[].mbpsByFps",
+        "modes[].mbpsBasisFps",
+        "modes[].mbpsListedFrameRatesOnly",
+        "modes[].mbpsScalesWithFps"
+      ],
+      "definition": "Amount of encoded data per second. Rate-specific entries retain their frame rate. A range can span several quality settings.",
+      "unit": "Mb/s",
+      "aliases": [
+        "bitrate"
+      ]
+    },
+    {
+      "id": "recording.media-rate",
+      "label": "Media-dependent capture rate",
+      "fields": [
+        "modes[].fpsByMedia"
+      ],
+      "definition": "Capture ceiling for each documented recording medium in the selected mode.",
+      "unit": "fps"
+    },
+    {
+      "id": "recording.off-speed",
+      "label": "Off-speed capture",
+      "fields": [
+        "modes[].offSpeed",
+        "modes[].slowQuick",
+        "modes[].sqMaxFps",
+        "slowAndQuick"
+      ],
+      "definition": "Records frames at a selectable capture speed for playback at the project rate.",
+      "aliases": [
+        "Slow & Quick",
+        "S&Q"
+      ],
+      "source": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000649100.html"
+    },
+    {
+      "id": "arri.sensor-overdrive",
+      "label": "ARRI Sensor Overdrive",
+      "fields": [
+        "modes[].overdriveFpsByMedia"
+      ],
+      "definition": "ARRI high-speed sensor setting. The mode record gives the available capture ceiling for each documented medium.",
+      "unit": "fps",
+      "aliases": [
+        "Sensor Overdrive",
+        "OD"
+      ],
+      "source": "https://www.arri.com/en/cine-systems/cine-cameras/alexa-35-xtreme"
+    },
+    {
+      "id": "recording.license",
+      "label": "Licensed recording mode",
+      "fields": [
+        "modes[].licensed",
+        "modes[].licenses"
+      ],
+      "definition": "An identified licence or upgrade is required for the base mode."
+    },
+    {
+      "id": "recording.rate-license",
+      "label": "High-speed licence threshold",
+      "fields": [
+        "modes[].highSpeedLicenseAboveFps"
+      ],
+      "definition": "A licence is required above the listed capture rate in this mode.",
+      "unit": "fps"
+    },
+    {
+      "id": "recording.firmware",
+      "label": "Firmware introduction",
+      "fields": [
+        "modes[].firmwareIntroduced"
+      ],
+      "definition": "Firmware version documented as adding support for the specified mode."
+    },
+    {
+      "id": "recording.condition",
+      "label": "Capture condition",
+      "fields": [
+        "modes[].captureCondition"
+      ],
+      "definition": "The manufacturer’s operating requirement or limitation for this particular recording configuration."
+    },
+    {
+      "id": "color.curve",
+      "label": "Log curve",
+      "fields": [
+        "colorScience.logCurve"
+      ],
+      "definition": "Transfer function used to encode scene signals logarithmically. The camera retains the manufacturer’s curve name."
+    },
+    {
+      "id": "color.gamut",
+      "label": "Color gamut",
+      "fields": [
+        "colorScience.gamut"
+      ],
+      "definition": "Color primaries or named gamut associated with the documented encoding."
+    },
+    {
+      "id": "color.space",
+      "label": "Native color space",
+      "fields": [
+        "colorScience.nativeColorSpace"
+      ],
+      "definition": "The manufacturer’s name for the camera’s native color space."
+    },
+    {
+      "id": "color.pipeline",
+      "label": "Color processing pipeline",
+      "fields": [
+        "colorScience.pipeline"
+      ],
+      "definition": "The named system used to process and encode the camera image."
+    },
+    {
+      "id": "color.lut",
+      "label": "Look-up table",
+      "fields": [
+        "colorScience.luts"
+      ],
+      "definition": "A mapping that transforms input color values to output values. Camera records distinguish monitoring from baking a look into recorded footage.",
+      "aliases": [
+        "LUT"
+      ]
+    },
+    {
+      "id": "sync.tc-in",
+      "label": "Timecode input",
+      "fields": [
+        "timecode.tcIn"
+      ],
+      "definition": "Accepts timecode identifying frames from an external source. The mechanism can be a connector, adapter or wireless link."
+    },
+    {
+      "id": "sync.tc-out",
+      "label": "Timecode output",
+      "fields": [
+        "timecode.tcOut"
+      ],
+      "definition": "Supplies frame timecode to other equipment through a documented output."
+    },
+    {
+      "id": "sync.genlock",
+      "label": "Genlock",
+      "fields": [
+        "timecode.genlock",
+        "timecode.genlockRequirement"
+      ],
+      "definition": "Aligns camera frame timing to an external reference. Any required accessory or operating condition stays attached.",
+      "aliases": [
+        "reference sync",
+        "reference input"
+      ]
+    },
+    {
+      "id": "sync.drift",
+      "label": "Timecode clock drift",
+      "fields": [
+        "timecode.clockDrift"
+      ],
+      "definition": "The manufacturer’s specification for how far the internal timecode clock can depart from a reference over a stated interval."
+    }
+  ]
+}
