@@ -54,9 +54,9 @@ jobs:
       - name: Run QC regression tests
         if: ${{ !cancelled() }}
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y webp
+          sudo apt-get update -qq && sudo apt-get install -y webp python3-cryptography
           python3 -m unittest discover -s scripts -p 'test_*.py'
-          python3 -m unittest discover -s tests -p 'test_*.py'
+          /usr/bin/python3 -m unittest discover -s tests -p 'test_*.py'
           node --test scripts/check_photos.test.mjs
       - name: Check candidate cameras against the deployed photo inventory
         if: ${{ !cancelled() && (github.event_name == 'pull_request' || github.ref != 'refs/heads/main') }}

@@ -33,6 +33,12 @@ def require(condition, message):
         raise ValueError(message)
 
 
+class UnexpectedStatus(ValueError):
+    def __init__(self, url, actual, expected):
+        self.status = actual
+        super().__init__(f"{url} returned {actual}; expected {expected}")
+
+
 def fetch(url, status=200):
     request = Request(url, headers={"User-Agent": "OpenSpecs-Release-QC/1.0", "Accept-Encoding": "identity"})
     for attempt in range(3):
@@ -45,7 +51,8 @@ def fetch(url, status=200):
                 if response.status in (429, 502, 503, 504) and attempt < 2:
                     time.sleep(2 ** attempt)
                     continue
-                require(response.status == status, f"{url} returned {response.status}; expected {status}")
+                if response.status != status:
+                    raise UnexpectedStatus(url, response.status, status)
                 return response.read(), response.headers, response.url
         except (URLError, TimeoutError, ConnectionError):
             if attempt == 2:
@@ -120,15 +127,34 @@ def legacy_route(item):
         require(response["id"] == canonical, f"{slug} returned API record {response['id']}")
 
 
-def check_camera(camera, release, registry, root):
+def published_resource(url, matches, deadline):
+    """Each camera JSON and each Vercel function can retain the prior revision independently."""
+    while True:
+        try:
+            raw, headers, _ = fetch(url)
+            if matches(raw, headers):
+                return raw
+        except UnexpectedStatus as error:
+            if error.status != 404:
+                raise
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise ValueError(f"{url} does not serve the expected camera release")
+        time.sleep(min(10, remaining))
+
+
+def check_camera(camera, release, registry, root, deadline):
     ident = camera["id"]
-    data, headers, _ = fetch(f"{SITE}/api/camera/{ident}")
+    data = published_resource(f"{SITE}/api/camera/{ident}",
+                              lambda _, h: h.get("X-OpenSpecs-Release") == release and h.get("X-OpenSpecs-Stale") == "false",
+                              deadline)
     api = json.loads(data)
-    require(headers.get("X-OpenSpecs-Release") == release and headers.get("X-OpenSpecs-Stale") == "false"
-            and api["id"] == ident and api["modes"] == camera["modes"], f"{ident}: detail API differs from release")
-    require(Page(fetch(f"{SITE}/cameras/{ident}")[0]).heading == camera["name"], f"{ident}: camera page heading differs")
-    individual, _, _ = fetch(f"{SITE}/data/cameras/{ident}.json")
-    require(individual == (root / "cameras" / f"{ident}.json").read_bytes(), f"{ident}: public JSON differs")
+    require(api["id"] == ident and api["modes"] == camera["modes"], f"{ident}: detail API differs from release")
+    published_resource(f"{SITE}/cameras/{ident}", lambda body, _: Page(body).heading == camera["name"], deadline)
+    expected_file = (root / "cameras" / f"{ident}.json").read_bytes()
+    published_resource(f"{SITE}/data/cameras/{ident}.json",
+                       lambda data, headers: data == expected_file and headers.get_content_type() == "application/json",
+                       deadline)
     expected = {(field, value, *registry[(maker, field, value)]) for maker, field, value in manufacturer_values(camera)
                 if (maker, field, value) in registry}
     actual = [(t["field"], t["value"], t["id"], t["label"]) for t in api["manufacturerParameterTags"]]
@@ -188,6 +214,7 @@ def verify(root, wait_seconds):
     dataset = json.loads(raw)
     release = dataset["release"]
     digest = hashlib.sha256(raw).hexdigest()
+    deadline = time.monotonic() + wait_seconds
     converge(root, dataset, raw, wait_seconds)
     glossary = json.loads((root / "parameters.json").read_bytes())
     vocabulary = json.loads((root / "parameter-values.json").read_bytes())
@@ -197,14 +224,14 @@ def verify(root, wait_seconds):
     require(definitions <= anchors, f"missing live glossary definitions: {sorted(definitions - anchors)}")
     browse, _, landed = fetch("https://openspecs.video/browse")
     require(landed == f"{SITE}/cameras", f"Browse landed at {landed}")
-    browse_links = Page(browse).links
-    for camera in dataset["cameras"]:
-        require(f"/cameras/{camera['id']}" in browse_links, f"Browse HTML omits {camera['id']}")
+    wanted_links = {f"/cameras/{camera['id']}" for camera in dataset["cameras"]}
+    if not wanted_links <= Page(browse).links:
+        published_resource(landed, lambda body, _: wanted_links <= Page(body).links, deadline)
     routes = json.loads((root / "scripts/legacy-browse.json").read_bytes())
     with ThreadPoolExecutor(max_workers=6) as pool:
         signed = check_signed(dataset, digest, pool)
+        counts = list(pool.map(lambda c: check_camera(c, release, registry, root, deadline), dataset["cameras"]))
         list(pool.map(legacy_route, routes.items()))
-        counts = list(pool.map(lambda c: check_camera(c, release, registry, root), dataset["cameras"]))
     fetch(f"{SITE}/api/camera/openspecs-qc-unknown-model", 404)
     return {"release": release, "catalogSHA256": digest, **signed, "cameras": len(counts),
             "modes": sum(len(c["modes"]) for c in dataset["cameras"]), "historicBrowseLinks": len(routes),
