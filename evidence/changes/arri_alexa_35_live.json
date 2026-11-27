@@ -1,0 +1,47 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2:1",
+      "/codec": "Apple ProRes 4444 XQ"
+    },
+    "source": "https://www.arri.com/resource/blob/405022/a7f09a1b2b341f7231be2503b9660c84/2026-07-arri-formatsandresolutionsoverview-v6-3-data.pdf#page=2",
+    "locator": "PDF page 2, ALEXA 35 Live table, 4K 2:1, MXF/ProRes 4K and drive footnote",
+    "basis": "reported",
+    "statement": "ARRI lists 120 fps for 4096 × 2048 ProRes on both 1 TB and 2 TB Compact Drives.",
+    "fields": {
+      "/maxFps": 120
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2:1",
+      "/codec": "Apple ProRes 4444 XQ"
+    },
+    "source": "https://www.arri.com/resource/blob/405022/a7f09a1b2b341f7231be2503b9660c84/2026-07-arri-formatsandresolutionsoverview-v6-3-data.pdf#page=2",
+    "locator": "PDF page 2, ALEXA 35 Live table, 4K 2:1, MXF/ProRes 4K and drive footnote",
+    "basis": "withdrawn",
+    "statement": "The Live table gives both drives the same 120 fps ceiling. The separate media limits used the ALEXA 35 Premium profile.",
+    "fields": {
+      "/fpsByMedia/0/media": null,
+      "/fpsByMedia/0/max": null,
+      "/fpsByMedia/1/media": null,
+      "/fpsByMedia/1/max": null
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2:1",
+      "/codec": "Apple ProRes 4444 XQ"
+    },
+    "source": "https://www.arri.com/resource/blob/349044/5f406f3e752154716dd8e301687c9884/2-0-1-alexa-35-live-multicam-system-feature-licenses-data.pdf",
+    "locator": "Page 1, pre-2026 ALEXA 35 Live, High Speed licence column and frame-rate row",
+    "basis": "reported",
+    "statement": "The original Live camera requires the High Speed option when recording above 60 fps.",
+    "fields": {
+      "/highSpeedLicenseAboveFps": 60
+    }
+  }
+]

@@ -7,12 +7,40 @@ on:
         type: string
         required: true
   workflow_dispatch:
+  schedule:
+    - cron: '41 */2 * * *'
 
 permissions:
   contents: read
 
 jobs:
+  deployed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    outputs:
+      stamp: ${{ steps.stamp.outputs.value }}
+      cached: ${{ steps.verified.outputs.cache-hit }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: samuelgursky/openspecs-dot-video
+          ref: ${{ inputs.catalog_ref || github.sha }}
+          persist-credentials: false
+      - id: stamp
+        run: |
+          value=$(python3 scripts/production_stamp.py)
+          echo "value=$value" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v6
+        id: verified
+        if: steps.stamp.outputs.value != ''
+        with:
+          path: live-release.json
+          key: camera-qc-v1-${{ steps.stamp.outputs.value }}
+          lookup-only: true
+
   production:
+    needs: deployed
+    if: github.event_name != 'schedule' || needs.deployed.outputs.cached != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 22
     steps:
@@ -34,12 +62,26 @@ jobs:
       - name: Record the checked release
         if: ${{ !cancelled() && hashFiles('live-release.json') != '' }}
         run: |
-          echo '### Live camera release' >> "$GITHUB_STEP_SUMMARY"
-          echo '```json' >> "$GITHUB_STEP_SUMMARY"
-          cat live-release.json >> "$GITHUB_STEP_SUMMARY"
-          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          {
+            echo '### Live camera release'
+            echo '```json'
+            cat live-release.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() && hashFiles('live-release.json') != '' }}
         with:
           name: live-camera-release
           path: live-release.json
+      - name: Save this deployment and release as verified
+        if: needs.deployed.outputs.stamp != '' && needs.deployed.outputs.cached != 'true'
+        env:
+          STAMP: ${{ needs.deployed.outputs.stamp }}
+        run: |
+          current=$(python3 scripts/production_stamp.py)
+          test "$current" = "$STAMP"
+      - uses: actions/cache/save@v6
+        if: needs.deployed.outputs.stamp != '' && needs.deployed.outputs.cached != 'true'
+        with:
+          path: live-release.json
+          key: camera-qc-v1-${{ needs.deployed.outputs.stamp }}

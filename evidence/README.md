@@ -1,0 +1,7 @@
+# Camera specification reviews
+
+Run `python3 scripts/check_manufacturer_evidence.py --report camera-manufacturer-evidence.json` from the catalog checkout. It checks manufacturer references across the fleet and compares recording and camera values with the reviewed production baseline. `--base <Git revision>` selects another comparison point. The report identifies the model and JSON Pointer for each changed claim missing review.
+
+Record the manufacturer URL, page or table, review statement and expected values in `changes/<camera_id>.json`. Recording claims use a selector that must identify exactly one mode. Relative field pointers refer to that mode. Camera-wide pointers refer to the camera root. The ARRI example documents the ALEXA 35 Live’s 4K 2:1 drive limits. Review entries concern the public fields alone.
+
+Use `reported` for manufacturer values and `withdrawn` with null for a removed claim. For a `calculated` value, supply numerical `inputs` in order as objects with `field` and `value`. Select `ratio`, `product` or `hypot` for `calculation` and include `scale` or `decimals` where necessary. The check replays the calculation. It also distinguishes manufacturer document hosts from third-party sources and checks the original publisher of an archived URL. The checker verifies the captured values and their source links offline. Reviewers establish whether the manufacturer’s table supports the quoted configuration.

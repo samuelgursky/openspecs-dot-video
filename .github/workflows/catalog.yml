@@ -1,5 +1,9 @@
 name: Camera catalog
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
+
+defaults:
+  run:
+    shell: bash
 
 permissions:
   contents: read
@@ -7,6 +11,60 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v7
-      - run: python3 scripts/check_catalog.py
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Select the change base
+        id: change
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ "$BASE" =~ ^[0-9a-f]{40}$ ]] && git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            echo "base=$BASE" >> "$GITHUB_OUTPUT"
+          elif [[ "$GITHUB_REF" != refs/heads/main ]]; then
+            echo "base=$(git merge-base HEAD origin/main)" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Check catalog structure, glossary coverage and vendor values
+        env:
+          BASE: ${{ steps.change.outputs.base }}
+        run: |
+          args=()
+          if [[ -n "$BASE" ]]; then args+=(--base "$BASE"); fi
+          python3 scripts/check_catalog.py "${args[@]}" | tee glossary-check.txt
+          cat glossary-check.txt >> "$GITHUB_STEP_SUMMARY"
+      - name: Flag manufacturer evidence missing from changed specs
+        if: ${{ !cancelled() }}
+        env:
+          BASE: ${{ steps.change.outputs.base }}
+        run: |
+          python3 scripts/check_manufacturer_evidence.py --report manufacturer-evidence.json
+          if [[ -n "$BASE" ]]; then python3 scripts/check_manufacturer_evidence.py --base "$BASE"; fi
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() && hashFiles('manufacturer-evidence.json') != '' }}
+        with:
+          name: manufacturer-evidence
+          path: manufacturer-evidence.json
+      - uses: actions/setup-node@v7
+        if: ${{ !cancelled() }}
+        with:
+          node-version: 22
+      - name: Run QC regression tests
+        if: ${{ !cancelled() }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y webp
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 -m unittest discover -s tests -p 'test_*.py'
+          node --test scripts/check_photos.test.mjs
+      - name: Check candidate cameras against the deployed photo inventory
+        if: ${{ !cancelled() && (github.event_name == 'pull_request' || github.ref != 'refs/heads/main') }}
+        run: node scripts/check_photos.mjs --catalog cameras.json --site https://www.openspecs.video
+
+  after-release:
+    needs: verify
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' }}
+    uses: ./.github/workflows/live-release.yml
+    with:
+      catalog_ref: ${{ github.sha }}

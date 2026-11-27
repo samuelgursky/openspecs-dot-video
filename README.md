@@ -47,3 +47,11 @@ Please don't send pull requests that edit the JSON: the files are generated, and
 
 The data is regenerated from the source records whenever a verified fix lands. Each commit here is one release; `release` in the header
 names it.
+
+### Automatic release checks
+
+Every push and pull request checks the dataset against the individual files, the manufacturer evidence, the glossary, and the current studio photo inventory. Changed technical values need a model-specific manufacturer document and a scoped review of the new value. A new recording-mode field needs a glossary definition. New untagged manufacturer wording appears in the check summary for review. The source-evidence artifact identifies the affected cameras and fields. Photo checks decode each WebP, verify the credited image digest, and test for an exterior white or transparent background. Prepare credited photos on the website before a catalog adds a model.
+
+After a change reaches `main`, the production workflow follows the old Browse links, checks camera IDs and both model choosers, and compares each published camera and its tags to this revision. It also verifies the Ed25519 signature on CineMath’s matching update and checks the size, hash and ID of every signed camera. A two-hour catch-up checks for a new website deployment or a reissued signed version between catalog pushes. Results and downloadable receipts appear in [camera catalog checks](https://github.com/samuelgursky/openspecs-dot-video/actions/workflows/catalog.yml).
+
+CineMath publishes its signed data first. The public catalog selects that release. Supported iOS and Mac clients download compatible camera records through their existing updater. Native updater tests run in CineMath’s private release workflow.
