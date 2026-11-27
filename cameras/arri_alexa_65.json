@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,11 +29,59 @@
    "pixelPitchUm": 8.25,
    "readout": null
   },
+  "colorScience": {
+   "logCurve": "LogC3",
+   "gamut": "ARRI Wide Gamut 3",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)",
+     "kind": "raw",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)"
+     ],
+     "restrictions": "ARRIRAW only; no gamma or look baked in."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": null,
+    "userImport": null,
+    "baked": false,
+    "monitoringOnly": null,
+    "formats": [
+     "CDL",
+     "ARRI Look File (version not published)"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 60,
   "netflixApproved": true,
   "lastVerified": "2026-09-10",
   "sources": [
+   {
+    "title": "ARRI Formats and Data Rate Calculator v2.6.4, model tables",
+    "publisher": "ARRI",
+    "url": "https://tools.arri.com/fileadmin/adapps/afdc/js/data-embed.js",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "ARRI Metadata White Paper, legacy cameras",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/31912/d3c51b809aa8246565e8877712a27866/2020-11-arri-metadata-white-paper-en-data.pdf",
+    "accessed": "2026-11-27"
+   },
    {
     "title": "ARRI File Formats & Data Handling - ARRIRAW",
     "publisher": "ARRI",
@@ -89,23 +137,10 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "ARRI Software Update Packages for Cameras (no ALEXA 65 entry)",
-    "publisher": "ARRI",
-    "url": "https://www.arri.com/en/technical-service/firmware/software-and-firmware-updates-for-cameras",
-    "accessed": "2026-09-10"
-   },
-   {
     "title": "Netflix Cameras & Image Capture: Requirements and Best Practices",
     "publisher": "Netflix",
     "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
     "accessed": "2026-09-22"
-   },
-   {
-    "title": "Netflix Cameras & Image Capture: Requirements and Best Practices - archive.org snapshot 2026-08-09",
-    "publisher": "Netflix",
-    "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
-    "accessed": "2026-09-10",
-    "archived": true
    }
   ],
   "modes": [
@@ -134,18 +169,7 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": [
-     20,
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60
-    ],
+    "rates": null,
     "mbpsByFps": null
    },
    {
@@ -173,18 +197,7 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": [
-     20,
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60
-    ],
+    "rates": null,
     "mbpsByFps": null
    },
    {
@@ -212,18 +225,7 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": [
-     20,
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60
-    ],
+    "rates": null,
     "mbpsByFps": null
    },
    {
@@ -251,18 +253,7 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": [
-     20,
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60
-    ],
+    "rates": null,
     "mbpsByFps": null
    },
    {
@@ -290,18 +281,7 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": [
-     20,
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60
-    ],
+    "rates": null,
     "mbpsByFps": null
    }
   ],

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,111 @@
    "pixelPitchUm": 6.4,
    "readout": "rolling shutter"
   },
+  "colorScience": {
+   "logCurve": "Canon Log",
+   "gamut": "BT.709",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "canon_log",
+     "label": "Canon Log",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "wide_dr",
+     "label": "Wide DR",
+     "kind": "sdr",
+     "gamma": "Wide DR",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "eos_std",
+     "label": "EOS Std.",
+     "kind": "sdr",
+     "gamma": "EOS Std.",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_1",
+     "label": "Normal 1",
+     "kind": "sdr",
+     "gamma": "Normal 1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_2",
+     "label": "Normal 2",
+     "kind": "sdr",
+     "gamma": "Normal 2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_3",
+     "label": "Normal 3",
+     "kind": "sdr",
+     "gamma": "Normal 3 (ITU-R BT.709)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_4",
+     "label": "Normal 4",
+     "kind": "sdr",
+     "gamma": "Normal 4",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine_1",
+     "label": "Cine 1",
+     "kind": "sdr",
+     "gamma": "Cine 1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine_2",
+     "label": "Cine 2",
+     "kind": "sdr",
+     "gamma": "Cine 2",
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "AVCHD",
+     "raw": false,
+     "options": [
+      "Canon Log",
+      "Wide DR",
+      "EOS Std.",
+      "Normal 1",
+      "Normal 2",
+      "Normal 3",
+      "Normal 4",
+      "Cine 1",
+      "Cine 2"
+     ],
+     "restrictions": "AVCHD is the only recording format; every custom-picture gamma is available. Canon prints no gamma restriction by bit rate."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": false,
+    "formats": []
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 59.94,
   "netflixApproved": false,
@@ -38,7 +143,7 @@
     "title": "EOS C100 Instruction Manual PUB. DIE-0429-003C (Firmware ver. 1.0.8.1.00 / 2.0.9.1.00)",
     "publisher": "Canon",
     "url": "https://gdlp01.c-wss.com/gds/9/0300009319/09/eosc100-im9-en.pdf",
-    "accessed": null
+    "accessed": "2026-11-23"
    },
    {
     "title": "EOS C100 - Canon Camera Museum",

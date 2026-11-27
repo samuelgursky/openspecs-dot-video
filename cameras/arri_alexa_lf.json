@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,93 @@
    ],
    "pixelPitchUm": 8.25,
    "readout": "rolling_shutter"
+  },
+  "colorScience": {
+   "logCurve": "LogC3",
+   "gamut": "ARRI Wide Gamut 3",
+   "nativeColorSpace": "ARRI Wide Gamut 3",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "logc3_awg3",
+     "label": "Log C",
+     "kind": "log",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    },
+    {
+     "id": "look_alf2",
+     "label": "Look file (ARRI Look File 2 burned in)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)",
+     "kind": "raw",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)"
+     ],
+     "restrictions": "REC processing fixed to ARRIRAW; look stored as metadata."
+    },
+    {
+     "codec": "Apple ProRes 4444 XQ",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look file (ARRI Look File 2 burned in)"
+     ],
+     "restrictions": "REC processing: Log C, or Look file (ALF-2 burned in, destructive). With Log C the look applies to monitoring paths and travels as metadata."
+    },
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look file (ARRI Look File 2 burned in)"
+     ],
+     "restrictions": "REC processing: Log C, or Look file (ALF-2 burned in, destructive). With Log C the look applies to monitoring paths and travels as metadata."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look file (ARRI Look File 2 burned in)"
+     ],
+     "restrictions": "REC processing: Log C, or Look file (ALF-2 burned in, destructive). With Log C the look applies to monitoring paths and travels as metadata."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look file (ARRI Look File 2 burned in)"
+     ],
+     "restrictions": "REC processing: Log C, or Look file (ALF-2 burned in, destructive). With Log C the look applies to monitoring paths and travels as metadata."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     "ARRI Look File 2 (ALF-2)"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 150,
@@ -134,21 +221,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60,
-     75,
-     90
+     30
     ],
     "mbpsByFps": null
    },
@@ -178,21 +255,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60,
-     75,
-     90
+     30
     ],
     "mbpsByFps": null
    },
@@ -222,25 +289,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60,
-     75,
-     90,
-     96,
-     100,
-     120,
-     150
+     30
     ],
     "mbpsByFps": null
    },
@@ -270,15 +323,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40
+     30
     ],
     "mbpsByFps": null
    },
@@ -308,19 +357,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -350,19 +391,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -392,19 +425,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -434,19 +459,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -476,19 +493,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -518,19 +527,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -560,19 +561,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -602,19 +595,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -644,19 +629,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -686,19 +663,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -728,19 +697,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -770,19 +731,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -812,19 +765,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -854,19 +799,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -896,19 +833,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -938,19 +867,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -980,23 +901,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60,
-     75,
-     90,
-     96,
-     100
+     30
     ],
     "mbpsByFps": null
    },
@@ -1026,23 +935,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60,
-     75,
-     90,
-     96,
-     100
+     30
     ],
     "mbpsByFps": null
    },
@@ -1072,23 +969,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
-     1,
-     20,
      23.976,
      24,
      25,
      29.97,
-     30,
-     40,
-     48,
-     50,
-     59.94,
-     60,
-     75,
-     90,
-     96,
-     100
+     30
     ],
     "mbpsByFps": null
    }
@@ -1097,7 +982,7 @@
   "timecode": {
    "tcIn": true,
    "tcOut": true,
-   "genlock": true,
+   "genlock": false,
    "clockDrift": null
   }
  }

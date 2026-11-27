@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,213 @@
    ],
    "pixelPitchUm": 6.4,
    "readout": "progressive scan"
+  },
+  "colorScience": {
+   "logCurve": "Canon Log 2 / Canon Log 3",
+   "gamut": "Cinema Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "clog2_cgamut",
+     "label": "Canon Log 2 / C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_cgamut",
+     "label": "Canon Log 3 / C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt2020",
+     "label": "Canon Log 3 / BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt709",
+     "label": "Canon Log 3 / BT.709",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "pq_bt2020",
+     "label": "PQ / BT.2020",
+     "kind": "hdr_pq",
+     "gamma": "PQ (ITU-R BT.2100)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "hlg_bt2020",
+     "label": "HLG / BT.2020",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt2020",
+     "label": "BT.709 Wide DR / BT.2020",
+     "kind": "sdr",
+     "gamma": "BT.709 Wide DR",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt709",
+     "label": "BT.709 Wide DR / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Wide DR",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "bt709_normal_bt2020",
+     "label": "BT.709 Normal / BT.2020",
+     "kind": "sdr",
+     "gamma": "BT.709 Normal",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "bt709_normal_bt709",
+     "label": "BT.709 Normal / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Normal",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "bt709_standard_bt709",
+     "label": "BT.709 Standard / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Standard",
+     "gamut": "BT.709",
+     "firmware": "1.0.1.1"
+    },
+    {
+     "id": "canon_709_bt709",
+     "label": "Canon 709 / BT.709",
+     "kind": "sdr",
+     "gamma": "Canon 709",
+     "gamut": "BT.709",
+     "firmware": "1.0.4.1"
+    },
+    {
+     "id": "cinema_raw_light",
+     "label": "Cinema RAW Light (developed in post)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon Cinema RAW Light",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Custom picture gamma / colour space are not baked into Cinema RAW Light; they drive monitoring, proxies and metadata."
+    },
+    {
+     "codec": "XF-AVC Intra",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "10-bit 4:2:2 XF-AVC: every [Gamma/Color Space] combination is available; the manual prints no restriction by XF-AVC variant."
+    },
+    {
+     "codec": "XF-AVC Long GOP",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "10-bit 4:2:2 XF-AVC: every [Gamma/Color Space] combination is available; the manual prints no restriction by XF-AVC variant."
+    },
+    {
+     "codec": "XF-AVC Proxy",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "Proxy clips (XF-AVC 2K 8-bit 4:2:0 on SD): [Sub Rec Color Conversion] = Conform to Custom Picture, BT.709 (Wide DR) or BT.709 (CMT 709); the conversions turn log / HDR into BT.709 Wide DR or CMT 709 (manual p.69)."
+    },
+    {
+     "codec": "XF-AVC",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "10-bit 4:2:2 XF-AVC: every [Gamma/Color Space] combination is available; the manual prints no restriction by XF-AVC variant."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 180,
@@ -59,6 +266,12 @@
     "accessed": "2026-05-02"
    },
    {
+    "title": "EOS C300 Mark III / EOS C500 Mark II Instruction Manual PUB. DIE-0549-000K (Firmware ver. 1.0.9.1)",
+    "publisher": "Canon",
+    "url": "https://gdlp01.c-wss.com/gds/5/0300042345/10/eosc300mk3-500mk2-im15-en.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
     "title": "Firmware Notice: EOS C300 Mark III: Firmware Version 1.0.9.1 | Canon U.S.A., Inc.",
     "publisher": "Canon",
     "url": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-C300-Mark-III-Firmware-Version-1-0-9-1",
@@ -75,12 +288,6 @@
     "publisher": "Canon",
     "url": "https://downloads.canon.com/nw/camera/products/cinema-eos/c300-mark-iii/EOS-C300-Mark-III-White-Paper.pdf",
     "accessed": "2026-05-03"
-   },
-   {
-    "title": "EOS C300 Mark III / EOS C500 Mark II Instruction Manual PUB. DIE-0549-000K (Firmware ver. 1.0.9.1)",
-    "publisher": "Canon",
-    "url": "https://gdlp01.c-wss.com/gds/5/0300042345/10/eosc300mk3-500mk2-im15-en.pdf",
-    "accessed": "2026-09-11"
    },
    {
     "title": "Canon Digital Cinema Camera EOS C300 Mark III Firmware Version 1.0.9.1 [Windows] - Canon South & Southeast Asia (History section)",
@@ -111,6 +318,14 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
@@ -285,6 +500,14 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
     "chroma": "RAW Bayer",
     "maxFps": 180,
     "slowQuick": false,
@@ -565,6 +788,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.8.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -604,6 +828,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.8.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -643,6 +868,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.8.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -682,6 +908,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.8.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -721,6 +948,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.8.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -760,6 +988,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.8.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -953,6 +1182,7 @@
    "tcIn": true,
    "tcOut": true,
    "genlock": true,
+   "genlockRequirement": "Requires an optional EU-V1 or EU-V2 expansion unit.",
    "clockDrift": null
   }
  }

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,77 @@
    "pixelPitchUm": 5.4,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": "REDLogFilm (added at Build 32 v32.0.3); monitor path defaults to the REDcolor tonal response curve",
+   "gamut": null,
+   "nativeColorSpace": "REDcolor (monitor-path colour space; REDColor2 / REDColor3 from Build 32)",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "r3d_raw",
+     "label": "REDCODE RAW (12-bit, not colour processed)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "redcolor",
+     "label": "REDcolor",
+     "kind": "sdr",
+     "gamma": "REDcolor tonal response curve",
+     "gamut": "REDcolor",
+     "firmware": "30.5.0"
+    },
+    {
+     "id": "redcolor2",
+     "label": "REDColor2",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "REDColor2",
+     "firmware": "32.0.3"
+    },
+    {
+     "id": "redcolor3",
+     "label": "REDColor3",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "REDColor3",
+     "firmware": "32.0.3"
+    },
+    {
+     "id": "redlogfilm",
+     "label": "REDLogFilm",
+     "kind": "log",
+     "gamma": "REDLogFilm",
+     "gamut": null,
+     "firmware": "32.0.3"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (12-bit, not colour processed)",
+      "REDcolor",
+      "REDColor2",
+      "REDColor3",
+      "REDLogFilm"
+     ],
+     "restrictions": "RAW is recorded without colour processing; every listed colour space / curve is a monitor-path VIEW and metadata choice applied at decode, never baked into the R3D. MYSTERIUM-X cameras may not use firmware before Build 30 (RED firmware page), so the pre-Build-30 REDspace / REC709 VIEW modes never applied to this body."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": null,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".RLK"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 120,
   "netflixApproved": false,
@@ -44,7 +115,7 @@
     "title": "RED ONE Operation Guide, RED part number 955-0001 V31.6.16 Rev-A (MYSTERIUM & MYSTERIUM X, Build 31 v31.6.16, November 28, 2011)",
     "publisher": "RED",
     "url": "https://docs.reddigitalcinema.com/unnumbered/RED_ONE_Operation_Guide.zip",
-    "accessed": "2026-09-11"
+    "accessed": "2026-11-27"
    },
    {
     "title": "RED ONE product page with specification table (red.com, snapshot 2012-10-31; identical table on 2010-10-27 and 2011-12-28)",
@@ -57,7 +128,7 @@
     "title": "RED FAQ - What resolution choices do I have with a RED ONE? (red.com)",
     "publisher": "RED",
     "url": "http://web.archive.org/web/20100618142208/http://www.red.com/faq/what-resolution-choices-do-i-have-with-a-red-one/",
-    "accessed": "2026-09-11",
+    "accessed": "2026-11-27",
     "archived": true
    },
    {
@@ -103,13 +174,14 @@
   ],
   "modes": [
    {
-    "mode": "4.5K WS REDCODE RAW",
+    "mode": "4.5K WS",
     "width": 4480,
     "height": 1920,
     "areaMm": null,
     "aspect": "2.33:1",
     "codec": "REDCODE RAW",
     "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
     "chroma": "RAW Bayer",
     "maxFps": 30,
     "slowQuick": false,
@@ -130,13 +202,14 @@
     "mbpsByFps": null
    },
    {
-    "mode": "4K REDCODE RAW (2:1 / 16:9 / HD / ANA)",
+    "mode": "4K 2:1",
     "width": 4096,
     "height": 2048,
     "areaMm": null,
     "aspect": "2:1",
     "codec": "REDCODE RAW",
     "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
     "chroma": "RAW Bayer",
     "maxFps": 30,
     "slowQuick": false,
@@ -157,13 +230,14 @@
     "mbpsByFps": null
    },
    {
-    "mode": "3K REDCODE RAW (2:1 / 16:9 / ANA)",
+    "mode": "3K 2:1",
     "width": 3072,
     "height": 1536,
     "areaMm": null,
     "aspect": "2:1",
     "codec": "REDCODE RAW",
     "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -186,13 +260,218 @@
     "mbpsByFps": null
    },
    {
-    "mode": "2K REDCODE RAW (2:1 / 16:9 / ANA)",
+    "mode": "2K 2:1",
     "width": 2048,
     "height": 1024,
     "areaMm": null,
     "aspect": "2:1",
     "codec": "REDCODE RAW",
     "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9",
+    "width": 4096,
+    "height": 2304,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K HD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K ANA (2× anamorphic)",
+    "width": 2764,
+    "height": 2304,
+    "areaMm": null,
+    "aspect": "1.2:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 16:9",
+    "width": 3072,
+    "height": 1728,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K ANA (2× anamorphic)",
+    "width": 2074,
+    "height": 1728,
+    "areaMm": null,
+    "aspect": "1.2:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9",
+    "width": 2048,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
+    "chroma": "RAW Bayer",
+    "maxFps": 100,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K ANA (2× anamorphic)",
+    "width": 1382,
+    "height": 1152,
+    "areaMm": null,
+    "aspect": "1.2:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 12,
+    "captureCondition": "Maximum depends on REDCODE quality and recording media.",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,

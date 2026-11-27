@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,69 @@
     6480
    ],
    "pixelPitchUm": 2.2,
-   "readout": "Rolling Shutter"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Blackmagic Design Film",
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "braw",
+     "label": "Blackmagic RAW",
+     "kind": "raw",
+     "gamma": "Blackmagic Design Film",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "film",
+     "label": "Film",
+     "kind": "log",
+     "gamma": "Blackmagic Design Film",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "extended_video",
+     "label": "Extended Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "video",
+     "label": "Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Blackmagic RAW",
+     "raw": true,
+     "options": [
+      "Blackmagic RAW",
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Blackmagic RAW stored as 12-bit non-linear, with film, extended video, video or a custom 3D LUT 'embedded in metadata'. Nothing is baked."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 240,

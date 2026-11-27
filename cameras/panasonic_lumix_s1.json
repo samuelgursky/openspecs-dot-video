@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,17 +29,120 @@
    "pixelPitchUm": 5.93,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": "V-Log",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (9 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d",
+     "label": "Cinelike D",
+     "kind": "sdr",
+     "gamma": "Cinelike D",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v",
+     "label": "Cinelike V",
+     "kind": "sdr",
+     "gamma": "Cinelike V",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like2100_hlg",
+     "label": "Like2100(HLG)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log",
+     "label": "V-Log",
+     "kind": "log",
+     "gamma": "V-Log",
+     "gamut": "V-Gamut",
+     "firmware": "1.2"
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)",
+     "kind": "raw",
+     "gamma": "V-Log (monitoring and grading reference)",
+     "gamut": "V-Gamut",
+     "firmware": "2.0"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ProRes RAW / Blackmagic RAW",
+     "raw": true,
+     "options": [
+      "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)"
+     ],
+     "restrictions": "External recorder via HDMI; DMW-SFU2; Photo Style fixed to V-Log while outputting RAW."
+    },
+    {
+     "codec": "H.264/MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D",
+      "Cinelike V",
+      "Like709",
+      "V-Log",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "Like2100(HLG) only in the 10-bit 4:2:2 MOV qualities; the 8-bit MP4/AVCHD/MOV qualities offer the other Photo Styles. Like2100(HLG) needs Creative Video mode and a 10-bit quality (MOV 4:2:2 10-bit qualities marked HLG available; [MP4 HEVC] fixes Photo Style to Like2100(HLG)). V-Log needs DMW-SFU2."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D",
+      "Cinelike V",
+      "Like709",
+      "V-Log",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "All 10-bit 4:2:0. Like2100(HLG) needs Creative Video mode and a 10-bit quality (MOV 4:2:2 10-bit qualities marked HLG available; [MP4 HEVC] fixes Photo Style to Like2100(HLG)). V-Log needs DMW-SFU2."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".vlt"
+    ]
+   }
+  },
   "slowAndQuick": null,
-  "maxFps": 59.94,
+  "maxFps": 180,
   "netflixApproved": false,
   "lastVerified": "2026-09-11",
   "sources": [
-   {
-    "title": "Panasonic Global - Update Contents for DC-S1",
-    "publisher": "Panasonic",
-    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/ff/dl/s1.html",
-    "accessed": "2026-05-12"
-   },
    {
     "title": "Panasonic North America - Features and Specifications - LUMIX S series DC-S1",
     "publisher": "Panasonic",
@@ -47,10 +150,28 @@
     "accessed": "2026-05-12"
    },
    {
+    "title": "Panasonic Global - Update Contents for DC-S1",
+    "publisher": "Panasonic",
+    "url": "https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/ff/dl/s1.html",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic DC-S1 Owner's Manual DVQP1872ZG (firmware Ver.2.1 edition, 50 Hz/Europe)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1/E_/DC-S1_DVQP1872ZG_full_web_eng.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
     "title": "Panasonic North America - LUMIX S1R and S1 launch release",
     "publisher": "Panasonic",
     "url": "https://na.panasonic.com/news/panasonic-launches-new-lumix-s-series-full-frame-mirrorless-cameras-lumix-s1r-and-lumix-s1",
     "accessed": "2026-05-12"
+   },
+   {
+    "title": "Panasonic DC-S1 Owner's Manual DVQP1869ZG (firmware Ver.2.1 edition, NTSC/Americas)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1/P_PP/DC-S1_DVQP1869ZG_full_web_eng.pdf",
+    "accessed": "2026-09-11"
    },
    {
     "title": "Panasonic Japan - LUMIX S1 firmware update / DMW-SFU2 video feature additions",
@@ -69,18 +190,6 @@
     "publisher": "Panasonic",
     "url": "https://na.panasonic.com/news/panasonic-lumix-to-release-the-upgrade-software-key-dmw-sfu2",
     "accessed": "2026-05-12"
-   },
-   {
-    "title": "Panasonic DC-S1 Owner's Manual DVQP1869ZG (firmware Ver.2.1 edition, NTSC/Americas)",
-    "publisher": "Panasonic",
-    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1/P_PP/DC-S1_DVQP1869ZG_full_web_eng.pdf",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "Panasonic DC-S1 Owner's Manual DVQP1872ZG (firmware Ver.2.1 edition, 50 Hz/Europe)",
-    "publisher": "Panasonic",
-    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1/E_/DC-S1_DVQP1872ZG_full_web_eng.pdf",
-    "accessed": "2026-09-11"
    },
    {
     "title": "Panasonic Global - DMW-SFU2 compatible models",
@@ -110,79 +219,17 @@
   ],
   "modes": [
    {
-    "mode": "Base internal MP4 / AVCHD recording family",
-    "width": 3840,
-    "height": 2160,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "H.264 / H.265",
-    "bitDepth": 10,
-    "chroma": "4:2:0",
-    "maxFps": 59.94,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     17,
-     150
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     25,
-     29.97,
-     50,
-     59.94
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "DMW-SFU2 MOV high-resolution / anamorphic recording family",
-    "width": 5952,
-    "height": 3968,
-    "areaMm": null,
-    "aspect": "3:2",
-    "codec": "H.264 / H.265",
-    "bitDepth": 10,
-    "chroma": "4:2:0 / 4:2:2",
-    "maxFps": 59.94,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     150,
-     200
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": true,
-    "licenses": [
-     "DMW-SFU2"
-    ],
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     25,
-     29.97,
-     50,
-     59.94
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "HDMI RAW output family",
+    "mode": "5.9K 16:9 FULL RAW output",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
     "aspect": "16:9",
     "codec": "ProRes RAW / Blackmagic RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
+    "captureCondition": "12-bit RAW output over HDMI to a compatible external recorder. The selected window supports 23.976p, 25p, 29.97p.",
     "chroma": "RAW",
-    "maxFps": 59.94,
+    "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -197,9 +244,7 @@
     "rates": [
      23.976,
      25,
-     29.97,
-     50,
-     59.94
+     29.97
     ],
     "mbpsByFps": null
    },
@@ -465,7 +510,7 @@
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
     "chroma": "4:2:0",
-    "maxFps": 29.97,
+    "maxFps": 180,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -493,7 +538,7 @@
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
     "chroma": "4:2:0",
-    "maxFps": 29.97,
+    "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -521,6 +566,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.2",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -551,6 +597,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.2",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -582,6 +629,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.2",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -614,6 +662,7 @@
     "aspect": "3:2",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -643,6 +692,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -674,6 +724,7 @@
     "aspect": "3:2",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -704,6 +755,7 @@
     "aspect": "4:3",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 50,
     "slowQuick": false,
@@ -733,6 +785,7 @@
     "aspect": "4:3",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 50,
     "slowQuick": false,
@@ -762,6 +815,7 @@
     "aspect": "4:3",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -793,6 +847,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -823,6 +878,7 @@
     "aspect": "17:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -853,6 +909,7 @@
     "aspect": "17:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -884,6 +941,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -903,6 +961,69 @@
     "rates": [
      50,
      59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 17:9 S35 RAW output",
+    "width": 4128,
+    "height": 2176,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "ProRes RAW / Blackmagic RAW",
+    "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
+    "captureCondition": "12-bit RAW output over HDMI to a compatible external recorder. The selected window supports 23.976p, 25p, 29.97p, 50p, 59.94p.",
+    "chroma": "RAW",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.5K 4:3 S35 anamorphic RAW output",
+    "width": 3536,
+    "height": 2656,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "ProRes RAW / Blackmagic RAW",
+    "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
+    "captureCondition": "12-bit RAW output over HDMI to a compatible external recorder. The selected window supports 23.976p, 25p, 29.97p, 50p.",
+    "chroma": "RAW",
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": true,
+    "licenses": [
+     "DMW-SFU2"
+    ],
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50
     ],
     "mbpsByFps": null
    }

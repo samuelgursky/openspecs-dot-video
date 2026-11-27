@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,256 @@
    ],
    "pixelPitchUm": null,
    "readout": "rolling"
+  },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "S-Gamut3.Cine",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog2_sgamut",
+     "label": "S-Gamut/SLog2",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "S-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-Gamut3.Cine/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-Gamut3/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "std_gamma",
+     "label": "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+     "kind": "sdr",
+     "gamma": "STD1-STD6",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "hypergamma",
+     "label": "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+     "kind": "sdr",
+     "gamma": "HG1-HG4, HG7, HG8",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "slog2_custom",
+     "label": "S-Log2 (Custom gamma)",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "slog3_custom",
+     "label": "S-Log3 (Custom gamma)",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "user_gamma",
+     "label": "User Gamma (User1-User5)",
+     "kind": "sdr",
+     "gamma": "User1-User5",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "mlut_burned_in",
+     "label": "Monitor LUT burned into SxS recording",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "sony_raw",
+     "label": "Sony RAW (AXS-R5/R7)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "xocn_raw",
+     "label": "X-OCN (16-bit scene linear)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC-I",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "Cine EI: S-Log2/S-Log3 per Color Space, optional MLUT burn-in via SDI(Main)&SxS Rec; Custom: Matrix colour with STD/HG/S-Log2/S-Log3/User gamma. Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "MPEG HD422",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "Cine EI: S-Log2/S-Log3 per Color Space, optional MLUT burn-in via SDI(Main)&SxS Rec; Custom: Matrix colour with STD/HG/S-Log2/S-Log3/User gamma. Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "SR-SStP",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "SStP SR-SQ 422 / SR-Lite 422 (YPbPr) allow MLUT burn-in; SStP SR-SQ 444 is the RGB(444) signal with MLUT locked Off."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "Cine EI: S-Log2/S-Log3 per Color Space, optional MLUT burn-in via SDI(Main)&SxS Rec; Custom: Matrix colour with STD/HG/S-Log2/S-Log3/User gamma. Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "Cine EI: S-Log2/S-Log3 per Color Space, optional MLUT burn-in via SDI(Main)&SxS Rec; Custom: Matrix colour with STD/HG/S-Log2/S-Log3/User gamma. Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "Avid DNxHD",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "Cine EI: S-Log2/S-Log3 per Color Space, optional MLUT burn-in via SDI(Main)&SxS Rec; Custom: Matrix colour with STD/HG/S-Log2/S-Log3/User gamma. Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "Sony RAW",
+     "raw": true,
+     "options": [
+      "Sony RAW (AXS-R5/R7)"
+     ],
+     "restrictions": "AXS(R7/R5) main operation, Cine EI only."
+    },
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)"
+     ],
+     "restrictions": "RGB(444) main recorded signal: 'SDI(Main)&SxS Rec' is locked to MLUT Off, so no LUT burn-in. Gammas as for Cine EI / Custom."
+    },
+    {
+     "codec": "XAVC-L",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "User Gamma (User1-User5)",
+      "Monitor LUT burned into SxS recording"
+     ],
+     "restrictions": "Cine EI: S-Log2/S-Log3 per Color Space, optional MLUT burn-in via SDI(Main)&SxS Rec; Custom: Matrix colour with STD/HG/S-Log2/S-Log3/User gamma. Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "X-OCN",
+     "raw": true,
+     "options": [
+      "X-OCN (16-bit scene linear)"
+     ],
+     "restrictions": "AXS-R7, Cine EI only."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 240,
@@ -55,18 +305,6 @@
     "archived": true
    },
    {
-    "title": "Drivers and Software updates for PMW-F5 | Sony UK (15 packages, per-version pages)",
-    "publisher": "Sony",
-    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/pmw-f5/downloads",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "Sony UK Software: PMW-F5 Binary Package V9.20 (read in the browser 2026-09-11: PMW-F5_V920.zip, 31/10/2018)",
-    "publisher": "Sony",
-    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/pmw-f5/software/mpengb00000965",
-    "accessed": "2026-09-11"
-   },
-   {
     "title": "Sony PMW-F55/PMW-F5 取扱説明書 software version 9.0, 4-588-305-03(2) (Sony Japan)",
     "publisher": "Sony",
     "url": "https://www.sony.jp/professional/support/manual_pdf/c_c/PMW-F55_OM_4588305032.pdf",
@@ -76,6 +314,18 @@
     "title": "Sony PMW-F5/PMW-F55 Release Note 4-473-954-12(1) (cumulative V1.12-V9.2)",
     "publisher": "Sony",
     "url": "https://www.sony.jp/ls-camera/support/download/pdf/PMW-F55_F5_V920_Release_Note.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Drivers and Software updates for PMW-F5 | Sony UK (15 packages, per-version pages)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/pmw-f5/downloads",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony UK Software: PMW-F5 Binary Package V9.20 (read in the browser 2026-09-11: PMW-F5_V920.zip, 31/10/2018)",
+    "publisher": "Sony",
+    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/pmw-f5/software/mpengb00000965",
     "accessed": "2026-09-11"
    },
    {
@@ -118,6 +368,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -152,6 +403,7 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -185,6 +437,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 180,
     "slowQuick": false,
@@ -302,6 +555,7 @@
     "aspect": "16:9",
     "codec": "SR-SStP",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.20",
     "chroma": "4:4:4",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -329,33 +583,7 @@
     "aspect": "16:9",
     "codec": "SR-SStP",
     "bitDepth": 10,
-    "chroma": "4:2:2",
-    "maxFps": 29.97,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": null,
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "S35 HD 16:9 SR-SStP SR-SQ 422 Progressive",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "SR-SStP",
-    "bitDepth": 10,
+    "firmwareIntroduced": "1.20",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -383,6 +611,7 @@
     "aspect": "16:9",
     "codec": "SR-SStP",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.20",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -410,6 +639,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -447,6 +677,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -477,6 +708,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -514,6 +746,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -544,6 +777,7 @@
     "aspect": "16:9",
     "codec": "Avid DNxHD",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -579,6 +813,7 @@
     "aspect": "16:9",
     "codec": "Avid DNxHD",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -609,6 +844,7 @@
     "aspect": "16:9",
     "codec": "Avid DNxHD",
     "bitDepth": 8,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -644,6 +880,7 @@
     "aspect": "16:9",
     "codec": "Avid DNxHD",
     "bitDepth": 8,
+    "firmwareIntroduced": "5.00",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -703,6 +940,8 @@
     "aspect": "17:9",
     "codec": "Sony RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.00",
+    "captureCondition": "2K RAW acquisition reaches 240 fps with AXS-only recording to a compatible R5 or R7. Simultaneous SxS recording uses the SxS format limit.",
     "chroma": "RAW Bayer",
     "maxFps": 240,
     "slowQuick": false,
@@ -720,9 +959,7 @@
      25,
      29.97,
      50,
-     59.94,
-     120,
-     240
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -734,6 +971,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "8.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -766,6 +1004,7 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "8.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -797,6 +1036,7 @@
     "aspect": "16:9",
     "codec": "MPEG HD422",
     "bitDepth": 8,
+    "firmwareIntroduced": "3.0",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -825,6 +1065,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.00",
     "chroma": "4:4:4",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -862,6 +1103,7 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": null,
+    "firmwareIntroduced": "9.00",
     "chroma": null,
     "maxFps": 120,
     "slowQuick": false,
@@ -889,6 +1131,7 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": null,
+    "firmwareIntroduced": "9.00",
     "chroma": null,
     "maxFps": 59.94,
     "slowQuick": false,
@@ -916,6 +1159,7 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": null,
+    "firmwareIntroduced": "9.00",
     "chroma": null,
     "maxFps": 120,
     "slowQuick": false,
@@ -943,6 +1187,7 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": null,
+    "firmwareIntroduced": "9.00",
     "chroma": null,
     "maxFps": 59.94,
     "slowQuick": false,
@@ -970,6 +1215,7 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": null,
+    "firmwareIntroduced": "9.00",
     "chroma": null,
     "maxFps": 59.94,
     "slowQuick": false,
@@ -997,6 +1243,7 @@
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "8.00",
     "chroma": "RAW",
     "maxFps": 60,
     "slowQuick": false,
@@ -1026,6 +1273,7 @@
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "8.00",
     "chroma": "RAW",
     "maxFps": 60,
     "slowQuick": false,

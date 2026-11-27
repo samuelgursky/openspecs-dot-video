@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,69 @@
    "pixelPitchUm": 5,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "r3d_raw",
+     "label": "REDCODE RAW (R3D, 16-bit RAW)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "dragoncolor2_redgamma4",
+     "label": "DRAGONcolor2 / REDgamma4",
+     "kind": "sdr",
+     "gamma": "REDgamma4",
+     "gamut": "DRAGONcolor2",
+     "firmware": null
+    },
+    {
+     "id": "legacy_rwg_log3g10",
+     "label": "REDWideGamutRGB / Log3G10 (Legacy pipeline option)",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (R3D, 16-bit RAW)",
+      "DRAGONcolor2 / REDgamma4",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Colour space / gamma are R3D metadata; nothing is baked. Legacy pipeline only; the Legacy drop-downs offer 'the same color options that firmware v6.3 did', which the RAVEN guides do not enumerate."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    },
+    {
+     "codec": "Avid DNxHR / DNxHD",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": null,
+    "monitoringOnly": null,
+    "formats": null
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 300,
   "netflixApproved": true,
@@ -47,15 +110,21 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "RED DSMC Media Operation Guide, 955-0047, REV-BA",
-    "publisher": "RED",
-    "url": "https://docs.reddigitalcinema.com/955-0047/955-0047%20Rev-BA%20%20%20RED%20PS%2C%20DSMC%20Media%20Operation%20Guide.pdf",
-    "accessed": "2026-09-10"
-   },
-   {
     "title": "RED RAVEN Firmware - release history (reddigitalcinema.com)",
     "publisher": "RED",
     "url": "https://www.reddigitalcinema.com/download/red-raven-firmware",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "RED RAVEN Operation Guide, Genlock",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0127_v7.4/Raven-Operation-Guide/en-us/Content/8_TC_Gen_Multi/Genlock.htm",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "RED DSMC Media Operation Guide, 955-0047, REV-BA",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0047/955-0047%20Rev-BA%20%20%20RED%20PS%2C%20DSMC%20Media%20Operation%20Guide.pdf",
     "accessed": "2026-09-10"
    },
    {
@@ -159,40 +228,8 @@
     "aspect": "17:9",
     "codec": "Avid DNxHR / DNxHD",
     "bitDepth": 8,
+    "firmwareIntroduced": "7.1.0.1",
     "chroma": "4:2:2",
-    "maxFps": 60,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": null,
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     47.95,
-     48,
-     50,
-     59.94,
-     60
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "REDCINE-X PRO delivery/export formats (post-production, NOT in-camera recording)",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "Delivery/export codec family",
-    "bitDepth": 10,
-    "chroma": "RGB",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -585,7 +622,8 @@
   "timecode": {
    "tcIn": true,
    "tcOut": true,
-   "genlock": null,
+   "genlock": true,
+   "genlockRequirement": "Requires a compatible DSMC2 I/O expander or DSMC2 Production Module.",
    "clockDrift": null
   }
  }

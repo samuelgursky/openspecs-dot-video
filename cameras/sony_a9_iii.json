@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,211 @@
    "pixelPitchUm": 5.93,
    "readout": "global"
   },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "movie",
+     "label": "Movie",
+     "kind": "sdr",
+     "gamma": "Movie",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "still",
+     "label": "Still",
+     "kind": "sdr",
+     "gamma": "Still",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "s_cinetone",
+     "label": "S-Cinetone",
+     "kind": "sdr",
+     "gamma": "S-Cinetone",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine1",
+     "label": "Cine1",
+     "kind": "sdr",
+     "gamma": "Cine1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine2",
+     "label": "Cine2",
+     "kind": "sdr",
+     "gamma": "Cine2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine3",
+     "label": "Cine3",
+     "kind": "sdr",
+     "gamma": "Cine3",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine4",
+     "label": "Cine4",
+     "kind": "sdr",
+     "gamma": "Cine4",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "itu709",
+     "label": "ITU709",
+     "kind": "sdr",
+     "gamma": "ITU709",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog3_sgamut3cine",
+     "label": "S-Log3 / S-Gamut3.Cine",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sgamut3",
+     "label": "S-Log3 / S-Gamut3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg1",
+     "label": "HLG1",
+     "kind": "hdr_hlg",
+     "gamma": "HLG1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg2",
+     "label": "HLG2",
+     "kind": "hdr_hlg",
+     "gamma": "HLG2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg3",
+     "label": "HLG3",
+     "kind": "hdr_hlg",
+     "gamma": "HLG3",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "creative_look",
+     "label": "Creative Look (12 looks)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC HS (H.265)",
+     "raw": false,
+     "options": [
+      "Movie",
+      "Still",
+      "S-Cinetone",
+      "Cine1",
+      "Cine2",
+      "Cine3",
+      "Cine4",
+      "ITU709",
+      "S-Log3 / S-Gamut3.Cine",
+      "S-Log3 / S-Gamut3",
+      "HLG",
+      "HLG1",
+      "HLG2",
+      "HLG3",
+      "Creative Look (12 looks)"
+     ],
+     "restrictions": "All Record Settings are 10-bit (4:2:2 or 4:2:0). The Help Guide ties no gamma or Color Mode to a format."
+    },
+    {
+     "codec": "XAVC S (H.264)",
+     "raw": false,
+     "options": [
+      "Movie",
+      "Still",
+      "S-Cinetone",
+      "Cine1",
+      "Cine2",
+      "Cine3",
+      "Cine4",
+      "ITU709",
+      "S-Log3 / S-Gamut3.Cine",
+      "S-Log3 / S-Gamut3",
+      "HLG",
+      "HLG1",
+      "HLG2",
+      "HLG3",
+      "Creative Look (12 looks)"
+     ],
+     "restrictions": "Record Setting offers 10-bit 4:2:2 and 8-bit 4:2:0 options. The Help Guide's Picture Profile, File Format and Movie Settings pages tie no gamma or Color Mode to a format or bit depth, so S-Log3 and HLG are not documented as restricted in 8-bit 4:2:0."
+    },
+    {
+     "codec": "XAVC S-I (H.264)",
+     "raw": false,
+     "options": [
+      "Movie",
+      "Still",
+      "S-Cinetone",
+      "Cine1",
+      "Cine2",
+      "Cine3",
+      "Cine4",
+      "ITU709",
+      "S-Log3 / S-Gamut3.Cine",
+      "S-Log3 / S-Gamut3",
+      "HLG",
+      "HLG1",
+      "HLG2",
+      "HLG3",
+      "Creative Look (12 looks)"
+     ],
+     "restrictions": "All Record Settings are 10-bit 4:2:2 Intra. The Help Guide ties no gamma or Color Mode to a format."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 119.88,
   "netflixApproved": false,
@@ -45,6 +250,12 @@
     "publisher": "Sony",
     "url": "https://sony.mediaroom.com/2023-11-07-Sony-Electronics-Releases-the-Alpha-9-III-the-Worlds-First-Full-Frame-Camera-with-a-Global-Shutter-System-i",
     "accessed": "2026-05-11"
+   },
+   {
+    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Movie Settings (movie)",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0412B_movie_setting.html",
+    "accessed": "2026-05-12"
    },
    {
     "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Memory cards that can be used",
@@ -65,6 +276,18 @@
     "accessed": "2026-09-11"
    },
    {
+    "title": "ILCE-9M3 Help Guide - Picture Profile (still image/movie)",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0412D_picture_profile.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "ILCE-9M3 Help Guide - HDMI Output Settings (movie)",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/201h_HDMI_output_setting.html",
+    "accessed": "2026-09-11"
+   },
+   {
     "title": "Support for ILCE-9M3 | Sony USA",
     "publisher": "Sony",
     "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-9-series/ilce-9m3",
@@ -81,24 +304,6 @@
     "publisher": "Sony",
     "url": "https://www.sony.fr/presscentre/sony-presente-lalpha-9-iii",
     "accessed": "2026-05-11"
-   },
-   {
-    "title": "ILCE-9M3 Help Guide - Matching the time code with other devices",
-    "publisher": "Sony",
-    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/211h_match_TC_other_device.html",
-    "accessed": "2026-05-12"
-   },
-   {
-    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Movie Settings (movie)",
-    "publisher": "Sony",
-    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0412B_movie_setting.html",
-    "accessed": "2026-05-12"
-   },
-   {
-    "title": "Sony Alpha 9 III (ILCE-9M3) Help Guide - Angle of view",
-    "publisher": "Sony",
-    "url": "https://helpguide.sony.net/ilc/2380/v1/en/contents/0404M_angle_of_view.html",
-    "accessed": "2026-05-12"
    },
    {
     "title": "Netflix Partner Help - Cameras & Image Capture (2026-08-09 archive.org snapshot)",

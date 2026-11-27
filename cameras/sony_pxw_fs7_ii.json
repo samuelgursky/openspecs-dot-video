@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,193 @@
    ],
    "pixelPitchUm": 5.86,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "S-Gamut3.Cine",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog2_sgamut",
+     "label": "S-Gamut/SLog2",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "S-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-Gamut3.Cine/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-Gamut3/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "std_gamma",
+     "label": "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+     "kind": "sdr",
+     "gamma": "STD1-STD6",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "hypergamma",
+     "label": "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+     "kind": "sdr",
+     "gamma": "HG1-HG4, HG7, HG8",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "user_gamma",
+     "label": "User gamma (User 1-User 5)",
+     "kind": "sdr",
+     "gamma": "User 1-5",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "slog2_custom",
+     "label": "S-Log2 (Custom gamma)",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "slog3_custom",
+     "label": "S-Log3 (Custom gamma)",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "Matrix (Custom)",
+     "firmware": null
+    },
+    {
+     "id": "mlut_burned_in",
+     "label": "Monitor LUT burned into XQD recording (Cine EI)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "fs_raw",
+     "label": "RAW output (XDCA-FS7, external recorder)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC-I",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "User gamma (User 1-User 5)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "Monitor LUT burned into XQD recording (Cine EI)"
+     ],
+     "restrictions": "Cine EI (S-Log2/S-Log3 per Color Space, optional MLUT burn-in) or Custom (Matrix with STD/HG/User/S-Log gamma); Sony prints no gamma restriction by bit depth (8-bit 4:2:0 XAVC-L included)."
+    },
+    {
+     "codec": "XAVC-L",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "User gamma (User 1-User 5)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "Monitor LUT burned into XQD recording (Cine EI)"
+     ],
+     "restrictions": "Cine EI (S-Log2/S-Log3 per Color Space, optional MLUT burn-in) or Custom (Matrix with STD/HG/User/S-Log gamma); Sony prints no gamma restriction by bit depth (8-bit 4:2:0 XAVC-L included)."
+    },
+    {
+     "codec": "MPEG HD422",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "User gamma (User 1-User 5)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "Monitor LUT burned into XQD recording (Cine EI)"
+     ],
+     "restrictions": "Cine EI (S-Log2/S-Log3 per Color Space, optional MLUT burn-in) or Custom (Matrix with STD/HG/User/S-Log gamma); Sony prints no gamma restriction by bit depth (8-bit 4:2:0 XAVC-L included)."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "User gamma (User 1-User 5)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "Monitor LUT burned into XQD recording (Cine EI)"
+     ],
+     "restrictions": "ProRes needs the XDCA-FS7 extension unit. Cine EI (S-Log2/S-Log3 per Color Space, optional MLUT burn-in) or Custom (Matrix with STD/HG/User/S-Log gamma); Sony prints no gamma restriction by bit depth (8-bit 4:2:0 XAVC-L included)."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "S-Gamut/SLog2",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "User gamma (User 1-User 5)",
+      "S-Log2 (Custom gamma)",
+      "S-Log3 (Custom gamma)",
+      "Monitor LUT burned into XQD recording (Cine EI)"
+     ],
+     "restrictions": "ProRes needs the XDCA-FS7 extension unit. Cine EI (S-Log2/S-Log3 per Color Space, optional MLUT burn-in) or Custom (Matrix with STD/HG/User/S-Log gamma); Sony prints no gamma restriction by bit depth (8-bit 4:2:0 XAVC-L included)."
+    },
+    {
+     "codec": "FS RAW",
+     "raw": true,
+     "options": [
+      "RAW output (XDCA-FS7, external recorder)"
+     ],
+     "restrictions": "Cine EI mode only; needs XDCA-FS7 + external recorder."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 240,
@@ -71,6 +258,12 @@
     "accessed": "2026-09-22"
    },
    {
+    "title": "Sony PXW-FS7 / FS7 II Workflow",
+    "publisher": "Sony",
+    "url": "https://pro.sony/en_BG/products/handheld-camcorders/broadcast-pxwfs7-pxwfs7m2-workflow",
+    "accessed": "2026-11-27"
+   },
+   {
     "title": "Sony Japan catalog PXW-FS7M2 / PXW-FS7M2K (2017.1)",
     "publisher": "Sony",
     "url": "https://www.sony.jp/professional/support/catalog_pdf/c_c/PXW-FS7M2_1701.pdf",
@@ -92,12 +285,6 @@
     "title": "Sony AP PXW-FS7M2 downloads",
     "publisher": "Sony",
     "url": "https://www.sony-asia.com/electronics/support/professional-camcorders-handheld-camcorders/pxw-fs7m2/downloads",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "Sony Japan FS7 II 機器アップデートファームウェア",
-    "publisher": "Sony",
-    "url": "https://www.sony.jp/ls-camera/update/pxw-fs7m2.html",
     "accessed": "2026-09-11"
    },
    {
@@ -461,15 +648,16 @@
     "mbpsByFps": null
    },
    {
-    "mode": "External RAW output via XDCA-FS7",
+    "mode": "4K RAW via XDCA-FS7",
     "width": 4096,
     "height": 2160,
     "areaMm": null,
     "aspect": "17:9",
     "codec": "FS RAW",
     "bitDepth": 12,
+    "captureCondition": "Connect the XDCA-FS7 and a compatible external RAW recorder. 4K RAW output reaches 59.94p.",
     "chroma": "RAW",
-    "maxFps": 240,
+    "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -484,11 +672,7 @@
      25,
      29.97,
      50,
-     59.94,
-     100,
-     120,
-     200,
-     240
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -575,6 +759,35 @@
      59.94
     ],
     "mbpsByFps": null
+   },
+   {
+    "mode": "2K RAW via XDCA-FS7",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "FS RAW",
+    "bitDepth": 12,
+    "captureCondition": "Connect the XDCA-FS7 and a compatible RAW recorder. 2K RAW supports 120/240 fps in NTSC areas and 100/200 fps in PAL areas.",
+    "chroma": "RAW",
+    "maxFps": 240,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
    }
   ],
   "url": "https://www.openspecs.video/cameras/sony_pxw_fs7_ii",
@@ -582,6 +795,7 @@
    "tcIn": true,
    "tcOut": true,
    "genlock": true,
+   "genlockRequirement": "Requires the optional XDCA-FS7 extension unit or CBK-FS7BK build-up kit.",
    "clockDrift": null
   }
  }

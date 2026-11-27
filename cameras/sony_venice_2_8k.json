@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,107 @@
    ],
    "pixelPitchUm": 4.17,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "S-Gamut3.Cine",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-Gamut3.Cine/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-Gamut3/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "acescct",
+     "label": "ACEScct",
+     "kind": "log",
+     "gamma": "ACEScct",
+     "gamut": "ACES AP1",
+     "firmware": null
+    },
+    {
+     "id": "hlg_natural",
+     "label": "HLG(Natural)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_live",
+     "label": "HLG(Live)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "rec2020_user_gamma",
+     "label": "Rec.2020/User Gamma",
+     "kind": "sdr",
+     "gamma": "User Gamma",
+     "gamut": "Rec.2020",
+     "firmware": null
+    },
+    {
+     "id": "rec709_user_gamma",
+     "label": "Rec.709/User Gamma",
+     "kind": "sdr",
+     "gamma": "User Gamma",
+     "gamut": "Rec.709",
+     "firmware": null
+    },
+    {
+     "id": "look_burned_in",
+     "label": "Look (burned into ProRes recording)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "xocn_raw",
+     "label": "X-OCN (16-bit scene linear)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
+     "raw": true,
+     "options": [
+      "X-OCN (16-bit scene linear)"
+     ],
+     "restrictions": null
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube",
+     ".art",
+     ".cdl"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,
@@ -59,6 +160,18 @@
     "accessed": "2026-05-12"
    },
    {
+    "title": "Sony VENICE 2 Brochure / Recording Format Tables",
+    "publisher": "Sony",
+    "url": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "Sony X-OCN Recording Format Technology",
+    "publisher": "Sony",
+    "url": "https://pro.sony/ue_US/technology/recording-formats/technology-xocn",
+    "accessed": "2026-05-12"
+   },
+   {
     "title": "Sony VENICE 2 MPC-3628/MPC-3626 Operating Instructions, Firmware Version 1.0, 5-037-217-11 (1)",
     "publisher": "Sony",
     "url": "http://web.archive.org/web/20220516011145id_/https://pro.sony/support/res/manuals/5037/380521b096766b82849287ab158a9c02/50372171M.pdf",
@@ -66,21 +179,9 @@
     "archived": true
    },
    {
-    "title": "Sony VENICE 2 Brochure / Recording Format Tables",
-    "publisher": "Sony",
-    "url": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf",
-    "accessed": "2026-05-12"
-   },
-   {
     "title": "VENICE 2 Media Requirement Table - Resolution / Frame Rate / Codec Record Times",
     "publisher": "Sony",
     "url": "https://sony-cinematography.com/articles/venice-2-media-requirement-table-resolution-frame-rate-codec-record-times/",
-    "accessed": "2026-05-12"
-   },
-   {
-    "title": "Sony X-OCN Recording Format Technology",
-    "publisher": "Sony",
-    "url": "https://pro.sony/ue_US/technology/recording-formats/technology-xocn",
     "accessed": "2026-05-12"
    },
    {
@@ -96,11 +197,10 @@
     "accessed": "2026-09-11"
    },
    {
-    "title": "Sony VENICE 2 MPC-3628/MPC-3626 Operating Instructions, Firmware version 3.0, 5-037-217-44 (1)",
+    "title": "Sony VENICE 2 Operating Instructions, AXS card support tables for MPC-3628",
     "publisher": "Sony",
-    "url": "http://web.archive.org/web/20250504041053id_/https://pro.sony/support/res/manuals/5037/1405945ac718a0e62b844a486f3daf6f/50372174M.pdf",
-    "accessed": "2026-09-11",
-    "archived": true
+    "url": "https://pro.sony/support/res/manuals/5037/1405945ac718a0e62b844a486f3daf6f/50372174M.pdf",
+    "accessed": "2026-11-27"
    },
    {
     "title": "Netflix Partner Help - Cameras and Image Capture Requirements and Best Practices",
@@ -121,16 +221,14 @@
     "aspect": "3:2",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "captureCondition": "X-OCN XT, ST and LT reach 30 fps with qualifying AXS media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 5345, ST 3658 and LT 2155 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     797,
-     5345
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -154,16 +252,15 @@
     "aspect": "17:9",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.00",
+    "captureCondition": "X-OCN XT is confirmed through 30 fps in Sony’s AXS card table. X-OCN ST and LT reach 48 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 4233, ST 2897 and LT 1706 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 48,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     849,
-     4233
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -188,16 +285,14 @@
     "aspect": "17:9",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "captureCondition": "X-OCN XT is confirmed through 30 fps in Sony’s AXS card table. X-OCN ST and LT reach 60 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 3861, ST 2642 and LT 1556 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     849,
-     6606
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -224,16 +319,15 @@
     "aspect": "2.39:1",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.00",
+    "captureCondition": "X-OCN XT is confirmed through 50 fps in Sony’s AXS card table. X-OCN ST and LT reach 72 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 3079, ST 2107 and LT 1241 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 72,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     849,
-     5268
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -245,9 +339,7 @@
      29.97,
      47.95,
      50,
-     59.94,
-     66,
-     72
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -262,16 +354,15 @@
     "aspect": "16:9",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.00",
+    "captureCondition": "X-OCN XT is confirmed through 30 fps in Sony’s AXS card table. X-OCN ST and LT reach 48 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 4233, ST 2897 and LT 1706 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 48,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     797,
-     4233
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -295,16 +386,14 @@
     "aspect": "16:9",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "captureCondition": "X-OCN XT is confirmed through 30 fps in Sony’s AXS card table. X-OCN ST and LT reach 60 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 3861, ST 2642 and LT 1556 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     797,
-     6606
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -330,16 +419,14 @@
     "aspect": "6:5",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "captureCondition": "X-OCN XT, ST and LT reach 48 fps with qualifying AXS media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 3040, ST 2080 and LT 1225 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 48,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     797,
-     3040
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -364,16 +451,15 @@
     "aspect": "4:3",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.00",
+    "captureCondition": "X-OCN XT, ST and LT reach 60 fps with qualifying AXS media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 2676, ST 1832 and LT 1079 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     797,
-     6691
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -400,16 +486,14 @@
     "aspect": "17:9",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "captureCondition": "X-OCN XT is confirmed through 75 fps in Sony’s AXS card table. X-OCN ST and LT reach 90 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 1919, ST 1313 and LT 773 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 90,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     773,
-     4796
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -421,12 +505,7 @@
      29.97,
      47.95,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -441,16 +520,15 @@
     "aspect": "2.39:1",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.00",
+    "captureCondition": "X-OCN XT is confirmed through 110 fps in Sony’s AXS card table. X-OCN ST and LT reach 120 fps with qualifying media. At 120 fps, ST requires S66; LT accepts S48 or S66. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 1446, ST 990 and LT 583 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     583,
-     4778
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -462,16 +540,7 @@
      29.97,
      47.95,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -486,16 +555,14 @@
     "aspect": "16:9",
     "codec": "X-OCN XT / X-OCN ST / X-OCN LT",
     "bitDepth": 16,
+    "captureCondition": "X-OCN XT is confirmed through 75 fps in Sony’s AXS card table. X-OCN ST and LT reach 90 fps with qualifying media. At Base ISO 3200, Select FPS begins at 8 fps. Sony’s 23.98/24p nominal bitrates are XT 1919, ST 1313 and LT 773 Mbps.",
     "chroma": "RAW Bayer",
     "maxFps": 90,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     773,
-     4796
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -506,12 +573,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90
+     59.94
     ],
     "mbpsByFps": null
    }

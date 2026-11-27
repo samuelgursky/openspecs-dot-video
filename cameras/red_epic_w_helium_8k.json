@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,94 @@
    "pixelPitchUm": 3.65,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": "Log3G10",
+   "gamut": "REDWideGamutRGB",
+   "nativeColorSpace": "REDWideGamutRGB",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "r3d_raw",
+     "label": "REDCODE RAW (R3D) - IPP2 REDWideGamutRGB / Log3G10",
+     "kind": "raw",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": "6.4"
+    },
+    {
+     "id": "ipp2_primary_only",
+     "label": "IPP2 Baked-in Settings: Primary Only (REDWideGamutRGB / Log3G10)",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": "6.4"
+    },
+    {
+     "id": "ipp2_all_settings_sdr",
+     "label": "IPP2 Baked-in Settings: All Image Settings (SDR)",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": "6.4"
+    },
+    {
+     "id": "legacy_rwg_log3g10",
+     "label": "REDWideGamutRGB / Log3G10 (Legacy pipeline option)",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (R3D) - IPP2 REDWideGamutRGB / Log3G10",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "RWG / Log3G10 in IPP2 mode (fixed); in Legacy mode the chosen colour space / gamma is metadata. The Output Summary records the 3D LUT and IPP2 Output Color Space as R3D metadata; nothing is baked."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": [
+      "IPP2 Baked-in Settings: Primary Only (REDWideGamutRGB / Log3G10)",
+      "IPP2 Baked-in Settings: All Image Settings (SDR)",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "IPP2 mode: Baked-in Settings Primary Only or All Image Settings; All Image Settings applies only to 2K ProRes / 2K DNxHD/HR (with 4K selected it turns red/yellow and is NOT applied). All Image Settings also offers an HDR tone curve; the guide does not name the HDR transfer function, so it is not listed as an encoding. Legacy mode: the selected Color Space / Gamma Curve is applied to the file (Output Summary); only RWG / Log3G10 of the Legacy set is named in RED's EPIC-W documents."
+    },
+    {
+     "codec": "Avid DNxHR",
+     "raw": false,
+     "options": [
+      "IPP2 Baked-in Settings: Primary Only (REDWideGamutRGB / Log3G10)",
+      "IPP2 Baked-in Settings: All Image Settings (SDR)",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "IPP2 mode: Baked-in Settings Primary Only or All Image Settings; All Image Settings applies only to 2K ProRes / 2K DNxHD/HR (with 4K selected it turns red/yellow and is NOT applied). All Image Settings also offers an HDR tone curve; the guide does not name the HDR transfer function, so it is not listed as an encoding. Legacy mode: the selected Color Space / Gamma Curve is applied to the file (Output Summary); only RWG / Log3G10 of the Legacy set is named in RED's EPIC-W documents."
+    },
+    {
+     "codec": "Avid DNxHR / DNxHD",
+     "raw": false,
+     "options": [
+      "IPP2 Baked-in Settings: Primary Only (REDWideGamutRGB / Log3G10)",
+      "IPP2 Baked-in Settings: All Image Settings (SDR)",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "IPP2 mode: Baked-in Settings Primary Only or All Image Settings; All Image Settings applies only to 2K ProRes / 2K DNxHD/HR (with 4K selected it turns red/yellow and is NOT applied). All Image Settings also offers an HDR tone curve; the guide does not name the HDR transfer function, so it is not listed as an encoding. Legacy mode: the selected Color Space / Gamma Curve is applied to the file (Output Summary); only RWG / Log3G10 of the Legacy set is named in RED's EPIC-W documents."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": null
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 300,
   "netflixApproved": true,
@@ -45,6 +133,24 @@
     "publisher": "RED",
     "url": "https://docs.reddigitalcinema.com/955-0138_v7.4/EPIC-W_HELIUM_7_4/en-us/Content/A_TechSpecs/Specs_EPIC-W_8KS35.htm",
     "accessed": "2026-09-11"
+   },
+   {
+    "title": "RED EPIC-W Firmware",
+    "publisher": "RED",
+    "url": "https://www.reddigitalcinema.com/download/red-epic-w-firmware",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "EPIC-W HELIUM Operation Guide V7.4 - Image Pipeline",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0138_v7.4/EPIC-W_HELIUM_7_4/en-us/Content/5_Advanced_Menus/Image/ImagePipline.htm",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "RED EPIC-W HELIUM 8K Operation Guide, Genlock",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0138_v7.4/EPIC-W_HELIUM_7_4/en-us/Content/8_TC_Gen_Multi/Genlock.htm",
+    "accessed": "2026-11-27"
    },
    {
     "title": "RED EPIC-W/WEAPON Operation Guide - ISO Menu",
@@ -77,27 +183,9 @@
     "accessed": "2026-09-11"
    },
    {
-    "title": "RED EPIC-W Firmware",
-    "publisher": "RED",
-    "url": "https://www.reddigitalcinema.com/download/red-epic-w-firmware",
-    "accessed": "2026-09-11"
-   },
-   {
     "title": "EPIC-W 8K S35 Formats (V7.4 REV-A)",
     "publisher": "RED",
     "url": "https://docs.reddigitalcinema.com/955-0138_v7.4/EPIC-W_HELIUM_7_4/en-us/Content/5_Advanced_Menus/1_Settings/Project/FormatHELIUM.htm",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "DSMC Media Operation Guide 955-0047 REV-BA - RED EPIC-W 8K S35 REDCODE",
-    "publisher": "RED",
-    "url": "https://docs.red.com/955-0047/MediaOperationGuide/Content/B_REDCODE/EPIC-W_REDCODE.htm",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "EPIC-W HELIUM Operation Guide V7.4 - Image Pipeline",
-    "publisher": "RED",
-    "url": "https://docs.reddigitalcinema.com/955-0138_v7.4/EPIC-W_HELIUM_7_4/en-us/Content/5_Advanced_Menus/Image/ImagePipline.htm",
     "accessed": "2026-09-11"
    },
    {
@@ -133,7 +221,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -161,7 +254,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -222,7 +320,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -260,38 +363,6 @@
     "mbpsByFps": null
    },
    {
-    "mode": "REDCINE-X PRO delivery/export formats (NOT AN IN-CAMERA RECORDING MODE)",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "Delivery/export codec family",
-    "bitDepth": 10,
-    "chroma": "RGB",
-    "maxFps": 60,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": null,
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     47.95,
-     48,
-     50,
-     59.94,
-     60
-    ],
-    "mbpsByFps": null
-   },
-   {
     "mode": "8K 2.4:1",
     "width": 8192,
     "height": 3456,
@@ -315,7 +386,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -343,7 +419,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -371,7 +452,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -729,7 +815,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -757,7 +848,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -1031,6 +1127,7 @@
    "tcIn": true,
    "tcOut": true,
    "genlock": true,
+   "genlockRequirement": "Requires a compatible DSMC2 I/O expander or DSMC2 Production Module.",
    "clockDrift": null
   }
  }

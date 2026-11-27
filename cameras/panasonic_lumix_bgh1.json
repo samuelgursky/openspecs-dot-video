@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,102 @@
    "widthMm": 17.3,
    "heightMm": 13,
    "diagonalMm": 21.64,
-   "photosites": [
-    null,
-    null
-   ],
+   "photosites": null,
    "pixelPitchUm": null,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "V-Log L",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": "V-Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (8 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d2",
+     "label": "Cinelike D2",
+     "kind": "sdr",
+     "gamma": "Cinelike D2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v2",
+     "label": "Cinelike V2",
+     "kind": "sdr",
+     "gamma": "Cinelike V2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log_l",
+     "label": "V-Log L",
+     "kind": "log",
+     "gamma": "V-Log L",
+     "gamut": "V-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "Hybrid Log Gamma",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Photo Style (8 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log L",
+      "Hybrid Log Gamma"
+     ],
+     "restrictions": "Hybrid Log Gamma only in 10-bit 4:2:2 qualities (special-video table p.129-130 marks no 8-bit quality); 8-bit MOV/MP4 qualities carry the other Photo Styles."
+    },
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Photo Style (8 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log L",
+      "Hybrid Log Gamma"
+     ],
+     "restrictions": "All 10-bit 4:2:0 and marked HLG-capable."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".vlt"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 240,

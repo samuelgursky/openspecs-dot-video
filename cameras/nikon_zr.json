@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,18 +22,157 @@
    "widthMm": 35.9,
    "heightMm": 23.9,
    "diagonalMm": 43.13,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     6048,
     4032
    ],
    "pixelPitchUm": 5.94,
+   "pixelPitchCalculated": true,
    "readout": "CMOS sensor with electronic shutter only; readout architecture not published by Nikon; not a global shutter (Nikon USA ZR product page)"
+  },
+  "colorScience": {
+   "logCurve": "N-Log",
+   "gamut": "BT.2020",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "sdr_bt709",
+     "label": "SDR",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "picture_control",
+     "label": "Picture Control",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_bt2100",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "BT.2100",
+     "firmware": null
+    },
+    {
+     "id": "nlog_bt2020",
+     "label": "N-Log",
+     "kind": "log",
+     "gamma": "N-Log",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "nikon_raw",
+     "label": "RAW video (N-RAW / ProRes RAW HQ)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "log3g10_rwg",
+     "label": "Log3G10 (R3D NE)",
+     "kind": "raw",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "R3D NE",
+     "raw": true,
+     "options": [
+      "Log3G10 (R3D NE)"
+     ],
+     "restrictions": "Tone mode fixed at [Log3G10]; tone-mode selection is not available. 3D LUTs (Log3G10 / imported CUBE) apply to the shooting display only. Shooting mode fixed at M; auto ISO unavailable."
+    },
+    {
+     "codec": "N-RAW",
+     "raw": true,
+     "options": [
+      "RAW video (N-RAW / ProRes RAW HQ)",
+      "SDR",
+      "N-Log"
+     ],
+     "restrictions": "Tone mode [SDR] or [N-Log]; HLG not offered. RAW data is processed post-production; Nikon's colour-space table covers H.265/H.264 files only. Active D-Lighting, High ISO NR, Diffraction compensation, Skin softening and Electronic VR unavailable."
+    },
+    {
+     "codec": "Apple ProRes RAW HQ",
+     "raw": true,
+     "options": [
+      "RAW video (N-RAW / ProRes RAW HQ)",
+      "SDR",
+      "N-Log"
+     ],
+     "restrictions": "Tone mode [SDR] or [N-Log]; HLG not offered. RAW data is processed post-production."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "SDR",
+      "Picture Control",
+      "N-Log"
+     ],
+     "restrictions": "Tone mode [SDR] or [N-Log] only; HLG is H.265 10-bit only. Picture Controls apply in SDR. Nikon's colour-space table does not list ProRes 422 HQ."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "SDR",
+      "Picture Control",
+      "HLG",
+      "N-Log"
+     ],
+     "restrictions": "[H.265 10-bit (MOV)] (4:2:2) offers SDR, HLG and N-Log; [H.265 8-bit (MOV)] (4:2:0) is fixed at SDR with no tone-mode selection."
+    },
+    {
+     "codec": "H.264/AVC",
+     "raw": false,
+     "options": [
+      "SDR",
+      "Picture Control"
+     ],
+     "restrictions": "[H.264 8-bit (MP4)] is fixed at SDR (BT.709); no tone-mode selection."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 239.76,
   "netflixApproved": false,
   "lastVerified": "2026-09-09",
   "sources": [
+   {
+    "title": "Nikon ZR Reference Guide - Specifications",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/zr/en/15-08.html",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "Nikon ZR Reference Guide - Video file types",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/zr/en/19-01.html",
+    "accessed": "2026-09-09"
+   },
    {
     "title": "Nikon releases the ZR, a full-frame sensor camera from the Z CINEMA series born from synergy with RED",
     "publisher": "Nikon",
@@ -50,18 +189,6 @@
     "title": "Nikon RED ZR product page",
     "publisher": "Nikon",
     "url": "https://www.nikonusa.com/p/zr/2006/overview",
-    "accessed": "2026-09-09"
-   },
-   {
-    "title": "Nikon ZR Reference Guide - Specifications",
-    "publisher": "Nikon",
-    "url": "https://onlinemanual.nikonimglib.com/zr/en/15-08.html",
-    "accessed": "2026-09-09"
-   },
-   {
-    "title": "Nikon ZR Reference Guide - Video file types",
-    "publisher": "Nikon",
-    "url": "https://onlinemanual.nikonimglib.com/zr/en/19-01.html",
     "accessed": "2026-09-09"
    },
    {

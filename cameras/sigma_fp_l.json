@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,85 @@
    "widthMm": 36,
    "heightMm": 24,
    "diagonalMm": 43.27,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     9520,
     6328
    ],
    "pixelPitchUm": 3.78,
+   "pixelPitchCalculated": true,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "color_mode",
+     "label": "Color Mode (16 modes)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinemadng",
+     "label": "CinemaDNG (8/10/12-bit)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "HDMI RAW output",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "CinemaDNG",
+     "raw": true,
+     "options": [
+      "CinemaDNG (8/10/12-bit)"
+     ],
+     "restrictions": "Color Mode is not baked in (applied only for in-camera viewing). CinemaDNG cannot be combined with HDR, Electronic Stabilization or Director's Viewfinder; Color Shading Correction is unavailable."
+    },
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Color Mode (16 modes)"
+     ],
+     "restrictions": "MOV H.264 (ALL-I / GOP), 8-bit; the Color Mode is rendered into the file. No log or HDR gamma exists on this body."
+    },
+    {
+     "codec": "RAW",
+     "raw": true,
+     "options": [
+      "HDMI RAW output"
+     ],
+     "restrictions": "HDMI output to an external recorder only; not recorded in the camera."
+    },
+    {
+     "codec": "Uncompressed HDMI",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": false,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 119.88,
@@ -47,6 +120,12 @@
     "accessed": "2026-09-11"
    },
    {
+    "title": "SIGMA fp L Firmware Download",
+    "publisher": "Sigma",
+    "url": "https://www.sigma-global.com/en/support/firmware/fpl/",
+    "accessed": "2026-09-11"
+   },
+   {
     "title": "SIGMA fp / fp L Recommended Media Compatibility Chart",
     "publisher": "Sigma",
     "url": "https://www.sigma-global.com/en/cameras/download/fp_recommend_list_en.pdf",
@@ -63,12 +142,6 @@
     "publisher": "Sigma",
     "url": "https://www.sigma-global.com/en/news/2021/03/25/13511/",
     "accessed": "2026-05-11"
-   },
-   {
-    "title": "SIGMA fp L Firmware Download",
-    "publisher": "Sigma",
-    "url": "https://www.sigma-global.com/en/support/firmware/fpl/",
-    "accessed": "2026-09-11"
    },
    {
     "title": "SIGMA ELECTRONIC VIEWFINDER EVF-11 (Manual)",
@@ -104,7 +177,7 @@
   ],
   "modes": [
    {
-    "mode": "Internal CinemaDNG UHD 4K 8/10/12-bit",
+    "mode": "Internal CinemaDNG UHD 4K 12-bit",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -118,7 +191,7 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1600,
+     2400,
      3020
     ],
     "mbpsScalesWithFps": null,
@@ -131,10 +204,15 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 2420,
+     "25": 2520,
+     "23.976": 2400,
+     "29.97": 3020
+    }
    },
    {
-    "mode": "Internal CinemaDNG FHD 8/10/12-bit",
+    "mode": "Internal CinemaDNG FHD 12-bit",
     "width": 1920,
     "height": 1080,
     "areaMm": null,
@@ -142,13 +220,13 @@
     "codec": "CinemaDNG",
     "bitDepth": 12,
     "chroma": "RAW",
-    "maxFps": 119.88,
+    "maxFps": 100,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     410,
+     610,
      2540
     ],
     "mbpsScalesWithFps": null,
@@ -163,10 +241,18 @@
      48,
      50,
      59.94,
-     100,
-     119.88
+     100
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 610,
+     "25": 640,
+     "48": 1220,
+     "50": 1270,
+     "100": 2540,
+     "23.976": 610,
+     "29.97": 760,
+     "59.94": 1530
+    }
    },
    {
     "mode": "Internal MOV H.264 UHD 4K ALL-I/GOP",
@@ -258,7 +344,7 @@
     "mbpsByFps": null
    },
    {
-    "mode": "External HDMI 4:2:2 8-bit",
+    "mode": "External HDMI 4:2:2 8-bit UHD 4K",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
@@ -266,7 +352,194 @@
     "codec": "Uncompressed HDMI",
     "bitDepth": 8,
     "chroma": "4:2:2",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Internal CinemaDNG UHD 4K 10-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG",
+    "bitDepth": 10,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     2000,
+     2500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 2010,
+     "25": 2090,
+     "23.976": 2000,
+     "29.97": 2500
+    }
+   },
+   {
+    "mode": "Internal CinemaDNG UHD 4K 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG",
+    "bitDepth": 8,
+    "chroma": "RAW",
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1600,
+     2000
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": {
+     "24": 1610,
+     "25": 1670,
+     "23.976": 1600,
+     "29.97": 2000
+    }
+   },
+   {
+    "mode": "Internal CinemaDNG FHD 10-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG",
+    "bitDepth": 10,
+    "chroma": "RAW",
     "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     510,
+     2540
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     48,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "24": 510,
+     "25": 530,
+     "48": 1020,
+     "50": 1060,
+     "100": 2120,
+     "23.976": 510,
+     "29.97": 640,
+     "59.94": 1280,
+     "119.88": 2540
+    }
+   },
+   {
+    "mode": "Internal CinemaDNG FHD 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "CinemaDNG",
+    "bitDepth": 8,
+    "chroma": "RAW",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     410,
+     2050
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     48,
+     50,
+     59.94,
+     100,
+     119.88
+    ],
+    "mbpsByFps": {
+     "24": 410,
+     "25": 430,
+     "48": 820,
+     "50": 850,
+     "100": 1710,
+     "23.976": 410,
+     "29.97": 510,
+     "59.94": 1020,
+     "119.88": 2050
+    }
+   },
+   {
+    "mode": "External HDMI 4:2:2 8-bit FHD",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -283,7 +556,30 @@
      29.97,
      48,
      50,
-     59.94,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External HDMI 4:2:2 8-bit FHD 1.67× crop",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI",
+    "bitDepth": 8,
+    "chroma": "4:2:2",
+    "maxFps": 119.88,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
      100,
      119.88
     ],

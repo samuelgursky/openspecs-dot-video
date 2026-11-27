@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,180 @@
    ],
    "pixelPitchUm": 6.4,
    "readout": "progressive single-sensor CMOS readout"
+  },
+  "colorScience": {
+   "logCurve": "Canon Log",
+   "gamut": "Cinema Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "canon_log",
+     "label": "Canon Log (CF card)",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "canon_log_bt709",
+     "label": "Canon Log / BT. 709 (3G-SDI output)",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "canon_log_dci_p3_plus",
+     "label": "Canon Log / DCI-P3+ (3G-SDI output)",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "DCI-P3+",
+     "firmware": "1.0.4.1.00"
+    },
+    {
+     "id": "canon_log_cinema_gamut",
+     "label": "Canon Log / C. Gamut (3G-SDI output)",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "Cinema Gamut",
+     "firmware": "1.0.4.1.00"
+    },
+    {
+     "id": "canon_log_bt2020",
+     "label": "Canon Log / BT. 2020 (3G-SDI output)",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "BT.2020",
+     "firmware": "1.0.6.1.00"
+    },
+    {
+     "id": "eos_std",
+     "label": "EOS Std.",
+     "kind": "sdr",
+     "gamma": "EOS Std.",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_1",
+     "label": "Normal 1",
+     "kind": "sdr",
+     "gamma": "Normal 1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_2",
+     "label": "Normal 2",
+     "kind": "sdr",
+     "gamma": "Normal 2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_3",
+     "label": "Normal 3",
+     "kind": "sdr",
+     "gamma": "Normal 3 (ITU-R BT.709)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_4",
+     "label": "Normal 4",
+     "kind": "sdr",
+     "gamma": "Normal 4",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine_1",
+     "label": "Cine 1",
+     "kind": "sdr",
+     "gamma": "Cine 1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine_2",
+     "label": "Cine 2",
+     "kind": "sdr",
+     "gamma": "Cine 2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "canon_raw",
+     "label": "Canon RAW (developed in Cinema RAW Development)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon Cinema RAW",
+     "raw": true,
+     "options": [
+      "Canon RAW (developed in Cinema RAW Development)"
+     ],
+     "restrictions": "External recorder via 3G-SDI; 4K RAW mode. Developed in Cinema RAW Development."
+    },
+    {
+     "codec": "Canon Cinema HRAW",
+     "raw": true,
+     "options": [
+      "Canon RAW (developed in Cinema RAW Development)"
+     ],
+     "restrictions": "External recorder via 3G-SDI; HRAW (4096x1080 / 3840x1080, 62-120P). Developed in Cinema RAW Development."
+    },
+    {
+     "codec": "RGB 4:4:4 uncompressed",
+     "raw": false,
+     "options": [
+      "Canon Log / BT. 709 (3G-SDI output)",
+      "Canon Log / DCI-P3+ (3G-SDI output)",
+      "Canon Log / C. Gamut (3G-SDI output)",
+      "Canon Log / BT. 2020 (3G-SDI output)"
+     ],
+     "restrictions": "2K RGB 4:4:4 12/10-bit over 3G-SDI to an external recorder: always Canon Log gamma (manual p.58, p.145); colour space per [Color Space]. BT.2020 from firmware 1.0.6.1.00."
+    },
+    {
+     "codec": "YCbCr 4:2:2 uncompressed",
+     "raw": false,
+     "options": [
+      "Canon Log / BT. 709 (3G-SDI output)",
+      "Canon Log / DCI-P3+ (3G-SDI output)",
+      "Canon Log / C. Gamut (3G-SDI output)",
+      "Canon Log / BT. 2020 (3G-SDI output)"
+     ],
+     "restrictions": "2K YCC 4:2:2 10-bit over 3G-SDI (slow & fast motion mode): always Canon Log gamma; colour space per [Color Space]."
+    },
+    {
+     "codec": "MPEG-2 Long GOP",
+     "raw": false,
+     "options": [
+      "Canon Log (CF card)",
+      "EOS Std.",
+      "Normal 1",
+      "Normal 2",
+      "Normal 3",
+      "Normal 4",
+      "Cine 1",
+      "Cine 2"
+     ],
+     "restrictions": "CF-card MXF (50 Mbps 4:2:2 / 35 Mbps 4:2:0, 8-bit): CINEMA Locked gives Canon Log; otherwise the custom picture gamma. Wide DR is not a recording gamma on this body. BT.2020 recording to CF is not supported (firmware 1.0.6.1.00 notes)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,
@@ -607,6 +781,7 @@
     "aspect": "512:135",
     "codec": "Canon Cinema RAW",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.4.1.00",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,

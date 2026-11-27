@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,111 @@
    "widthMm": 43.8,
    "heightMm": 32.9,
    "diagonalMm": 54.78,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     11648,
     8736
    ],
    "pixelPitchUm": 3.76,
+   "pixelPitchCalculated": true,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "F-Log2",
+   "gamut": "F-Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "film_simulation",
+     "label": "Film Simulation (14 modes)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "flog_fgamut",
+     "label": "F-Log",
+     "kind": "log",
+     "gamma": "F-Log",
+     "gamut": "F-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "flog2_fgamut",
+     "label": "F-Log2",
+     "kind": "log",
+     "gamma": "F-Log2",
+     "gamut": "F-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "flog2c_fgamutc",
+     "label": "F-Log2 C",
+     "kind": "log",
+     "gamma": "F-Log2 C",
+     "gamut": "F-Gamut C",
+     "firmware": "2.30"
+    },
+    {
+     "id": "hlg_bt2100",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "ITU-R BT.2100",
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "HDMI RAW output",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Apple ProRes 422 family / H.265 (mode-dependent)",
+     "raw": false,
+     "options": [
+      "Film Simulation (14 modes)",
+      "F-Log",
+      "F-Log2",
+      "F-Log2 C",
+      "HLG"
+     ],
+     "restrictions": "Fujifilm's Owner's Manual states only that the file type and compression options vary with MOVIE MODE, HIGH SPEED REC and F-Log/HLG RECORDING; it prints no gamma-by-codec table, so the list is every gamma the movie menu offers and this row's codecs are not individually confirmed for each. ProRes and H.265 record 10-bit."
+    },
+    {
+     "codec": "Apple ProRes 422 family / H.265 / H.264 (mode-dependent)",
+     "raw": false,
+     "options": [
+      "Film Simulation (14 modes)",
+      "F-Log",
+      "F-Log2",
+      "F-Log2 C",
+      "HLG"
+     ],
+     "restrictions": "Fujifilm's Owner's Manual states only that the file type and compression options vary with MOVIE MODE, HIGH SPEED REC and F-Log/HLG RECORDING; it prints no gamma-by-codec table, so the list is every gamma the movie menu offers and this row's codecs are not individually confirmed for each. H.264 modes record 8-bit 4:2:0; H.265 and ProRes record 10-bit."
+    },
+    {
+     "codec": "HDMI RAW output (Apple ProRes RAW / Blackmagic RAW recorder-dependent)",
+     "raw": true,
+     "options": [
+      "HDMI RAW output"
+     ],
+     "restrictions": "External recorder only (HDMI RAW); the camera can meanwhile record film simulation footage to its card per the F-Log/HLG RECORDING setting. ISO is restricted during RAW output."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": null,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,

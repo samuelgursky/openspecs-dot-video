@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,136 @@
    ],
    "pixelPitchUm": 5.93,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "V-Log",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (11 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d2",
+     "label": "Cinelike D2",
+     "kind": "sdr",
+     "gamma": "Cinelike D2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v2",
+     "label": "Cinelike V2",
+     "kind": "sdr",
+     "gamma": "Cinelike V2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log",
+     "label": "V-Log",
+     "kind": "log",
+     "gamma": "V-Log",
+     "gamut": "V-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "real_time_lut",
+     "label": "REAL TIME LUT",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like2100_hlg",
+     "label": "Like2100(HLG)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like2100_hlg_full",
+     "label": "Like2100(HLG) Full Range",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (full range)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)",
+     "kind": "raw",
+     "gamma": "V-Log (monitoring and grading reference)",
+     "gamut": "V-Gamut",
+     "firmware": "2.0"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Photo Style (11 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "REAL TIME LUT",
+      "Like2100(HLG)",
+      "Like2100(HLG) Full Range"
+     ],
+     "restrictions": "All 10-bit 4:2:0. Like2100(HLG) and its Full Range variant need Creative Video mode and a 10-bit quality."
+    },
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Photo Style (11 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "REAL TIME LUT",
+      "Like2100(HLG)",
+      "Like2100(HLG) Full Range"
+     ],
+     "restrictions": "Like2100(HLG) variants only in the 10-bit 4:2:2 MOV qualities, not in the 8-bit MP4 qualities. Like2100(HLG) and its Full Range variant need Creative Video mode and a 10-bit quality."
+    },
+    {
+     "codec": "12-bit RAW via HDMI (ProRes RAW / Blackmagic RAW recorder-dependent)",
+     "raw": true,
+     "options": [
+      "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)"
+     ],
+     "restrictions": "External recorder via HDMI; needs DMW-SFU2; Photo Style fixed to V-Log while outputting RAW."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".vlt",
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 180,
@@ -560,34 +690,6 @@
     "height": 2160,
     "areaMm": null,
     "aspect": "16:9",
-    "codec": "H.265",
-    "bitDepth": 10,
-    "chroma": "4:2:0",
-    "maxFps": 59.94,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     100,
-     100
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     50,
-     59.94
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "UHD 4K APS-C Crop",
-    "width": 3840,
-    "height": 2160,
-    "areaMm": null,
-    "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 10,
     "chroma": "4:2:2",
@@ -914,35 +1016,6 @@
     "areaMm": null,
     "aspect": "16:9",
     "codec": "H.264",
-    "bitDepth": 8,
-    "chroma": "4:2:0",
-    "maxFps": 29.97,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     20,
-     24
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     25,
-     29.97
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "FHD Full-Frame",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "H.264",
     "bitDepth": 10,
     "chroma": "4:2:2",
     "maxFps": 59.94,
@@ -991,34 +1064,6 @@
     "rates": [
      47.95,
      48,
-     50,
-     59.94
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "FHD Full-Frame",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "H.264",
-    "bitDepth": 8,
-    "chroma": "4:2:0",
-    "maxFps": 59.94,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     28,
-     28
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
      50,
      59.94
     ],
@@ -1116,6 +1161,7 @@
     "aspect": "3:2",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "3.2",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1144,6 +1190,7 @@
     "aspect": "3:2",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "3.2",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1172,6 +1219,7 @@
     "aspect": "16:9",
     "codec": "12-bit RAW via HDMI (ProRes RAW / Blackmagic RAW recorder-dependent)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1200,6 +1248,7 @@
     "aspect": "17:9",
     "codec": "12-bit RAW via HDMI (ProRes RAW / Blackmagic RAW recorder-dependent)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1230,6 +1279,7 @@
     "aspect": "4:3",
     "codec": "12-bit RAW via HDMI (ProRes RAW / Blackmagic RAW recorder-dependent)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,

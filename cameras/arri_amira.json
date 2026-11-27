@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,152 @@
    "pixelPitchUm": 8.25,
    "readout": "electronic rolling shutter"
   },
+  "colorScience": {
+   "logCurve": "LogC3",
+   "gamut": "ARRI Wide Gamut 3",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "logc3_awg3",
+     "label": "Log C",
+     "kind": "log",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    },
+    {
+     "id": "look_rec709",
+     "label": "Look - ARRI 709 / Rec 709 look files",
+     "kind": "sdr",
+     "gamma": "Rec 709 (ITU-R BT.709)",
+     "gamut": "Rec 709",
+     "firmware": null
+    },
+    {
+     "id": "look_rec2020",
+     "label": "Look - Rec 2020 look files",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "Rec 2020",
+     "firmware": null
+    },
+    {
+     "id": "look_hlg",
+     "label": "Look - ARRI 2100 HLG 1K 200",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "look_pq",
+     "label": "Look - ARRI 2100 PQ 1K 200",
+     "kind": "hdr_pq",
+     "gamma": "PQ (SMPTE ST 2084, ITU-R BT.2100)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)",
+     "kind": "raw",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Apple ProRes 422 LT",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look - ARRI 709 / Rec 709 look files",
+      "Look - Rec 2020 look files",
+      "Look - ARRI 2100 HLG 1K 200",
+      "Look - ARRI 2100 PQ 1K 200"
+     ],
+     "restrictions": "Recording processing: Log C, or Look (active look file burned in). Log C recording processing requires the AMIRA Advanced or Premium license."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look - ARRI 709 / Rec 709 look files",
+      "Look - Rec 2020 look files",
+      "Look - ARRI 2100 HLG 1K 200",
+      "Look - ARRI 2100 PQ 1K 200"
+     ],
+     "restrictions": "Recording processing: Log C, or Look (active look file burned in). Log C recording processing requires the AMIRA Advanced or Premium license."
+    },
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look - ARRI 709 / Rec 709 look files",
+      "Look - Rec 2020 look files",
+      "Look - ARRI 2100 HLG 1K 200",
+      "Look - ARRI 2100 PQ 1K 200"
+     ],
+     "restrictions": "Recording processing: Log C, or Look (active look file burned in). Log C recording processing requires the AMIRA Advanced or Premium license."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look - ARRI 709 / Rec 709 look files",
+      "Look - Rec 2020 look files",
+      "Look - ARRI 2100 HLG 1K 200",
+      "Look - ARRI 2100 PQ 1K 200"
+     ],
+     "restrictions": "Recording processing: Log C, or Look (active look file burned in). Log C recording processing requires the AMIRA Advanced or Premium license."
+    },
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)"
+     ],
+     "restrictions": "Recording processing fixed; requires the ARRIRAW license; look stored as metadata."
+    },
+    {
+     "codec": "Apple ProRes 4444 XQ",
+     "raw": false,
+     "options": [
+      "Log C",
+      "Look - ARRI 709 / Rec 709 look files",
+      "Look - Rec 2020 look files",
+      "Look - ARRI 2100 HLG 1K 200",
+      "Look - ARRI 2100 PQ 1K 200"
+     ],
+     "restrictions": "Recording processing: Log C, or Look (active look file burned in). Log C recording processing requires the AMIRA Advanced or Premium license."
+    },
+    {
+     "codec": "MPEG-2 HD 422",
+     "raw": false,
+     "options": [
+      "Look - ARRI 709 / Rec 709 look files",
+      "Look - Rec 2020 look files",
+      "Look - ARRI 2100 HLG 1K 200",
+      "Look - ARRI 2100 PQ 1K 200"
+     ],
+     "restrictions": "Log C is not supported with MPEG-2 HD (AMIRA manual SUP 6.1, p.70), so MPEG-2 records with Look processing only. The manual names no further look restriction for MPEG-2."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     "ARRI Look File 2 (ALF-2)"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 200,
   "netflixApproved": false,
@@ -45,6 +191,12 @@
     "publisher": "ARRI",
     "url": "https://www.arri.com/en/learn-help/arri-camera-technology/alev-sensors",
     "accessed": "2026-04-30"
+   },
+   {
+    "title": "AMIRA SUP 6.1 User Manual",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/224856/740d5ff8ba649665bdc73dc7222fb498/user-manual-amira-sup-6-1-data.pdf",
+    "accessed": "2026-11-27"
    },
    {
     "title": "ARRI News IBC Issue 2013",
@@ -121,7 +273,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -130,15 +281,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -167,7 +310,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -176,15 +318,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -213,7 +347,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -222,15 +355,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -259,7 +384,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -268,15 +392,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -288,6 +404,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -306,7 +423,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -327,6 +443,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -345,7 +462,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -366,6 +482,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 200,
     "slowQuick": false,
@@ -383,7 +500,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -392,15 +508,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -412,6 +520,7 @@
     "aspect": "16:9",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "5.3",
     "chroma": "RAW Bayer",
     "maxFps": 48,
     "slowQuick": false,
@@ -426,13 +535,15 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     48
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -461,7 +572,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -470,15 +580,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -507,7 +609,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -516,12 +617,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -533,6 +629,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 LT",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 200,
     "slowQuick": false,
@@ -550,7 +647,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -559,15 +655,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -579,6 +667,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 200,
     "slowQuick": false,
@@ -596,7 +685,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -605,15 +693,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -625,6 +705,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 200,
     "slowQuick": false,
@@ -642,7 +723,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -651,15 +731,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -671,6 +743,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -688,7 +761,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -697,12 +769,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -731,7 +798,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -740,15 +806,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -777,7 +835,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -786,15 +843,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -823,7 +872,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -832,15 +880,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120,
-     150,
-     180,
-     200
+     60
     ],
     "mbpsByFps": null
    },
@@ -869,7 +909,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -878,12 +917,7 @@
      48,
      50,
      59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -895,6 +929,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 LT",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -912,7 +947,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -933,6 +967,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -950,7 +985,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -971,6 +1005,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -989,7 +1024,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1010,6 +1044,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:4:4",
     "maxFps": 30,
     "slowQuick": false,
@@ -1028,12 +1063,15 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30
+     30,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -1045,6 +1083,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 LT",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1062,7 +1101,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1083,6 +1121,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1100,7 +1139,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1121,6 +1159,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -1139,7 +1178,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1160,6 +1198,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:4:4",
     "maxFps": 30,
     "slowQuick": false,
@@ -1178,12 +1217,15 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30
+     30,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -1195,6 +1237,8 @@
     "aspect": "16:9",
     "codec": "MPEG-2 HD 422",
     "bitDepth": 8,
+    "firmwareIntroduced": "3.0",
+    "captureCondition": "MPEG-2 HD records at the project rate: 23.976p, 25p, 29.97p, 50i or 59.94i.",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,

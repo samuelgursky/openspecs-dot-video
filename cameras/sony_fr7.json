@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,15 +22,220 @@
    "widthMm": 35.6,
    "heightMm": 23.8,
    "diagonalMm": 42.82,
-   "photosites": [
-    null,
-    null
-   ],
+   "photosites": null,
    "pixelPitchUm": null,
    "readout": "Rolling Shutter"
   },
-  "slowAndQuick": null,
-  "maxFps": 59.94,
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "S-Gamut3.Cine",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "s_cinetone",
+     "label": "S-Cinetone",
+     "kind": "sdr",
+     "gamma": "S-Cinetone",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "standard",
+     "label": "Standard",
+     "kind": "sdr",
+     "gamma": "Standard",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "still",
+     "label": "Still",
+     "kind": "sdr",
+     "gamma": "Still",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "itu709",
+     "label": "ITU709",
+     "kind": "sdr",
+     "gamma": "ITU709",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "709tone",
+     "label": "709tone",
+     "kind": "sdr",
+     "gamma": "709tone",
+     "gamut": "BT.709",
+     "firmware": "2.00"
+    },
+    {
+     "id": "hlg_live",
+     "label": "HLG Live",
+     "kind": "hdr_hlg",
+     "gamma": "HLG_Live",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_natural",
+     "label": "HLG Natural",
+     "kind": "hdr_hlg",
+     "gamma": "HLG_Natural",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog3_sgamut3cine",
+     "label": "S-Gamut3.Cine/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sgamut3",
+     "label": "S-Gamut3/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "s709_look",
+     "label": "s709",
+     "kind": "look",
+     "gamma": null,
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "709_800_look",
+     "label": "709(800%)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "sony_raw",
+     "label": "RAW (SDI OUT to external recorder)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC-I",
+     "raw": false,
+     "options": [
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Natural",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "s709",
+      "709(800%)"
+     ],
+     "restrictions": "Custom mode looks follow Target Display (SDR(BT.709) or HDR(HLG)); Log shooting modes record S-Log3 with the chosen gamut, or a base look when [LUT On/Off] > [Internal Rec] is MLUT On. The Help Guide ties no look to the codec."
+    },
+    {
+     "codec": "XAVC-L",
+     "raw": false,
+     "options": [
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Natural",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "s709",
+      "709(800%)"
+     ],
+     "restrictions": "Custom mode looks follow Target Display (SDR(BT.709) or HDR(HLG)); Log shooting modes record S-Log3 with the chosen gamut, or a base look when [LUT On/Off] > [Internal Rec] is MLUT On. The Help Guide ties no look to the codec."
+    },
+    {
+     "codec": "XAVC Proxy",
+     "raw": false,
+     "options": [
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Natural",
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "s709",
+      "709(800%)"
+     ],
+     "restrictions": "In Log shooting modes the proxy has its own [LUT On/Off] > [Proxy] MLUT target, so a proxy can carry the monitor LUT while the main clip stays S-Log3. The Help Guide prints no other proxy-specific look rule."
+    },
+    {
+     "codec": "RAW",
+     "raw": true,
+     "options": [
+      "RAW (SDI OUT to external recorder)"
+     ],
+     "restrictions": "External RAW over SDI OUT only; Log shooting mode and FF imager scan required ([RAW] / [RAW & XAVC-I] cannot be selected in S35). RAW & XAVC-I records XAVC-I to the internal cards at the same time."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
+  },
+  "slowAndQuick": [
+   {
+    "codec": "RAW / RAW & XAVC-I",
+    "resolution": "3840 x 2160",
+    "range": "1 to 60, 100, 120 fps",
+    "note": "Full-frame scan at 59.94, 50, 29.97, 25, 23.98 Hz."
+   },
+   {
+    "codec": "XAVC-I",
+    "resolution": "4096 x 2160",
+    "range": "1 to 60 fps",
+    "note": "Full-frame scan at 59.94, 50, 29.97, 25, 24, 23.98 Hz."
+   },
+   {
+    "codec": "XAVC-I / XAVC-L",
+    "resolution": "3840 x 2160",
+    "range": "1 to 60, 100, 120 fps",
+    "note": "Full-frame scan at 59.94, 50, 29.97, 25, 23.98 Hz."
+   },
+   {
+    "codec": "XAVC-I / XAVC-L",
+    "resolution": "1920 x 1080",
+    "range": "1 to 60, 100, 120, 150, 180, 200, 240 fps",
+    "note": "Full-frame scan at 59.94, 50, 29.97, 25, 23.98 Hz."
+   },
+   {
+    "codec": "XAVC-I / XAVC-L",
+    "resolution": "1920 x 1080",
+    "range": "1 to 60, 100, 120 fps",
+    "note": "Super 35 scan at 59.94, 50, 29.97, 25, 23.98 Hz."
+   }
+  ],
+  "maxFps": 240,
   "netflixApproved": true,
   "lastVerified": "2026-09-11",
   "sources": [
@@ -38,6 +243,12 @@
     "title": "ILME-FR7 Specifications | Sony USA",
     "publisher": "Sony",
     "url": "https://www.sony.com/electronics/support/camcorders-and-video-cameras-interchangeable-lens-camcorders/ilme-fr7/specifications",
+    "accessed": "2026-05-12"
+   },
+   {
+    "title": "ILME-FR7 / ILME-FR7K Help Guide - Rec Format",
+    "publisher": "Sony",
+    "url": "https://helpguide.sony.net/ilc/2240/v1/en/contents/TP1000669684.html",
     "accessed": "2026-05-12"
    },
    {
@@ -92,12 +303,6 @@
     "title": "ILME-FR7 System Software (Firmware) Update Ver. 4.00 | Sony USA",
     "publisher": "Sony",
     "url": "https://www.sony.com/electronics/support/interchangeable-lens-camcorders-ilme-series/ilme-fr7/software/00294438",
-    "accessed": "2026-05-12"
-   },
-   {
-    "title": "Interchangeable Lens Digital Camera ILME-FR7 / ILME-FR7K Help Guide",
-    "publisher": "Sony",
-    "url": "https://helpguide.sony.net/ilc/2240/v1/en/index.html",
     "accessed": "2026-05-12"
    },
    {
@@ -460,6 +665,297 @@
      35,
      35
     ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-I DCI 4K · FF S&Q",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 60,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-I QFHD · FF S&Q",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120 fps. The high-speed UHD scan narrows the angle of view.",
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-I HD · FF S&Q",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120, 150, 180, 200, 240 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 240,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L QFHD · FF S&Q",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": null,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120 fps. The high-speed UHD scan narrows the angle of view.",
+    "chroma": null,
+    "maxFps": 120,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 50 · FF S&Q",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120, 150, 180, 200, 240 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 240,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 35 · FF S&Q",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120, 150, 180, 200, 240 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 240,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-I HD · S35 S&Q",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-I",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 50 · S35 S&Q",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "XAVC-L HD 35 · S35 S&Q",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "XAVC-L",
+    "bitDepth": 10,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120 fps.",
+    "chroma": "4:2:2",
+    "maxFps": 120,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "External SDI RAW UHD · FF S&Q",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "RAW",
+    "bitDepth": 16,
+    "captureCondition": "Slow & Quick Motion disables audio. Select 1–60 fps or 100, 120 fps. Requires a compatible external SDI RAW recorder. The 100/120 fps setting uses 3840 × 2160. The high-speed UHD scan narrows the angle of view.",
+    "chroma": "RAW",
+    "maxFps": 120,
+    "slowQuick": true,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,

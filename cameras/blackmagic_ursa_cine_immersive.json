@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,39 @@
    ],
    "pixelPitchUm": 2.9,
    "readout": "source_unpublished"
+  },
+  "colorScience": {
+   "logCurve": "DaVinci Intermediate",
+   "gamut": "Blackmagic Design Wide Gamut Gen 4/5",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "braw_immersive",
+     "label": "Blackmagic RAW Immersive",
+     "kind": "raw",
+     "gamma": "DaVinci Intermediate",
+     "gamut": "Blackmagic Design Wide Gamut Gen 4/5",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Blackmagic RAW Immersive",
+     "raw": true,
+     "options": [
+      "Blackmagic RAW Immersive"
+     ],
+     "restrictions": "Tech specs list Blackmagic RAW at 8160 x 7200 per eye only, with no dynamic-range or LUT wording; the Camera Guide documents no in-camera dynamic range setting, so none is listed."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": null,
+    "userImport": null,
+    "baked": null,
+    "monitoringOnly": null,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 90,
@@ -117,6 +150,7 @@
     "aspect": "1.13:1 per eye",
     "codec": "Blackmagic RAW Immersive",
     "bitDepth": null,
+    "firmwareIntroduced": "9.7",
     "chroma": "RAW",
     "maxFps": 90,
     "slowQuick": false,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,73 @@
    "pixelPitchUm": 8.25,
    "readout": "rolling"
   },
+  "colorScience": {
+   "logCurve": "LogC3",
+   "gamut": "ARRI Wide Gamut 3",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "logc3_awg3",
+     "label": "Log C (LogC3)",
+     "kind": "log",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    },
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)",
+     "kind": "raw",
+     "gamma": "LogC3",
+     "gamut": "ARRI Wide Gamut 3",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to LogC3 / ARRI Wide Gamut 3)"
+     ],
+     "restrictions": "Raw Bayer; ARRI Look File 2 stored as clip metadata only."
+    },
+    {
+     "codec": "Apple ProRes 4444 XQ",
+     "raw": false,
+     "options": [
+      "Log C (LogC3)"
+     ],
+     "restrictions": "Recording processing is fixed to Log C for ProRes; looks (ARRI 709, ALEXA Classic 709, ARRI 2100 HLG/PQ and user ALF-2) apply to EVF/monitor and SDI outputs and travel as clip metadata only."
+    },
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "Log C (LogC3)"
+     ],
+     "restrictions": "Recording processing is fixed to Log C for ProRes; looks (ARRI 709, ALEXA Classic 709, ARRI 2100 HLG/PQ and user ALF-2) apply to EVF/monitor and SDI outputs and travel as clip metadata only."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Log C (LogC3)"
+     ],
+     "restrictions": "Recording processing is fixed to Log C for ProRes; looks (ARRI 709, ALEXA Classic 709, ARRI 2100 HLG/PQ and user ALF-2) apply to EVF/monitor and SDI outputs and travel as clip metadata only."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     "ARRI Look File 2 (ALF-2)"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 100,
   "netflixApproved": true,
@@ -41,15 +108,15 @@
     "accessed": "2026-04-30"
    },
    {
-    "title": "ARRI ALEXA Mini LF FAQ",
-    "publisher": "ARRI",
-    "url": "https://www.arri.com/en/learn-help/learn-help-camera-system/frequently-asked-questions/alexa-mini-lf-faq",
-    "accessed": "2026-04-30"
-   },
-   {
     "title": "ALEXA Mini LF SUP 7.3 User Manual",
     "publisher": "ARRI",
     "url": "https://www.arri.com/resource/blob/396566/6b8fd84caac842b3c9292c910fcee693/alexa-mini-lf-sup-7-3-2-user-manual-data.pdf",
+    "accessed": "2026-04-30"
+   },
+   {
+    "title": "ARRI ALEXA Mini LF FAQ",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/learn-help/learn-help-camera-system/frequently-asked-questions/alexa-mini-lf-faq",
     "accessed": "2026-04-30"
    },
    {
@@ -119,6 +186,7 @@
     "aspect": "1.44:1",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -131,13 +199,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -152,6 +222,7 @@
     "aspect": "1.44:1",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 40,
     "slowQuick": false,
@@ -167,13 +238,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -188,6 +261,7 @@
     "aspect": "1.44:1",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 40,
     "slowQuick": false,
@@ -203,13 +277,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -224,6 +300,7 @@
     "aspect": "1.44:1",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:2:2",
     "maxFps": 40,
     "slowQuick": false,
@@ -239,13 +316,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -260,6 +339,7 @@
     "aspect": "2.396:1",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -272,13 +352,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -297,6 +375,7 @@
     "aspect": "2.396:1",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -312,13 +391,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -337,6 +414,7 @@
     "aspect": "2.396:1",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -352,13 +430,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -377,6 +453,7 @@
     "aspect": "2.396:1",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -392,13 +469,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -417,6 +492,7 @@
     "aspect": "16:9",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -429,13 +505,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -454,6 +528,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -469,13 +544,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -494,6 +567,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -509,13 +583,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -534,6 +606,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -549,13 +622,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -574,6 +645,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 48,
     "slowQuick": false,
@@ -589,14 +661,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
-     48
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -611,6 +684,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 48,
     "slowQuick": false,
@@ -626,14 +700,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
-     48
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -648,6 +723,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 48,
     "slowQuick": false,
@@ -663,14 +739,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
-     48
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -685,6 +762,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 75,
     "slowQuick": false,
@@ -700,19 +778,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -727,6 +801,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 75,
     "slowQuick": false,
@@ -742,19 +817,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -769,6 +840,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 75,
     "slowQuick": false,
@@ -784,19 +856,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -811,6 +879,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 90,
     "slowQuick": false,
@@ -826,20 +895,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -854,6 +918,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 90,
     "slowQuick": false,
@@ -869,20 +934,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -897,6 +957,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:2:2",
     "maxFps": 90,
     "slowQuick": false,
@@ -912,20 +973,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -940,6 +996,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 90,
     "slowQuick": false,
@@ -955,20 +1012,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -983,6 +1035,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:4:4",
     "maxFps": 90,
     "slowQuick": false,
@@ -998,20 +1051,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -1026,6 +1074,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "6.0",
     "chroma": "4:2:2",
     "maxFps": 90,
     "slowQuick": false,
@@ -1041,20 +1090,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -1069,6 +1113,7 @@
     "aspect": "1:1",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1081,13 +1126,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -1106,6 +1149,7 @@
     "aspect": "1:1",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.1",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -1121,13 +1165,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -1146,6 +1188,7 @@
     "aspect": "1:1",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.1",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -1161,13 +1204,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -1186,6 +1227,7 @@
     "aspect": "1:1",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1201,13 +1243,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -1226,6 +1266,7 @@
     "aspect": "1.55:1",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1238,13 +1279,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
@@ -1263,6 +1302,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 75,
     "slowQuick": false,
@@ -1278,19 +1318,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1305,6 +1341,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 75,
     "slowQuick": false,
@@ -1320,19 +1357,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1347,6 +1380,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 75,
     "slowQuick": false,
@@ -1362,19 +1396,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1389,6 +1419,7 @@
     "aspect": "4:3",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 75,
     "slowQuick": false,
@@ -1404,19 +1435,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1431,6 +1458,7 @@
     "aspect": "4:3",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 75,
     "slowQuick": false,
@@ -1446,19 +1474,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1473,6 +1497,7 @@
     "aspect": "4:3",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 75,
     "slowQuick": false,
@@ -1488,19 +1513,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1515,6 +1536,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 100,
     "slowQuick": false,
@@ -1530,22 +1552,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90,
-     96,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1560,6 +1575,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 100,
     "slowQuick": false,
@@ -1575,22 +1591,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90,
-     96,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1605,6 +1614,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 100,
     "slowQuick": false,
@@ -1620,22 +1630,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
      50,
      59.94,
-     60,
-     72,
-     75,
-     90,
-     96,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1662,15 +1665,15 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
      30,
-     40,
      48,
-     50
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    }

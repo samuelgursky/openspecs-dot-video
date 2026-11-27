@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,66 @@
    "pixelPitchUm": 3.2,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": "Log3G10",
+   "gamut": "REDWideGamutRGB",
+   "nativeColorSpace": null,
+   "pipeline": "IPP2 (Image Processing Pipeline 2)",
+   "encodings": [
+    {
+     "id": "r3d_ipp2_log3g10_rwg",
+     "label": "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)",
+     "kind": "raw",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "prores_rwg_log3g10",
+     "label": "ProRes Color Profile: RWG/Log3G10",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "prores_image_lut_sdr",
+     "label": "ProRes Color Profile: Image / LUT (Display Preset SDR)",
+     "kind": "sdr",
+     "gamma": "SDR display gamma (Output Tone Map + Highlight Roll-Off)",
+     "gamut": "Output Color Space: Rec. 709 (default), DCI-P3 or Rec. 2020",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)"
+     ],
+     "restrictions": "Colour is metadata: ISO, White Balance, Output Color Space, Output Tone Map, Highlight Roll-Off, Display Preset and CDL can be changed in post; the active 3D LUT is saved as a sidecar .cube."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": [
+      "ProRes Color Profile: RWG/Log3G10",
+      "ProRes Color Profile: Image / LUT (Display Preset SDR)"
+     ],
+     "restrictions": "ProRes Color Profile is RWG/Log3G10 or Image / LUT; every profile bakes ISO and White Balance. Image / LUT bakes Output Color Space, Display Preset (SDR / HDR PQ / HLG), 3D LUT and CDL. Log View is R3D-only (not ProRes). HDR/HLG recording rests on the ProRes Color Profile wording (Display Preset is described as the SDI preview gamma). ProRes proxy recorded alongside R3D (fixed 2K 17:9 or HD) takes its own colour profile selection (Proxy Record > Color / ProRes Color Profile)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": null,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 1000,
   "netflixApproved": true,
@@ -47,16 +107,22 @@
     "accessed": "2026-09-10"
    },
    {
+    "title": "RED V-RAPTOR 8K S35 Operation Guide V1.7 Rev-B - Technical Specifications (HTML)",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0215/955-0215_V1.7%20Rev-B%20RED%20PS,%20V-RAPTOR%208K%20S35%20Operation%20Guide%20HTML/Content/B_TechSpecs/Specs_V-RAPTOR.htm",
+    "accessed": "2026-09-10"
+   },
+   {
     "title": "RED Launch of V-RAPTOR S35",
     "publisher": "RED",
     "url": "https://cms.red.com/blog/stg-250103-1122/articles/launch-of-v-raptor-s35.frag.html",
     "accessed": "2026-05-12"
    },
    {
-    "title": "RED V-RAPTOR 8K S35 Operation Guide V1.7 Rev-B - Technical Specifications (HTML)",
+    "title": "V-RAPTOR 8K S35 Operation Guide, R3D Quality Data Rates",
     "publisher": "RED",
-    "url": "https://docs.reddigitalcinema.com/955-0215/955-0215_V1.7%20Rev-B%20RED%20PS,%20V-RAPTOR%208K%20S35%20Operation%20Guide%20HTML/Content/B_TechSpecs/Specs_V-RAPTOR.htm",
-    "accessed": "2026-09-10"
+    "url": "https://docs.reddigitalcinema.com/955-0215/955-0215_V1.7%20Rev-B%20RED%20PS,%20V-RAPTOR%208K%20S35%20Operation%20Guide%20HTML/Content/4_Menus/b_ProjSet/R3D_Quality.htm",
+    "accessed": "2026-11-27"
    },
    {
     "title": "RED V-RAPTOR 8K S35 Operation Guide V1.7 Rev-B - ISO",
@@ -95,12 +161,6 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "RED V-RAPTOR 8K S35 Product / Technical Specs Page",
-    "publisher": "RED",
-    "url": "https://www.red.com/v-raptor-xl-8k-s35-gold-mount",
-    "accessed": "2026-05-12"
-   },
-   {
     "title": "Netflix Partner Help approved cameras - 2026-08-09 archive.org snapshot",
     "publisher": "Netflix",
     "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
@@ -127,6 +187,7 @@
      800,
      3400
     ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -141,7 +202,14 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": [
+      3400,
+      2384,
+      1488,
+      800
+     ]
+    }
    },
    {
     "mode": "4K Apple ProRes dedicated recording family",
@@ -319,6 +387,7 @@
      520,
      1912
     ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -333,7 +402,14 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": [
+      1912,
+      1344,
+      840,
+      520
+     ]
+    }
    },
    {
     "mode": "6K 2.4:1",

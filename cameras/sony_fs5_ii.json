@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,191 @@
    "pixelPitchUm": null,
    "readout": "rolling"
   },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "S-Gamut / S-Gamut3 / S-Gamut3.Cine",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "standard",
+     "label": "STANDARD",
+     "kind": "sdr",
+     "gamma": "STANDARD",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "still",
+     "label": "STILL",
+     "kind": "sdr",
+     "gamma": "STILL",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine",
+     "label": "CINE1 / CINE2 / CINE3 / CINE4",
+     "kind": "sdr",
+     "gamma": "CINE1-CINE4",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "itu709",
+     "label": "ITU709",
+     "kind": "sdr",
+     "gamma": "ITU709",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "itu709_800",
+     "label": "ITU709(800%)",
+     "kind": "sdr",
+     "gamma": "ITU709(800%)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog2_sgamut",
+     "label": "S-LOG2 / S-GAMUT",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "S-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-LOG3 / S-GAMUT3.CINE",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-LOG3 / S-GAMUT3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "HLG / HLG1 / HLG2 / HLG3",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "BT.2020 or 709 (COLOR MODE)",
+     "firmware": null
+    },
+    {
+     "id": "raw_out",
+     "label": "RAW output (SDI to HXR-IFR5 / AXS-R5)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC QFHD",
+     "raw": false,
+     "options": [
+      "STANDARD",
+      "STILL",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-LOG2 / S-GAMUT",
+      "S-LOG3 / S-GAMUT3.CINE",
+      "S-LOG3 / S-GAMUT3",
+      "HLG / HLG1 / HLG2 / HLG3"
+     ],
+     "restrictions": "8-bit 4:2:0 Long. XAVC HLG recordings carry HDR metadata. Sony prints no gamma restriction by bit depth."
+    },
+    {
+     "codec": "XAVC HD",
+     "raw": false,
+     "options": [
+      "STANDARD",
+      "STILL",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-LOG2 / S-GAMUT",
+      "S-LOG3 / S-GAMUT3.CINE",
+      "S-LOG3 / S-GAMUT3",
+      "HLG / HLG1 / HLG2 / HLG3"
+     ],
+     "restrictions": "XAVC HLG recordings carry HDR metadata. Sony prints no gamma restriction by bit depth."
+    },
+    {
+     "codec": "AVCHD",
+     "raw": false,
+     "options": [
+      "STANDARD",
+      "STILL",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-LOG2 / S-GAMUT",
+      "S-LOG3 / S-GAMUT3.CINE",
+      "S-LOG3 / S-GAMUT3",
+      "HLG / HLG1 / HLG2 / HLG3"
+     ],
+     "restrictions": "AVCHD and MPEG HD recordings do not support HDR metadata (HLG still recordable; manual set-up on playback). Sony prints no gamma restriction by bit depth."
+    },
+    {
+     "codec": "FS RAW",
+     "raw": true,
+     "options": [
+      "RAW output (SDI to HXR-IFR5 / AXS-R5)"
+     ],
+     "restrictions": "SDI RAW output to HXR-IFR5 + AXS-R5 (external); see raw_out notes for option requirements."
+    },
+    {
+     "codec": "MPEG HD422",
+     "raw": false,
+     "options": [
+      "STANDARD",
+      "STILL",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-LOG2 / S-GAMUT",
+      "S-LOG3 / S-GAMUT3.CINE",
+      "S-LOG3 / S-GAMUT3",
+      "HLG / HLG1 / HLG2 / HLG3"
+     ],
+     "restrictions": "Requires the MPEG HD option (CBKZ-SLMP). AVCHD and MPEG HD recordings do not support HDR metadata (HLG still recordable; manual set-up on playback). Sony prints no gamma restriction by bit depth."
+    },
+    {
+     "codec": "MPEG HD420",
+     "raw": false,
+     "options": [
+      "STANDARD",
+      "STILL",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-LOG2 / S-GAMUT",
+      "S-LOG3 / S-GAMUT3.CINE",
+      "S-LOG3 / S-GAMUT3",
+      "HLG / HLG1 / HLG2 / HLG3"
+     ],
+     "restrictions": "Requires the MPEG HD option (CBKZ-SLMP). AVCHD and MPEG HD recordings do not support HDR metadata (HLG still recordable; manual set-up on playback). Sony prints no gamma restriction by bit depth."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": null,
+    "formats": []
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 240,
   "netflixApproved": false,
@@ -51,6 +236,12 @@
     "publisher": "Sony",
     "url": "https://pro.sony/en_MM/pdf/pxw-fs5m2",
     "accessed": "2026-05-12"
+   },
+   {
+    "title": "PXW-FS5/FS5M2 Operating Guide",
+    "publisher": "Sony",
+    "url": "https://pro.sony/support/res/manuals/4581/45c09361d5346b078e5d8e7a34719757/45818491M.pdf",
+    "accessed": "2026-11-27"
    },
    {
     "title": "Sony PXW-FS5/FS5M2/FS5M2K Mode d'emploi 4-581-849-34(1) (French, 2020 edition)",
@@ -96,12 +287,6 @@
     "publisher": "Sony",
     "url": "https://pro.sony/ue_US/products/software-licences-and-updates/cbkz-slmp",
     "accessed": "2026-09-11"
-   },
-   {
-    "title": "PXW-FS5M2 Discontinued | Sony Professional",
-    "publisher": "Sony",
-    "url": "https://pro.sony/en_CM/products/handheld-camcorders/pxw-fs5m2",
-    "accessed": "2026-05-11"
    },
    {
     "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
@@ -294,6 +479,7 @@
     "aspect": "17:9",
     "codec": "FS RAW",
     "bitDepth": 12,
+    "captureCondition": "4K RAW at 100/120 fps uses an approximately four-second cache and an external RAW recorder.",
     "chroma": "RAW",
     "maxFps": 120,
     "slowQuick": false,
@@ -310,9 +496,7 @@
      25,
      29.97,
      50,
-     59.94,
-     100,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -324,6 +508,7 @@
     "aspect": "17:9",
     "codec": "FS RAW",
     "bitDepth": 12,
+    "captureCondition": "2K RAW supports continuous 100/120/200/240 fps capture with an external RAW recorder.",
     "chroma": "RAW",
     "maxFps": 240,
     "slowQuick": false,
@@ -336,10 +521,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     100,
-     120,
-     200,
-     240
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -351,6 +537,7 @@
     "aspect": "16:9",
     "codec": "XAVC HD",
     "bitDepth": 10,
+    "captureCondition": "Internal XAVC HD high-frame-rate recording uses a 100 fps scan in 50i areas or 120 fps in 60i areas. Audio is disabled.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -366,8 +553,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     100,
-     120
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
     ],
     "mbpsByFps": null
    },

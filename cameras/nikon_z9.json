@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,121 @@
    "widthMm": 35.9,
    "heightMm": 23.9,
    "diagonalMm": 43.13,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     8256,
     5504
    ],
    "pixelPitchUm": 4.35,
+   "pixelPitchCalculated": true,
    "readout": "stacked CMOS sensor; no mechanical shutter - Nikon: \"World's fastest scanning speed minimizes rolling-shutter distortion\"; readout time not published; global shutter not claimed"
+  },
+  "colorScience": {
+   "logCurve": "N-Log",
+   "gamut": "BT.2020",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "sdr_bt709",
+     "label": "SDR",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "picture_control",
+     "label": "Picture Control",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_bt2100",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "BT.2100",
+     "firmware": null
+    },
+    {
+     "id": "nlog_bt2020",
+     "label": "N-Log",
+     "kind": "log",
+     "gamma": "N-Log",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "nikon_raw",
+     "label": "RAW video (N-RAW / ProRes RAW HQ)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "N-RAW",
+     "raw": true,
+     "options": [
+      "RAW video (N-RAW / ProRes RAW HQ)",
+      "SDR",
+      "N-Log"
+     ],
+     "restrictions": "Tone mode [SDR] or [N-Log]; HLG not offered. RAW data is processed post-production; Nikon's colour-space table covers H.265/H.264 files only. Active D-Lighting, High ISO NR, Diffraction compensation, Skin softening and Electronic VR unavailable."
+    },
+    {
+     "codec": "Apple ProRes RAW HQ",
+     "raw": true,
+     "options": [
+      "RAW video (N-RAW / ProRes RAW HQ)",
+      "SDR",
+      "N-Log"
+     ],
+     "restrictions": "Tone mode [SDR] or [N-Log]; HLG not offered. RAW data is processed post-production."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "SDR",
+      "Picture Control",
+      "N-Log"
+     ],
+     "restrictions": "Tone mode [SDR] or [N-Log] only; HLG is H.265 10-bit only. Picture Controls apply in SDR. Nikon's colour-space table does not list ProRes 422 HQ."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "SDR",
+      "Picture Control",
+      "HLG",
+      "N-Log"
+     ],
+     "restrictions": "[H.265 10-bit (MOV)] (4:2:2) offers SDR, HLG and N-Log; [H.265 8-bit (MOV)] (4:2:0) is fixed at SDR with no tone-mode selection."
+    },
+    {
+     "codec": "H.264/AVC",
+     "raw": false,
+     "options": [
+      "SDR",
+      "Picture Control"
+     ],
+     "restrictions": "[H.264 8-bit (MP4)] is fixed at SDR (BT.709); no tone-mode selection."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": null,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 119.88,
@@ -65,6 +174,30 @@
     "accessed": "2026-05-10"
    },
    {
+    "title": "Nikon Z 9 Reference Guide - Recording N-Log Video",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/recording_n-log_video_38.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z 9 Reference Guide - Recording HLG Video",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/recording_hlg_video_37.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z 9 Reference Guide - Video File Types",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/video_file_types_32.html",
+    "accessed": "2026-05-10"
+   },
+   {
+    "title": "Nikon Z 9 Reference Guide - RAW Video",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/raw_video_36.html",
+    "accessed": "2026-05-10"
+   },
+   {
     "title": "Nikon Z 9 Reference Guide - Approved Memory Cards",
     "publisher": "Nikon",
     "url": "https://onlinemanual.nikonimglib.com/z9/en/approved_memory_cards_349.html",
@@ -74,30 +207,6 @@
     "title": "Nikon is developing the Nikon Z 9 full-frame flagship mirrorless camera",
     "publisher": "Nikon",
     "url": "https://www.nikon.com/company/news/2021/0310_z_01.html",
-    "accessed": "2026-05-10"
-   },
-   {
-    "title": "The Nikon Z 9: Unstoppable Performance, Revolutionary Innovation",
-    "publisher": "Nikon",
-    "url": "https://www.nikonusa.com/press-room/z-9-wwa",
-    "accessed": "2026-05-10"
-   },
-   {
-    "title": "Full-frame mirrorless camera Nikon Z 9 launch release - Nikon Japan",
-    "publisher": "Nikon",
-    "url": "https://www.jp.nikon.com/company/news/2021/1028_z9_01.html",
-    "accessed": "2026-05-10"
-   },
-   {
-    "title": "Nikon Imaging Japan Z9 product page",
-    "publisher": "Nikon",
-    "url": "https://nij.nikon.com/products/lineup/mirrorless/z9/",
-    "accessed": "2026-05-10"
-   },
-   {
-    "title": "Nikon Download Center - Z 9",
-    "publisher": "Nikon",
-    "url": "https://downloadcenter.nikonimglib.com/en/products/589/Z_9.html",
     "accessed": "2026-05-10"
    },
    {
@@ -116,6 +225,7 @@
     "aspect": "16:9",
     "codec": "N-RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -147,6 +257,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes RAW HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -292,6 +403,7 @@
     "aspect": "16:9",
     "codec": "N-RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 119.88,
     "slowQuick": false,
@@ -325,6 +437,7 @@
     "aspect": "16:9",
     "codec": "N-RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -356,6 +469,7 @@
     "aspect": "16:9",
     "codec": "N-RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 119.88,
     "slowQuick": false,
@@ -384,6 +498,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes RAW HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -410,6 +525,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes RAW HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -594,6 +710,7 @@
     "aspect": "16:9",
     "codec": "H.264/AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "4.00",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -621,6 +738,7 @@
     "aspect": "16:9",
     "codec": "H.264/AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "4.00",
     "chroma": "4:2:0",
     "maxFps": 25,
     "slowQuick": false,
@@ -648,6 +766,7 @@
     "aspect": "16:9",
     "codec": "H.264/AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "4.00",
     "chroma": "4:2:0",
     "maxFps": 23.976,
     "slowQuick": false,

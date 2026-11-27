@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,231 @@
    "pixelPitchUm": 5.12,
    "readout": "rolling"
   },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "movie",
+     "label": "Movie",
+     "kind": "sdr",
+     "gamma": "Movie",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "still",
+     "label": "Still",
+     "kind": "sdr",
+     "gamma": "Still",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "s_cinetone",
+     "label": "S-Cinetone",
+     "kind": "sdr",
+     "gamma": "S-Cinetone",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine1",
+     "label": "Cine1",
+     "kind": "sdr",
+     "gamma": "Cine1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine2",
+     "label": "Cine2",
+     "kind": "sdr",
+     "gamma": "Cine2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine3",
+     "label": "Cine3",
+     "kind": "sdr",
+     "gamma": "Cine3",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine4",
+     "label": "Cine4",
+     "kind": "sdr",
+     "gamma": "Cine4",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "itu709",
+     "label": "ITU709",
+     "kind": "sdr",
+     "gamma": "ITU709",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "itu709_800",
+     "label": "ITU709(800%)",
+     "kind": "sdr",
+     "gamma": "ITU709(800%)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog2_sgamut",
+     "label": "S-Log2 / S-Gamut",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "S-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sgamut3cine",
+     "label": "S-Log3 / S-Gamut3.Cine",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sgamut3",
+     "label": "S-Log3 / S-Gamut3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg1",
+     "label": "HLG1",
+     "kind": "hdr_hlg",
+     "gamma": "HLG1",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg2",
+     "label": "HLG2",
+     "kind": "hdr_hlg",
+     "gamma": "HLG2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg3",
+     "label": "HLG3",
+     "kind": "hdr_hlg",
+     "gamma": "HLG3",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "creative_look",
+     "label": "Creative Look (10 looks)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC HS (H.265)",
+     "raw": false,
+     "options": [
+      "Movie",
+      "Still",
+      "S-Cinetone",
+      "Cine1",
+      "Cine2",
+      "Cine3",
+      "Cine4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-Log2 / S-Gamut",
+      "S-Log3 / S-Gamut3.Cine",
+      "S-Log3 / S-Gamut3",
+      "HLG",
+      "HLG1",
+      "HLG2",
+      "HLG3",
+      "Creative Look (10 looks)"
+     ],
+     "restrictions": "All Record Settings are 10-bit (4:2:2 or 4:2:0). The Help Guide ties no gamma or Color Mode to a format."
+    },
+    {
+     "codec": "XAVC S (H.264)",
+     "raw": false,
+     "options": [
+      "Movie",
+      "Still",
+      "S-Cinetone",
+      "Cine1",
+      "Cine2",
+      "Cine3",
+      "Cine4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-Log2 / S-Gamut",
+      "S-Log3 / S-Gamut3.Cine",
+      "S-Log3 / S-Gamut3",
+      "HLG",
+      "HLG1",
+      "HLG2",
+      "HLG3",
+      "Creative Look (10 looks)"
+     ],
+     "restrictions": "Record Setting offers 10-bit 4:2:2 and 8-bit 4:2:0 options. The Help Guide's Picture Profile, File Format and Movie Settings pages tie no gamma or Color Mode to a format or bit depth, so S-Log3 and HLG are not documented as restricted in 8-bit 4:2:0."
+    },
+    {
+     "codec": "XAVC S-I (H.264)",
+     "raw": false,
+     "options": [
+      "Movie",
+      "Still",
+      "S-Cinetone",
+      "Cine1",
+      "Cine2",
+      "Cine3",
+      "Cine4",
+      "ITU709",
+      "ITU709(800%)",
+      "S-Log2 / S-Gamut",
+      "S-Log3 / S-Gamut3.Cine",
+      "S-Log3 / S-Gamut3",
+      "HLG",
+      "HLG1",
+      "HLG2",
+      "HLG3",
+      "Creative Look (10 looks)"
+     ],
+     "restrictions": "All Record Settings are 10-bit 4:2:2 Intra. The Help Guide ties no gamma or Color Mode to a format."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": false,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": []
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 119.88,
   "netflixApproved": false,
@@ -47,18 +272,6 @@
     "accessed": "2026-05-11"
    },
    {
-    "title": "Manuals for ILCE-7M4 | Sony USA",
-    "publisher": "Sony",
-    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/manuals",
-    "accessed": "2026-05-11"
-   },
-   {
-    "title": "Drivers and Software updates for ILCE-7M4 | Sony USA",
-    "publisher": "Sony",
-    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/downloads",
-    "accessed": "2026-05-11"
-   },
-   {
     "title": "ILCE-7M4 Help Guide - TC Output",
     "publisher": "Sony",
     "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000657988.html",
@@ -69,6 +282,18 @@
     "publisher": "Sony",
     "url": "https://helpguide.sony.net/ilc/2110/v1/en/contents/TP1000640834.html",
     "accessed": "2026-05-12"
+   },
+   {
+    "title": "Manuals for ILCE-7M4 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/manuals",
+    "accessed": "2026-05-11"
+   },
+   {
+    "title": "Drivers and Software updates for ILCE-7M4 | Sony USA",
+    "publisher": "Sony",
+    "url": "https://www.sony.com/electronics/support/e-mount-body-ilce-7-series/ilce-7m4/downloads",
+    "accessed": "2026-05-11"
    },
    {
     "title": "Sony Alpha 7 IV (ILCE-7M4) Help Guide - Memory cards that can be used",

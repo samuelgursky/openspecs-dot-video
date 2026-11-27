@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,109 @@
    ],
    "pixelPitchUm": 6.4,
    "readout": "rolling shutter"
+  },
+  "colorScience": {
+   "logCurve": "Canon Log 3, Canon Log",
+   "gamut": "BT.709",
+   "nativeColorSpace": "BT.709",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "canon_log_3",
+     "label": "Canon Log 3",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "canon_log",
+     "label": "Canon Log",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "wide_dr",
+     "label": "Wide DR (preset BT.709)",
+     "kind": "sdr",
+     "gamma": "Wide DR",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_1",
+     "label": "Normal 1 (Standard)",
+     "kind": "sdr",
+     "gamma": "Normal 1 (Standard)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_2",
+     "label": "Normal 2 (x4.0)",
+     "kind": "sdr",
+     "gamma": "Normal 2 (x4.0)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_3",
+     "label": "Normal 3 (BT.709)",
+     "kind": "sdr",
+     "gamma": "Normal 3 (BT.709)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_4",
+     "label": "Normal 4 (x5.0)",
+     "kind": "sdr",
+     "gamma": "Normal 4 (x5.0)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinema_raw_light",
+     "label": "Cinema RAW Light (Canon proprietary gamut and OETF; conformed in post)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon Cinema RAW Light",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (Canon proprietary gamut and OETF; conformed in post)"
+     ],
+     "restrictions": "RAW to CFast 2.0 (10/12-bit by frame rate). Gamma and gamut are chosen at development; custom picture settings drive monitoring, proxies and HDR output only."
+    },
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Canon Log 3",
+      "Canon Log",
+      "Wide DR (preset BT.709)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Covers both the MP4 and the XF-AVC (MXF) H.264 recording formats of this camera, all 8-bit 4:2:0. The manual prints no gamma restriction by format. During HDR output while recording RAW, the BT.709 LUT is applied automatically to the MP4 / XF-AVC proxy clip (p.155-157)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": false,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,
@@ -232,6 +335,7 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.0.3.1.00",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -264,6 +368,7 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.0.3.1.00",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -296,6 +401,7 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.0.3.1.00",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -356,6 +462,7 @@
     "aspect": "17:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.0.3.1.00",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -400,9 +507,12 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     100,
-     119.88,
-     120
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
     ],
     "mbpsByFps": null
    }

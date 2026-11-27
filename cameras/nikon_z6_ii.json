@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,72 @@
    "widthMm": 35.9,
    "heightMm": 23.9,
    "diagonalMm": 43.13,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     6048,
     4024
    ],
    "pixelPitchUm": 5.94,
+   "pixelPitchCalculated": true,
    "readout": "BSI CMOS (Nikon USA: \"24.5MP BSI sensor\"; Z6III comparison chart: \"24.5MP conventional CMOS\"); readout architecture and time not published; global shutter not claimed"
+  },
+  "colorScience": {
+   "logCurve": "N-Log",
+   "gamut": "BT.2020",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "sdr",
+     "label": "SDR (Picture Control processing)",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "picture_control",
+     "label": "Picture Control",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "nlog_bt2020",
+     "label": "N-Log (HDMI output)",
+     "kind": "log",
+     "gamma": "N-Log",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "hlg_hdmi",
+     "label": "HDR (HLG) (HDMI output)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264/MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "SDR (Picture Control processing)",
+      "Picture Control"
+     ],
+     "restrictions": "Internal recording is H.264 with Picture Control processing only. N-Log and HDR (HLG) exist only as 10-bit HDMI output options recorded on the external device (not on the memory card), so they are not available to this codec. 12-bit RAW HDMI output (paid activation) is likewise external only."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": null,
+    "baked": false,
+    "monitoringOnly": null,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 119.88,
@@ -35,15 +95,27 @@
   "lastVerified": "2026-09-10",
   "sources": [
    {
+    "title": "Nikon Z 7II/Z 6II Online Manual - Frame Size/Frame Rate and Movie Quality",
+    "publisher": "Nikon",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/07_the_i_menu_03.html",
+    "accessed": "2026-09-10"
+   },
+   {
     "title": "Nikon Z 7II/Z 6II Online Manual - Specifications",
     "publisher": "Nikon",
     "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/15_technical_notes_08.html",
     "accessed": "2026-09-10"
    },
    {
-    "title": "Nikon Z 7II/Z 6II Online Manual - Frame Size/Frame Rate and Movie Quality",
+    "title": "Nikon Z 7II/Z 6II Online Manual - Connecting to HDMI Devices",
     "publisher": "Nikon",
-    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/07_the_i_menu_03.html",
+    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/11_connecting_to_computers_and_hdmi_devices_02.html",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Nikon N-Log Specification Document (Version 1.0.0)",
+    "publisher": "Nikon",
+    "url": "https://download.nikonimglib.com/archive4/WWuOR00CGNjC04dNyIW74y9tBN58/N-Log_Specification_(En)01.pdf",
     "accessed": "2026-09-10"
    },
    {
@@ -83,21 +155,9 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "Nikon Z 7II/Z 6II Online Manual - Connecting to HDMI Devices",
-    "publisher": "Nikon",
-    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/11_connecting_to_computers_and_hdmi_devices_02.html",
-    "accessed": "2026-09-10"
-   },
-   {
     "title": "Nikon Z 7II/Z 6II Online Manual - Movie Shooting Menu: Timecode",
     "publisher": "Nikon",
     "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/09_menu_guide_04_28.html",
-    "accessed": "2026-09-10"
-   },
-   {
-    "title": "Nikon Z 7II/Z 6II Online Manual - Approved Memory Cards",
-    "publisher": "Nikon",
-    "url": "https://onlinemanual.nikonimglib.com/z7II_z6II/en/15_technical_notes_09.html",
     "accessed": "2026-09-10"
    },
    {
@@ -151,6 +211,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": null,
+    "firmwareIntroduced": "1.10",
     "chroma": null,
     "maxFps": 59.94,
     "slowQuick": false,
@@ -219,7 +280,7 @@
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": null,
     "chroma": null,
-    "maxFps": 29.97,
+    "maxFps": 119.88,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,

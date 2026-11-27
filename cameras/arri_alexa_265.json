@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,11 +29,53 @@
    "pixelPitchUm": 8.25,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": "LogC4",
+   "gamut": "ARRI Wide Gamut 4",
+   "nativeColorSpace": null,
+   "pipeline": "ARRI REVEAL Color Science",
+   "encodings": [
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to LogC4 / ARRI Wide Gamut 4)",
+     "kind": "raw",
+     "gamma": "LogC4",
+     "gamut": "ARRI Wide Gamut 4",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to LogC4 / ARRI Wide Gamut 4)"
+     ],
+     "restrictions": "ALEXA 265 records ARRIRAW only (three sensor modes); no gamma or look baked in."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     "ARRI Look File ALF-4 (.alf4)",
+     "ARRI Look File ALF-4c (.alf4c, custom colour management)"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 60,
   "netflixApproved": true,
   "lastVerified": "2026-09-09",
   "sources": [
+   {
+    "title": "ARRI ALEXA 265 (arri.com Cine Cameras) technical data",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/en/cine-systems/cine-cameras/alexa-265",
+    "accessed": "2026-09-09"
+   },
    {
     "title": "ARRI announces the small and lightweight ALEXA 265 camera, revolutionizing 65 mm cinematography (2024-12-05)",
     "publisher": "ARRI",
@@ -41,10 +83,10 @@
     "accessed": "2026-09-09"
    },
    {
-    "title": "ARRI ALEXA 265 (arri.com Cine Cameras) technical data",
+    "title": "ARRI Formats and Data Rate Calculator v2.6.4, model tables",
     "publisher": "ARRI",
-    "url": "https://www.arri.com/en/cine-systems/cine-cameras/alexa-265",
-    "accessed": "2026-09-09"
+    "url": "https://tools.arri.com/fileadmin/adapps/afdc/js/data-embed.js",
+    "accessed": "2026-11-27"
    },
    {
     "title": "ARRI Formats and Resolutions Overview V6.3 (2026-07-15), ALEXA 265 table",
@@ -95,12 +137,6 @@
     "accessed": "2026-09-09"
    },
    {
-    "title": "ALEXA 35 and ALEXA 265 SUP 5.2.0 Release Note (10 November 2025)",
-    "publisher": "ARRI",
-    "url": "https://www.arri.com/resource/blob/401816/e87914fb209548bba4b722700ab2f68d/alexa-35-sup-5-2-0-release-notes-1-data.pdf",
-    "accessed": "2026-09-09"
-   },
-   {
     "title": "Netflix Cameras & Image Capture: Requirements and Best Practices (Wayback capture 2026-08-09; live URL https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices now redirects to studiopartner.netflix.net)",
     "publisher": "Netflix",
     "url": "https://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
@@ -135,7 +171,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -174,7 +209,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -213,7 +247,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,

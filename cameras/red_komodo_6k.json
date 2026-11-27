@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,75 @@
    "pixelPitchUm": 4.4,
    "readout": "Global Shutter"
   },
+  "colorScience": {
+   "logCurve": "Log3G10",
+   "gamut": "REDWideGamutRGB",
+   "nativeColorSpace": null,
+   "pipeline": "IPP2 (Image Processing Pipeline 2)",
+   "encodings": [
+    {
+     "id": "r3d_ipp2_log3g10_rwg",
+     "label": "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)",
+     "kind": "raw",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "prores_rwg_log3g10",
+     "label": "ProRes Color Profile: RWG/Log3G10",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "prores_image_lut_sdr",
+     "label": "ProRes Color Profile: Image / LUT (Display Preset SDR)",
+     "kind": "sdr",
+     "gamma": "SDR display gamma (Output Tone Map + Highlight Roll-Off)",
+     "gamut": "Output Color Space: Rec. 709 (default), DCI-P3 or Rec. 2020",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)"
+     ],
+     "restrictions": "Colour is metadata: ISO, White Balance, Output Color Space, Output Tone Map, Highlight Roll-Off, Display Preset and CDL can be changed in post; the active 3D LUT is saved as a sidecar .cube."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "ProRes Color Profile: RWG/Log3G10",
+      "ProRes Color Profile: Image / LUT (Display Preset SDR)"
+     ],
+     "restrictions": "ProRes Color Profile is RWG/Log3G10 or Image / LUT; every profile bakes ISO and White Balance. Image / LUT bakes Output Color Space, Display Preset (SDR / HDR PQ / HLG), 3D LUT and CDL. Log View is R3D-only (not ProRes). HDR/HLG recording rests on the ProRes Color Profile wording (Display Preset is described as the SDI preview gamma)."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "ProRes Color Profile: RWG/Log3G10",
+      "ProRes Color Profile: Image / LUT (Display Preset SDR)"
+     ],
+     "restrictions": "ProRes Color Profile is RWG/Log3G10 or Image / LUT; every profile bakes ISO and White Balance. Image / LUT bakes Output Color Space, Display Preset (SDR / HDR PQ / HLG), 3D LUT and CDL. Log View is R3D-only (not ProRes). HDR/HLG recording rests on the ProRes Color Profile wording (Display Preset is described as the SDI preview gamma)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 120,
   "netflixApproved": true,
@@ -53,6 +122,12 @@
     "accessed": "2026-05-12"
    },
    {
+    "title": "RED KOMODO Operation Guide v1.7 Rev-B - R3D Quality",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/R3D_Quality.htm",
+    "accessed": "2026-05-12"
+   },
+   {
     "title": "RED KOMODO Operation Guide v1.7 Rev-B - Extension Port",
     "publisher": "RED",
     "url": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/B_MechDrawings/6K_Extension_Port.htm",
@@ -62,12 +137,6 @@
     "title": "RED KOMODO Operation Guide v1.7 Rev-B - Super 35 Anamorphic (6K)",
     "publisher": "RED",
     "url": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/Format/Super35_Ana.htm",
-    "accessed": "2026-05-12"
-   },
-   {
-    "title": "RED KOMODO Operation Guide v1.7 Rev-B - R3D Quality",
-    "publisher": "RED",
-    "url": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/R3D_Quality.htm",
     "accessed": "2026-05-12"
    },
    {
@@ -119,13 +188,18 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "HQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": null,
+    "mbps": [
+     1912,
+     1912
+    ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -135,7 +209,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -150,13 +227,18 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": null,
+    "mbps": [
+     1344,
+     1344
+    ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -166,7 +248,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -181,13 +266,18 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "LQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": null,
+    "mbps": [
+     840,
+     840
+    ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -197,7 +287,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -212,13 +305,19 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.7.5",
+    "compression": "ELQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": null,
+    "mbps": [
+     520,
+     520
+    ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -228,7 +327,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -243,6 +345,8 @@
     "aspect": "2:1",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 42,
     "slowQuick": false,
@@ -259,7 +363,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -274,6 +381,7 @@
     "aspect": "2.4:1",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -291,7 +399,9 @@
      25,
      29.97,
      30,
-     50
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -306,6 +416,7 @@
     "aspect": "16:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -322,7 +433,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -337,6 +451,7 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 48,
     "slowQuick": false,
@@ -353,7 +468,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -368,6 +486,7 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -402,6 +521,8 @@
     "aspect": "16:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -436,6 +557,7 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
@@ -470,6 +592,8 @@
     "aspect": "4:3",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -486,7 +610,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -501,6 +628,8 @@
     "aspect": "6:5",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -517,7 +646,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -532,6 +664,8 @@
     "aspect": "1:1",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": null,
     "slowQuick": false,
@@ -543,7 +677,16 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
     "mbpsByFps": null
    },
    {
@@ -557,6 +700,8 @@
     "aspect": "3:2",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -573,7 +718,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -588,6 +736,8 @@
     "aspect": "4:3",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -604,7 +754,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -619,6 +772,8 @@
     "aspect": "3:2",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -635,7 +790,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -650,6 +808,8 @@
     "aspect": "16:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -666,7 +826,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -681,6 +844,8 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -697,7 +862,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -712,6 +880,8 @@
     "aspect": "17:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "firmwareIntroduced": "1.5.3",
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": 40,
     "slowQuick": false,
@@ -728,7 +898,10 @@
      24,
      25,
      29.97,
-     30
+     30,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -867,6 +1040,7 @@
     "aspect": "1:1",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": null,
     "slowQuick": false,
@@ -878,7 +1052,16 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
     "mbpsByFps": null
    },
    {
@@ -892,6 +1075,7 @@
     "aspect": "16:9",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "compression": "MQ",
     "chroma": "RAW Bayer",
     "maxFps": null,
     "slowQuick": false,
@@ -903,7 +1087,16 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
     "mbpsByFps": null
    }
   ],

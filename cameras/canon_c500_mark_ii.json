@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,181 @@
     3140
    ],
    "pixelPitchUm": 6.4,
-   "readout": "rolling"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Canon Log 2/3",
+   "gamut": "Cinema Gamut (exceeds BT.2020 and DCI-P3)",
+   "nativeColorSpace": "Cinema Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "clog2_cgamut",
+     "label": "Canon Log 2 / C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_cgamut",
+     "label": "Canon Log 3 / C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt2020",
+     "label": "Canon Log 3 / BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt709",
+     "label": "Canon Log 3 / BT.709",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "pq_bt2020",
+     "label": "PQ / BT.2020",
+     "kind": "hdr_pq",
+     "gamma": "PQ (ITU-R BT.2100)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "hlg_bt2020",
+     "label": "HLG / BT.2020",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt2020",
+     "label": "BT.709 Wide DR / BT.2020",
+     "kind": "sdr",
+     "gamma": "BT.709 Wide DR",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt709",
+     "label": "BT.709 Wide DR / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Wide DR",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "bt709_normal_bt2020",
+     "label": "BT.709 Normal / BT.2020",
+     "kind": "sdr",
+     "gamma": "BT.709 Normal",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "bt709_normal_bt709",
+     "label": "BT.709 Normal / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Normal",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "bt709_standard_bt709",
+     "label": "BT.709 Standard / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Standard",
+     "gamut": "BT.709",
+     "firmware": "1.0.3.1"
+    },
+    {
+     "id": "canon_709_bt709",
+     "label": "Canon 709 / BT.709",
+     "kind": "sdr",
+     "gamma": "Canon 709",
+     "gamut": "BT.709",
+     "firmware": "1.0.6.1"
+    },
+    {
+     "id": "cinema_raw_light",
+     "label": "Cinema RAW Light (developed in post)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon Cinema RAW Light",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Custom picture gamma / colour space are not baked into Cinema RAW Light; they drive monitoring, proxies and metadata."
+    },
+    {
+     "codec": "Canon Cinema RAW Light HQ",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Custom picture gamma / colour space are not baked into Cinema RAW Light; they drive monitoring, proxies and metadata."
+    },
+    {
+     "codec": "Canon Cinema RAW Light ST",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Custom picture gamma / colour space are not baked into Cinema RAW Light; they drive monitoring, proxies and metadata."
+    },
+    {
+     "codec": "Canon Cinema RAW Light LT",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Custom picture gamma / colour space are not baked into Cinema RAW Light; they drive monitoring, proxies and metadata."
+    },
+    {
+     "codec": "XF-AVC",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "10-bit 4:2:2 XF-AVC: every [Gamma/Color Space] combination is available; the manual prints no restriction by XF-AVC variant."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,
@@ -47,17 +221,17 @@
     "accessed": "2026-05-04"
    },
    {
+    "title": "EOS C300 Mark III, EOS C500 Mark II Instruction Manual, file version 2.4",
+    "publisher": "Canon",
+    "url": "https://gdlp01.c-wss.com/gds/5/0300042345/10/eosc300mk3-500mk2-im15-en.pdf",
+    "accessed": "2026-05-04"
+   },
+   {
     "title": "おもな仕様 EOS C500 Mark II",
     "publisher": "Canon",
     "url": "http://web.archive.org/web/20250906204424/https://canon.jp/biz/product/camera/pro-imaging/cinema-eos/lineup/ces-camera/c500mk2/spec",
     "accessed": "2026-05-04",
     "archived": true
-   },
-   {
-    "title": "EOS C300 Mark III, EOS C500 Mark II Instruction Manual, file version 2.4",
-    "publisher": "Canon",
-    "url": "https://gdlp01.c-wss.com/gds/5/0300042345/10/eosc300mk3-500mk2-im15-en.pdf",
-    "accessed": "2026-05-04"
    },
    {
     "title": "EOS C500 Mark II - Canon Camera Museum",
@@ -105,6 +279,14 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -127,7 +309,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 2100,
+     "25": 2100,
+     "50": 2100,
+     "23.976": 2100,
+     "29.97": 2100,
+     "59.94": 2100
+    }
    },
    {
     "mode": "Anamorphic 4:3 Cinema RAW Light",
@@ -137,6 +326,15 @@
     "aspect": "4:3",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -159,7 +357,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1480,
+     "25": 1480,
+     "50": 1480,
+     "23.976": 1480,
+     "29.97": 1480,
+     "59.94": 1480
+    }
    },
    {
     "mode": "Anamorphic 6:5 Cinema RAW Light",
@@ -169,6 +374,15 @@
     "aspect": "6:5",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -191,7 +405,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1330,
+     "25": 1330,
+     "50": 1330,
+     "23.976": 1330,
+     "29.97": 1330,
+     "59.94": 1330
+    }
    },
    {
     "mode": "Super 35mm Cinema RAW Light",
@@ -201,6 +422,14 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -223,7 +452,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1000,
+     "25": 1000,
+     "50": 1000,
+     "23.976": 1000,
+     "29.97": 1000,
+     "59.94": 1000
+    }
    },
    {
     "mode": "Super 16mm Cinema RAW Light",
@@ -233,6 +469,14 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light",
     "bitDepth": 12,
+    "bitDepthByFps": {
+     "24": 12,
+     "25": 12,
+     "50": 10,
+     "59.94": 10,
+     "29.97": 12,
+     "23.976": 12
+    },
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
@@ -255,7 +499,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 250,
+     "25": 250,
+     "50": 250,
+     "23.976": 250,
+     "29.97": 250,
+     "59.94": 250
+    }
    },
    {
     "mode": "5.9K Full Frame Cinema RAW Light HQ",
@@ -265,6 +516,8 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
+    "compression": "HQ",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -285,7 +538,12 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1700,
+     "25": 1770,
+     "23.976": 1700,
+     "29.97": 2120
+    }
    },
    {
     "mode": "5.9K Full Frame Cinema RAW Light ST",
@@ -295,6 +553,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -317,7 +576,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 836,
+     "25": 871,
+     "50": 1750,
+     "23.976": 835,
+     "29.97": 1050,
+     "59.94": 2090
+    }
    },
    {
     "mode": "5.9K Full Frame Cinema RAW Light LT",
@@ -327,6 +593,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -349,7 +616,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 544,
+     "25": 566,
+     "50": 1140,
+     "23.976": 543,
+     "29.97": 679,
+     "59.94": 1360
+    }
    },
    {
     "mode": "Anamorphic 4:3 Cinema RAW Light HQ",
@@ -359,6 +633,8 @@
     "aspect": "4:3",
     "codec": "Canon Cinema RAW Light HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
+    "compression": "HQ",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -379,7 +655,12 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1200,
+     "25": 1250,
+     "23.976": 1200,
+     "29.97": 1500
+    }
    },
    {
     "mode": "Anamorphic 4:3 Cinema RAW Light ST",
@@ -389,6 +670,7 @@
     "aspect": "4:3",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -411,7 +693,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 590,
+     "25": 615,
+     "50": 1230,
+     "23.976": 590,
+     "29.97": 737,
+     "59.94": 1480
+    }
    },
    {
     "mode": "Anamorphic 4:3 Cinema RAW Light LT",
@@ -421,6 +710,7 @@
     "aspect": "4:3",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -443,7 +733,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 384,
+     "25": 400,
+     "50": 799,
+     "23.976": 383,
+     "29.97": 479,
+     "59.94": 958
+    }
    },
    {
     "mode": "Anamorphic 6:5 Cinema RAW Light HQ",
@@ -453,6 +750,8 @@
     "aspect": "6:5",
     "codec": "Canon Cinema RAW Light HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
+    "compression": "HQ",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -473,7 +772,12 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1080,
+     "25": 1130,
+     "23.976": 1080,
+     "29.97": 1350
+    }
    },
    {
     "mode": "Anamorphic 6:5 Cinema RAW Light ST",
@@ -483,6 +787,7 @@
     "aspect": "6:5",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -505,7 +810,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 531,
+     "25": 553,
+     "50": 1110,
+     "23.976": 530,
+     "29.97": 663,
+     "59.94": 1330
+    }
    },
    {
     "mode": "Anamorphic 6:5 Cinema RAW Light LT",
@@ -515,6 +827,7 @@
     "aspect": "6:5",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -537,7 +850,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 345,
+     "25": 360,
+     "50": 719,
+     "23.976": 345,
+     "29.97": 431,
+     "59.94": 861
+    }
    },
    {
     "mode": "Super 35mm Cinema RAW Light HQ",
@@ -547,6 +867,8 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
+    "compression": "HQ",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -569,7 +891,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 807,
+     "25": 841,
+     "50": 1690,
+     "23.976": 807,
+     "29.97": 1010,
+     "59.94": 2020
+    }
    },
    {
     "mode": "Super 35mm Cinema RAW Light ST",
@@ -579,6 +908,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -601,7 +931,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 398,
+     "25": 414,
+     "50": 828,
+     "23.976": 397,
+     "29.97": 497,
+     "59.94": 993
+    }
    },
    {
     "mode": "Super 35mm Cinema RAW Light LT",
@@ -611,6 +948,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -633,7 +971,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 259,
+     "25": 269,
+     "50": 538,
+     "23.976": 258,
+     "29.97": 323,
+     "59.94": 645
+    }
    },
    {
     "mode": "Super 16mm Cinema RAW Light HQ",
@@ -643,6 +988,8 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
+    "compression": "HQ",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -665,7 +1012,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 205,
+     "25": 213,
+     "50": 426,
+     "23.976": 205,
+     "29.97": 256,
+     "59.94": 511
+    }
    },
    {
     "mode": "Super 16mm Cinema RAW Light ST",
@@ -675,6 +1029,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -697,7 +1052,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 101,
+     "25": 105,
+     "50": 210,
+     "23.976": 101,
+     "29.97": 126,
+     "59.94": 252
+    }
    },
    {
     "mode": "Super 16mm Cinema RAW Light LT",
@@ -707,6 +1069,7 @@
     "aspect": "17:9",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.1.1.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -729,7 +1092,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 66,
+     "25": 69,
+     "50": 137,
+     "23.976": 66,
+     "29.97": 82,
+     "59.94": 164
+    }
    },
    {
     "mode": "4K DCI Full Frame XF-AVC Intra",
@@ -761,7 +1131,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "23.976": 410,
+     "29.97": 410,
+     "59.94": 810
+    }
    },
    {
     "mode": "4K DCI Full Frame XF-AVC Long GOP",
@@ -771,6 +1148,7 @@
     "aspect": "17:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -793,7 +1171,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 260,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 260
+    }
    },
    {
     "mode": "4K DCI Super 35mm Crop XF-AVC Intra",
@@ -825,7 +1210,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "23.976": 410,
+     "29.97": 410,
+     "59.94": 810
+    }
    },
    {
     "mode": "4K DCI Super 35mm Crop XF-AVC Long GOP",
@@ -835,6 +1227,7 @@
     "aspect": "17:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -857,7 +1250,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 260,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 260
+    }
    },
    {
     "mode": "4K UHD Full Frame XF-AVC Intra",
@@ -889,7 +1289,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "23.976": 410,
+     "29.97": 410,
+     "59.94": 810
+    }
    },
    {
     "mode": "4K UHD Full Frame XF-AVC Long GOP",
@@ -899,6 +1306,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -921,7 +1329,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 260,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 260
+    }
    },
    {
     "mode": "4K UHD Super 35mm Crop XF-AVC Intra",
@@ -953,7 +1368,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "23.976": 410,
+     "29.97": 410,
+     "59.94": 810
+    }
    },
    {
     "mode": "4K UHD Super 35mm Crop XF-AVC Long GOP",
@@ -963,6 +1385,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -985,7 +1408,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 260,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 260
+    }
    },
    {
     "mode": "2K DCI Full Frame XF-AVC Intra",
@@ -1017,7 +1447,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "2K DCI Full Frame XF-AVC Long GOP",
@@ -1027,6 +1464,7 @@
     "aspect": "17:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1049,7 +1487,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
    },
    {
     "mode": "2K DCI Super 35mm Crop XF-AVC Intra",
@@ -1081,7 +1526,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "2K DCI Super 35mm Crop XF-AVC Long GOP",
@@ -1091,6 +1543,7 @@
     "aspect": "17:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1113,7 +1566,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
    },
    {
     "mode": "2K DCI Super 16mm Crop XF-AVC Intra",
@@ -1145,7 +1605,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "2K DCI Super 16mm Crop XF-AVC Long GOP",
@@ -1155,6 +1622,7 @@
     "aspect": "17:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -1177,7 +1645,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
    },
    {
     "mode": "Full HD Full Frame XF-AVC Intra",
@@ -1209,7 +1684,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "Full HD Full Frame XF-AVC Long GOP",
@@ -1219,6 +1701,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1241,7 +1724,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
    },
    {
     "mode": "Full HD Super 35mm Crop XF-AVC Intra",
@@ -1273,7 +1763,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "Full HD Super 35mm Crop XF-AVC Long GOP",
@@ -1283,6 +1780,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -1305,7 +1803,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
    },
    {
     "mode": "Full HD Super 16mm Crop XF-AVC Intra",
@@ -1337,7 +1842,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "Full HD Super 16mm Crop XF-AVC Long GOP",
@@ -1347,6 +1859,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -1369,7 +1882,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "50": 50,
+     "23.976": 50,
+     "29.97": 50,
+     "59.94": 50
+    }
    },
    {
     "mode": "720p Full Frame XF-AVC Long GOP",
@@ -1379,6 +1899,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1397,7 +1918,10 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "50": 24,
+     "59.94": 24
+    }
    },
    {
     "mode": "720p Super 35mm Crop XF-AVC Long GOP",
@@ -1407,6 +1931,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1425,7 +1950,10 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "50": 24,
+     "59.94": 24
+    }
    },
    {
     "mode": "720p Super 16mm Crop XF-AVC Long GOP",
@@ -1435,6 +1963,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1453,7 +1982,10 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "50": 24,
+     "59.94": 24
+    }
    },
    {
     "mode": "Full HD XF-AVC Intra 59.94i/50.00i (interlaced)",
@@ -1481,7 +2013,10 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "50": 160,
+     "59.94": 160
+    }
    },
    {
     "mode": "Full HD XF-AVC Long GOP 59.94i/50.00i (interlaced)",
@@ -1491,6 +2026,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.2.1",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1509,7 +2045,10 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "50": 50,
+     "59.94": 50
+    }
    }
   ],
   "url": "https://www.openspecs.video/cameras/canon_c500_mark_ii",
@@ -1517,6 +2056,7 @@
    "tcIn": true,
    "tcOut": true,
    "genlock": true,
+   "genlockRequirement": "Requires an optional EU-V1 or EU-V2 expansion unit.",
    "clockDrift": null
   }
  }

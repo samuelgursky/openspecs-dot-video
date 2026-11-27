@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -19,15 +19,100 @@
   "status": "current_active_sl_flagship_body",
   "sensor": {
    "format": "Full Frame",
-   "widthMm": 36,
-   "heightMm": 24,
-   "diagonalMm": 43.27,
-   "photosites": [
+   "widthMm": null,
+   "heightMm": null,
+   "diagonalMm": null,
+   "photosites": null,
+   "stillImagePx": [
     9520,
     6336
    ],
    "pixelPitchUm": null,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "L-Log",
+   "gamut": "Rec. 2020",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "rec709",
+     "label": "Rec. 709 (Video Gamma Off)",
+     "kind": "sdr",
+     "gamma": "Rec. 709",
+     "gamut": "Rec. 709",
+     "firmware": null
+    },
+    {
+     "id": "video_style",
+     "label": "Video Style (5 profiles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_rec2020",
+     "label": "HLG Rec. 2020",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "Rec. 2020",
+     "firmware": null
+    },
+    {
+     "id": "llog_rec2020",
+     "label": "L-Log Rec. 2020",
+     "kind": "log",
+     "gamma": "L-Log",
+     "gamut": "Rec. 2020",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. MP4 H.265 rows are Rec. 709 / Video Style only; HLG and L-Log need MOV. Technical Data: in MOV C8K/8K, HDMI output with HLG/L-Log changes the output to C4K/4K 4:2:2 10-bit."
+    },
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. The 8-bit H.264 modes (all MP4 H.264 and the 8-bit MOV rows) are therefore Rec. 709 / Video Style only; HLG and L-Log need a 10-bit MOV H.264 mode."
+    },
+    {
+     "codec": "ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. ProRes is 10-bit 4:2:2 MOV, which none of the exclusions cover; Leica prints no ProRes-specific gamma rule."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cub"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 119.88,
@@ -41,15 +126,15 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "PRESS RELEASE - New: Leica SL3",
-    "publisher": "Leica",
-    "url": "https://leica-camera.com/sites/default/files/2024-03/press_release_leica_sl3_march_2024.pdf",
-    "accessed": "2026-09-10"
-   },
-   {
     "title": "Leica SL3 - Instructions (EN, v1.0)",
     "publisher": "Leica",
     "url": "https://leica-camera.com/sites/default/files/pm-14578-Leica-SL3_Instructions_en_1.0.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "PRESS RELEASE - New: Leica SL3",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/2024-03/press_release_leica_sl3_march_2024.pdf",
     "accessed": "2026-09-10"
    },
    {
@@ -282,7 +367,7 @@
     "codec": "H.265",
     "bitDepth": 10,
     "chroma": "4:2:0",
-    "maxFps": null,
+    "maxFps": 119.88,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -295,7 +380,10 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     25,
+     29.97
+    ],
     "mbpsByFps": null
    },
    {
@@ -507,6 +595,7 @@
     "aspect": "4:3",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -537,6 +626,7 @@
     "aspect": "17:9",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0.0",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -571,6 +661,7 @@
     "aspect": "16:9",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0.0",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -605,6 +696,7 @@
     "aspect": "16:9",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0.0",
     "chroma": "4:2:2",
     "maxFps": 119.88,
     "slowQuick": false,
@@ -641,6 +733,7 @@
     "aspect": "17:9",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -673,6 +766,7 @@
     "aspect": "16:9",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,

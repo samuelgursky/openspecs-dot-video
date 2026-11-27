@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,92 @@
    ],
    "pixelPitchUm": 4.3,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (9 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d",
+     "label": "Cinelike D",
+     "kind": "sdr",
+     "gamma": "Cinelike D",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v",
+     "label": "Cinelike V",
+     "kind": "sdr",
+     "gamma": "Cinelike V",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like2100_hlg",
+     "label": "Like2100(HLG)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": null,
+     "firmware": "1.6"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264/MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D",
+      "Cinelike V",
+      "Like709"
+     ],
+     "restrictions": "8-bit MP4/AVCHD only, so no Like2100(HLG) (fw Ver.1.6 limits it to MOV 10-bit). The S1R has no V-Log."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D",
+      "Cinelike V",
+      "Like709",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "MOV 4:2:0 10-bit (5K etc.); Like2100(HLG) from fw Ver.1.6."
+    },
+    {
+     "codec": "Uncompressed HDMI output",
+     "raw": false,
+     "options": null,
+     "restrictions": null
+    }
+   ],
+   "luts": {
+    "inCameraLooks": null,
+    "userImport": null,
+    "baked": null,
+    "monitoringOnly": null,
+    "formats": null
+   }
   },
   "slowAndQuick": null,
   "maxFps": 59.94,
@@ -117,6 +203,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -148,6 +235,7 @@
     "aspect": "4:3",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.6",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -170,14 +258,96 @@
     "mbpsByFps": null
    },
    {
-    "mode": "HDMI video output family",
+    "mode": "HDMI 3840 × 2160 10-bit 4:2:2 50/59.94p",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
     "aspect": "16:9",
     "codec": "Uncompressed HDMI output",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.6",
+    "captureCondition": "Firmware 1.6, Creative Video mode, 4K/60p or 4K/50p Bit Mode. Card recording is disabled during 10-bit output.",
     "chroma": "4:2:2",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HDMI 3840 × 2160 8-bit 4:2:0 50/59.94p",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI output",
+    "bitDepth": 8,
+    "firmwareIntroduced": "1.6",
+    "captureCondition": "Firmware 1.6, Creative Video mode, 4K/60p or 4K/50p Bit Mode.",
+    "chroma": "4:2:0",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HDMI 3840 × 2160 8-bit",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI output",
+    "bitDepth": 8,
+    "captureCondition": "Creative Video mode. HDMI output follows the selected recording quality; Panasonic specifies 8-bit output.",
+    "chroma": null,
+    "maxFps": 29.97,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "HDMI 1920 × 1080 8-bit",
+    "width": 1920,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Uncompressed HDMI output",
+    "bitDepth": 8,
+    "captureCondition": "Creative Video mode. HDMI output follows the selected recording quality; Panasonic specifies 8-bit output.",
+    "chroma": null,
     "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,

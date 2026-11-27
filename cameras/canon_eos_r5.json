@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,117 @@
    "pixelPitchUm": 4.4,
    "readout": "rolling"
   },
+  "colorScience": {
+   "logCurve": "Canon Log, Canon Log 3",
+   "gamut": "Rec. ITU-R BT.709 / BT.2020 / Cinema Gamut (mode-dependent; Cinema Gamut with Canon Log 3 only)",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "picture_style",
+     "label": "Picture Style (Auto, Standard, Portrait, Landscape, Fine Detail, Neutral, Faithful, Monochrome, User Def. 1-3)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "hdr_pq",
+     "label": "HDR PQ",
+     "kind": "hdr_pq",
+     "gamma": "PQ (ITU-R BT.2100 / SMPTE ST 2084)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "canon_log_bt709",
+     "label": "Canon Log / BT.709",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "canon_log_bt2020",
+     "label": "Canon Log / BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "canon_log_3_bt709",
+     "label": "Canon Log 3 / BT.709",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.709",
+     "firmware": "1.3.0"
+    },
+    {
+     "id": "canon_log_3_bt2020",
+     "label": "Canon Log 3 / BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.2020",
+     "firmware": "1.3.0"
+    },
+    {
+     "id": "canon_log_3_cinema_gamut",
+     "label": "Canon Log 3 / Cinema Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "Cinema Gamut",
+     "firmware": "1.3.0"
+    },
+    {
+     "id": "raw_movie",
+     "label": "RAW movie (CRM; processed in Digital Photo Professional)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon RAW",
+     "raw": true,
+     "options": [
+      "RAW movie (CRM; processed in Digital Photo Professional)"
+     ],
+     "restrictions": "RAW / RAW (Light) 12-bit CRM to CFexpress only; Canon Log on/off and HDR PQ are recording settings but colour is decided at RAW processing."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Picture Style (Auto, Standard, Portrait, Landscape, Fine Detail, Neutral, Faithful, Monochrome, User Def. 1-3)",
+      "HDR PQ",
+      "Canon Log / BT.709",
+      "Canon Log / BT.2020",
+      "Canon Log 3 / BT.709",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / Cinema Gamut"
+     ],
+     "restrictions": "10-bit 4:2:2 H.265 when Canon Log or HDR PQ is on; 8-bit 4:2:0 H.265 (8K, Picture Style) when both are off. Time-lapse H.265 rows are 8-bit 4:2:0 BT.709 Picture Style only."
+    },
+    {
+     "codec": "H.264/MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "Picture Style (Auto, Standard, Portrait, Landscape, Fine Detail, Neutral, Faithful, Monochrome, User Def. 1-3)"
+     ],
+     "restrictions": "4K / Full HD with Canon Log and HDR PQ off: 8-bit 4:2:0 BT.709 Picture Style only; enabling Canon Log or HDR PQ switches recording to 10-bit H.265 (specifications PDF)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": false,
+    "formats": []
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 119.88,
   "netflixApproved": false,
@@ -41,21 +152,9 @@
     "accessed": "2026-05-07"
    },
    {
-    "title": "The Secret Is Out: Canon Officially Announces The Canon EOS R5 and R6, The Company's Most Advanced Full-Frame Mirrorless Cameras Ever",
-    "publisher": "Canon",
-    "url": "https://www.usa.canon.com/newsroom/2020/20200709-camera",
-    "accessed": "2026-05-07"
-   },
-   {
     "title": "Canon EOS R5 Advanced User Guide - Specifications",
     "publisher": "Canon",
     "url": "https://cam.start.canon/en/C003/manual/html/UG-09_Reference_0100.html",
-    "accessed": "2026-05-07"
-   },
-   {
-    "title": "EOS R5 - Canon Camera Museum",
-    "publisher": "Canon",
-    "url": "https://global.canon/en/c-museum/product/dslr894.html",
     "accessed": "2026-05-07"
    },
    {
@@ -65,15 +164,33 @@
     "accessed": "2026-05-07"
    },
    {
-    "title": "Firmware Notice: EOS R5: Firmware Version 2.2.1",
+    "title": "The Secret Is Out: Canon Officially Announces The Canon EOS R5 and R6, The Company's Most Advanced Full-Frame Mirrorless Cameras Ever",
     "publisher": "Canon",
-    "url": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R5-Firmware-Version-2-2-1",
+    "url": "https://www.usa.canon.com/newsroom/2020/20200709-camera",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "EOS R5 - Canon Camera Museum",
+    "publisher": "Canon",
+    "url": "https://global.canon/en/c-museum/product/dslr894.html",
     "accessed": "2026-05-07"
    },
    {
     "title": "Canon EOS R5 Advanced User Guide - Movie Recording Quality",
     "publisher": "Canon",
     "url": "https://cam.start.canon/en/C003/manual/html/UG-03_Shooting-2_0040.html",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Canon EOS R5 Advanced User Guide - Other Menu Functions",
+    "publisher": "Canon",
+    "url": "https://cam.start.canon/en/C003/manual/html/UG-03_Shooting-2_0150.html",
+    "accessed": "2026-05-07"
+   },
+   {
+    "title": "Firmware Notice: EOS R5: Firmware Version 2.2.1",
+    "publisher": "Canon",
+    "url": "https://www.usa.canon.com/support/canon-product-advisories/Firmware-Notice-EOS-R5-Firmware-Version-2-2-1",
     "accessed": "2026-05-07"
    },
    {
@@ -86,12 +203,6 @@
     "title": "Canon EOS R5 Advanced User Guide - Time Code",
     "publisher": "Canon",
     "url": "https://cam.start.canon/en/C003/manual/html/UG-03_Shooting-2_0060.html",
-    "accessed": "2026-05-07"
-   },
-   {
-    "title": "Canon EOS R5 Advanced User Guide - Other Menu Functions",
-    "publisher": "Canon",
-    "url": "https://cam.start.canon/en/C003/manual/html/UG-03_Shooting-2_0150.html",
     "accessed": "2026-05-07"
    },
    {
@@ -114,7 +225,7 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "1.896:1",
-    "codec": "Cinema RAW Light",
+    "codec": "Canon RAW",
     "bitDepth": 12,
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
@@ -206,6 +317,7 @@
     "aspect": "1.896:1",
     "codec": "H.265/HEVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -234,8 +346,9 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "1.896:1",
-    "codec": "Cinema RAW Light",
+    "codec": "Canon RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -262,8 +375,9 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "1.896:1",
-    "codec": "Cinema RAW Light",
+    "codec": "Canon RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -350,6 +464,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -435,6 +550,7 @@
     "aspect": "1.896:1",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -523,6 +639,7 @@
     "aspect": "1.896:1",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -637,6 +754,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -723,6 +841,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -950,6 +1069,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 119.88,
     "slowQuick": false,
@@ -976,7 +1096,7 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "1.896:1",
-    "codec": "Cinema RAW Light",
+    "codec": "Canon RAW",
     "bitDepth": 12,
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
@@ -1068,6 +1188,7 @@
     "aspect": "1.896:1",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1096,8 +1217,9 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "1.896:1",
-    "codec": "Cinema RAW Light",
+    "codec": "Canon RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1124,8 +1246,9 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "1.896:1",
-    "codec": "Cinema RAW Light",
+    "codec": "Canon RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -1212,6 +1335,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1297,6 +1421,7 @@
     "aspect": "1.896:1",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1385,6 +1510,7 @@
     "aspect": "1.896:1",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1499,6 +1625,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1585,6 +1712,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1812,6 +1940,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 119.88,
     "slowQuick": false,
@@ -1841,7 +1970,7 @@
     "codec": "H.265/HEVC",
     "bitDepth": 8,
     "chroma": "4:2:0",
-    "maxFps": 29.97,
+    "maxFps": null,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -1869,7 +1998,7 @@
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
     "chroma": "4:2:0",
-    "maxFps": 29.97,
+    "maxFps": null,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -1897,7 +2026,7 @@
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
     "chroma": "4:2:0",
-    "maxFps": 29.97,
+    "maxFps": null,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -1984,6 +2113,7 @@
     "aspect": "1.896:1",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -2072,6 +2202,7 @@
     "aspect": "16:9",
     "codec": "H.264/MPEG-4 AVC",
     "bitDepth": 8,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -2161,6 +2292,7 @@
     "aspect": "1.896:1",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -2249,6 +2381,7 @@
     "aspect": "16:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,

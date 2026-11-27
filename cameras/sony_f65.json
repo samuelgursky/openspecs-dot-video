@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,118 @@
    ],
    "pixelPitchUm": 3.01,
    "readout": "mechanical_rotary_shutter_masked_cmos"
+  },
+  "colorScience": {
+   "logCurve": "S-Log2 / S-Log3",
+   "gamut": "S-Gamut / S-Gamut3.Cine",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "f65raw",
+     "label": "F65RAW",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": "S-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "slog2",
+     "label": "S-Log2 (Gamma Category Special 3)",
+     "kind": "log",
+     "gamma": "S-Log2",
+     "gamut": "S-Gamut or F900 (Color Space)",
+     "firmware": null
+    },
+    {
+     "id": "slog3",
+     "label": "S-Log3 (Gamma Category Special 4)",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut or F900 (Color Space)",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-Gamut3 (S-Log3)",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-Gamut3.Cine (S-Log3)",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "hypergamma",
+     "label": "HyperGamma (7:HG8009G40 / 8:HG8009G33)",
+     "kind": "sdr",
+     "gamma": "HG8009G40 / HG8009G33",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "user_gamma",
+     "label": "User gamma (1:709(800%) or imported F65 gamma)",
+     "kind": "sdr",
+     "gamma": "709(800%) / user",
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "F65RAW-SQ",
+     "raw": true,
+     "options": [
+      "F65RAW"
+     ],
+     "restrictions": null
+    },
+    {
+     "codec": "F65RAW-Lite",
+     "raw": true,
+     "options": [
+      "F65RAW"
+     ],
+     "restrictions": null
+    },
+    {
+     "codec": "F65RAW-HFR",
+     "raw": true,
+     "options": [
+      "F65RAW"
+     ],
+     "restrictions": null
+    },
+    {
+     "codec": "MPEG-4 SStP",
+     "raw": false,
+     "options": [
+      "S-Log2 (Gamma Category Special 3)",
+      "S-Log3 (Gamma Category Special 4)",
+      "S-Gamut3 (S-Log3)",
+      "S-Gamut3.Cine (S-Log3)",
+      "HyperGamma (7:HG8009G40 / 8:HG8009G33)",
+      "User gamma (1:709(800%) or imported F65 gamma)"
+     ],
+     "restrictions": "HD mode (SR codec). Hyper gammas only in Custom shoot mode; S-Gamut3 and S-Gamut3.Cine force S-Log3. Sony prints no gamma restriction by SR bit depth or chroma."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,
@@ -123,10 +235,7 @@
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     2000,
-     5000
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -139,13 +248,7 @@
      50,
      59.94
     ],
-    "mbpsByFps": {
-     "24": 2000,
-     "25": 2143,
-     "23.976": 2000,
-     "29.97": 2500,
-     "59.94": 5000
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "F65RAW-Lite 16-bit linear RAW 4096x2160",
@@ -161,10 +264,7 @@
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1200,
-     3000
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -177,13 +277,7 @@
      50,
      59.94
     ],
-    "mbpsByFps": {
-     "24": 1200,
-     "25": 1250,
-     "23.976": 1200,
-     "29.97": 1500,
-     "59.94": 3000
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "F65RAW-HFR 16-bit linear RAW",
@@ -199,22 +293,18 @@
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     5000,
-     5000
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     119.88,
-     120
+     23.976,
+     24,
+     25,
+     29.97
     ],
-    "mbpsByFps": {
-     "120": 5000,
-     "119.88": 5000
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "HD SStP 4:4:4 RGB SR-HQ",
@@ -224,16 +314,14 @@
     "aspect": "16:9",
     "codec": "MPEG-4 SStP",
     "bitDepth": 12,
+    "captureCondition": "SRMASTER nominal codec class: 880 Mbps.",
     "chroma": "RGB",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     750,
-     938
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -244,12 +332,7 @@
      25,
      29.97
     ],
-    "mbpsByFps": {
-     "24": 750,
-     "25": 789,
-     "23.976": 750,
-     "29.97": 938
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "HD SStP 4:4:4 RGB SR-SQ",
@@ -259,16 +342,14 @@
     "aspect": "16:9",
     "codec": "MPEG-4 SStP",
     "bitDepth": 10,
+    "captureCondition": "SRMASTER nominal codec class: 440 Mbps.",
     "chroma": "RGB",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     400,
-     500
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -279,12 +360,7 @@
      25,
      29.97
     ],
-    "mbpsByFps": {
-     "24": 400,
-     "25": 417,
-     "23.976": 400,
-     "29.97": 500
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "HD SStP 4:2:2 YCbCr SR-SQ",
@@ -294,6 +370,7 @@
     "aspect": "16:9",
     "codec": "MPEG-4 SStP",
     "bitDepth": 10,
+    "captureCondition": "SRMASTER nominal codec class: 440 Mbps. Sony specifies 880 Mbps at 59.94p for 1080 4:2:2 SR-SQ.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -301,9 +378,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     400,
+     880,
      880
     ],
+    "mbpsBasisFps": 59.94,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -317,11 +396,6 @@
      59.94
     ],
     "mbpsByFps": {
-     "24": 400,
-     "25": 417,
-     "50": 789,
-     "23.976": 400,
-     "29.97": 500,
      "59.94": 880
     }
    },
@@ -333,16 +407,14 @@
     "aspect": "16:9",
     "codec": "MPEG-4 SStP",
     "bitDepth": 10,
+    "captureCondition": "SRMASTER nominal codec class: 220 Mbps.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     211,
-     500
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -355,14 +427,7 @@
      50,
      59.94
     ],
-    "mbpsByFps": {
-     "24": 211,
-     "25": 219,
-     "50": 417,
-     "23.976": 211,
-     "29.97": 263,
-     "59.94": 500
-    }
+    "mbpsByFps": null
    }
   ],
   "url": "https://www.openspecs.video/cameras/sony_f65",

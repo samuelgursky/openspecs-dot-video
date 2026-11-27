@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,39 @@
    ],
    "pixelPitchUm": 6,
    "readout": "rolling-shutter-class MOS readout; exact scan time not published in checked official Panasonic VariCam sources"
+  },
+  "colorScience": {
+   "logCurve": "V-Log",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": "V-Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "v_raw",
+     "label": "V-RAW (12-bit/10-bit V-Log uncompressed)",
+     "kind": "raw",
+     "gamma": "V-Log",
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "V-RAW",
+     "raw": true,
+     "options": [
+      "V-RAW (12-bit/10-bit V-Log uncompressed)"
+     ],
+     "restrictions": "RAW only (no internal AVC-ULTRA/ProRes); main colour fixed to V-Log with the AU-VCXRAW2 attached."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": null
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,

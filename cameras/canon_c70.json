@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,211 @@
     2160
    ],
    "pixelPitchUm": 6.4,
-   "readout": "rolling"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Canon Log 2 / Canon Log 3",
+   "gamut": "Cinema Gamut, BT.709, BT.2020",
+   "nativeColorSpace": "Cinema Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "clog2_cgamut",
+     "label": "Canon Log 2 / C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_cgamut",
+     "label": "Canon Log 3 / C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt2020",
+     "label": "Canon Log 3 / BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt709",
+     "label": "Canon Log 3 / BT.709",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "pq_bt2020",
+     "label": "PQ / BT.2020",
+     "kind": "hdr_pq",
+     "gamma": "PQ (ITU-R BT.2100)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "hlg_bt2020",
+     "label": "HLG / BT.2020",
+     "kind": "hdr_hlg",
+     "gamma": "HLG (ITU-R BT.2100)",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt2020",
+     "label": "BT.709 Wide DR / BT.2020",
+     "kind": "sdr",
+     "gamma": "BT.709 Wide DR",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt709",
+     "label": "BT.709 Wide DR / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Wide DR",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "bt709_normal_bt2020",
+     "label": "BT.709 Normal / BT.2020",
+     "kind": "sdr",
+     "gamma": "BT.709 Normal",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "bt709_normal_bt709",
+     "label": "BT.709 Normal / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Normal",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "bt709_standard_bt709",
+     "label": "BT.709 Standard / BT.709",
+     "kind": "sdr",
+     "gamma": "BT.709 Standard",
+     "gamut": "BT.709",
+     "firmware": "1.0.1.1"
+    },
+    {
+     "id": "canon_709_bt709",
+     "label": "Canon 709 / BT.709",
+     "kind": "sdr",
+     "gamma": "Canon 709",
+     "gamut": "BT.709",
+     "firmware": "1.0.5.1"
+    },
+    {
+     "id": "cinema_raw_light",
+     "label": "Cinema RAW Light (developed in post)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon Cinema RAW Light ST",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Gamma / colour space are not baked into RAW."
+    },
+    {
+     "codec": "Canon Cinema RAW Light LT",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Gamma / colour space are not baked into RAW."
+    },
+    {
+     "codec": "Canon Cinema RAW Light HQ",
+     "raw": true,
+     "options": [
+      "Cinema RAW Light (developed in post)"
+     ],
+     "restrictions": "Gamma / colour space are not baked into RAW."
+    },
+    {
+     "codec": "XF-AVC",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "10-bit 4:2:2: every [Gamma/Color Space] combination. Proxy clips (slot B, XF-AVC 2K 8-bit 4:2:0) can be converted with [Proxy Rec Color Conversion]: Conform to Custom Picture, BT.709 (Wide DR) or BT.709 (CMT 709, firmware 1.0.5.1)."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "MP4 HEVC 10-bit 4:2:2 / 4:2:0: every [Gamma/Color Space] combination."
+    },
+    {
+     "codec": "H.264/AVC",
+     "raw": false,
+     "options": [
+      "Canon Log 2 / C.Gamut",
+      "Canon Log 3 / C.Gamut",
+      "Canon Log 3 / BT.2020",
+      "Canon Log 3 / BT.709",
+      "PQ / BT.2020",
+      "HLG / BT.2020",
+      "BT.709 Wide DR / BT.2020",
+      "BT.709 Wide DR / BT.709",
+      "BT.709 Normal / BT.2020",
+      "BT.709 Normal / BT.709",
+      "BT.709 Standard / BT.709",
+      "Canon 709 / BT.709"
+     ],
+     "restrictions": "MP4 H.264 8-bit 4:2:0 option: every [Gamma/Color Space] is selectable; PQ / HLG are approximately BT.2100 in 8-bit, and Canon recommends 10-bit when the colour space is C.Gamut or BT.2020."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 180,
@@ -95,6 +299,7 @@
     "aspect": "256:135",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -133,6 +338,7 @@
     "aspect": "256:135",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -172,6 +378,7 @@
     "aspect": "256:135",
     "codec": "Canon Cinema RAW Light HQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -211,6 +418,7 @@
     "aspect": "256:135",
     "codec": "Canon Cinema RAW Light ST",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -250,6 +458,7 @@
     "aspect": "256:135",
     "codec": "Canon Cinema RAW Light LT",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.0.3.1",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -292,6 +501,7 @@
     "aspect": "256:135",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.5.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -324,6 +534,7 @@
     "aspect": "256:135",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.5.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -564,6 +775,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.5.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -596,6 +808,7 @@
     "aspect": "16:9",
     "codec": "XF-AVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.0.5.1",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,

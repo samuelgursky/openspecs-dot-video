@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,135 @@
    ],
    "pixelPitchUm": 5,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": "Legacy RED colour pipeline in camera (the firmware v6.3 colour options); in-camera IPP2 is not available on DRAGON-sensor bodies; R3D can be decoded with IPP2 in REDCINE-X PRO",
+   "encodings": [
+    {
+     "id": "r3d_raw",
+     "label": "REDCODE RAW (R3D, 16-bit RAW)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "graded",
+     "label": "Graded (Color Space + Graded Gamma Space)",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "rlf_redlogfilm",
+     "label": "RLF (REDLogFilm)",
+     "kind": "log",
+     "gamma": "REDLogFilm",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "log3g12",
+     "label": "LOG3G12",
+     "kind": "log",
+     "gamma": "LOG3G12",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "aces_proxy",
+     "label": "ACES / Graded (ACES) - ACES proxy",
+     "kind": "log",
+     "gamma": "ACESproxy",
+     "gamut": "ACES",
+     "firmware": null
+    },
+    {
+     "id": "acescc_proxy",
+     "label": "ACEScc / Graded (ACEScc) - ACEScc proxy",
+     "kind": "log",
+     "gamma": "ACEScc",
+     "gamut": "ACES",
+     "firmware": null
+    },
+    {
+     "id": "legacy_rwg_log3g10",
+     "label": "REDWideGamutRGB / Log3G10 (Legacy pipeline option)",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (R3D, 16-bit RAW)",
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Colour space / gamma / looks are R3D metadata; nothing is baked. Legacy pipeline only."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": [
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Baked: the Image Pipeline Output Summary shows, for the Intermediate / Proxy file, the Legacy-mode 'color space and gamma curve applied to the file'; the v6.3 guide's RLF and ACES sources apply a neutral look to recorded files while monitors stay graded. Legacy is the only Image Pipeline mode on this body."
+    },
+    {
+     "codec": "Avid DNxHR",
+     "raw": false,
+     "options": [
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Baked: the Image Pipeline Output Summary shows, for the Intermediate / Proxy file, the Legacy-mode 'color space and gamma curve applied to the file'; the v6.3 guide's RLF and ACES sources apply a neutral look to recorded files while monitors stay graded. Legacy is the only Image Pipeline mode on this body."
+    },
+    {
+     "codec": "Avid DNxHR / DNxHD",
+     "raw": false,
+     "options": [
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Baked: the Image Pipeline Output Summary shows, for the Intermediate / Proxy file, the Legacy-mode 'color space and gamma curve applied to the file'; the v6.3 guide's RLF and ACES sources apply a neutral look to recorded files while monitors stay graded. Legacy is the only Image Pipeline mode on this body."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": null,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube",
+     ".cms"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 300,
@@ -57,6 +186,12 @@
     "publisher": "RED",
     "url": "https://www.reddigitalcinema.com/download/scarlet-w-firmware",
     "accessed": "2026-09-11"
+   },
+   {
+    "title": "RED SCARLET-W Operation Guide, Genlock",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0116_v7.4/SCARLET_DRAGON_7_4/en-us/Content/8_TC_Gen_Multi/Genlock.htm",
+    "accessed": "2026-11-27"
    },
    {
     "title": "RED DSMC Power Operation Guide - DSMC2 Power Operations",
@@ -95,13 +230,6 @@
     "accessed": "2026-09-11"
    },
    {
-    "title": "RED - Announcing the Industry-Changing SCARLET-W Camera (December 10, 2015), archive.org snapshot 2015-12-13",
-    "publisher": "RED",
-    "url": "http://web.archive.org/web/20151213140138/http://www.red.com/news/announcing-scarlet-w",
-    "accessed": "2026-09-11",
-    "archived": true
-   },
-   {
     "title": "Netflix Partner Help - Cameras, Image Capture Requirements and Best Practices (snapshot 2026-08-09)",
     "publisher": "Netflix",
     "url": "http://web.archive.org/web/20260809213039/https://partnerhelp.netflixstudios.com/hc/en-us/articles/360000579527-Cameras-Image-Capture-Requirements-and-Best-Practices",
@@ -137,7 +265,9 @@
      30,
      47.95,
      48,
-     50
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -165,7 +295,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -226,7 +361,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -239,39 +379,6 @@
     "codec": "Avid DNxHR / DNxHD",
     "bitDepth": 8,
     "chroma": "4:2:2",
-    "maxFps": 60,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": null,
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     47.95,
-     48,
-     50,
-     59.94,
-     60
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "NOT AN IN-CAMERA RECORDING MODE - REDCINE-X PRO delivery/export formats (post-production)",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "Delivery/export codec family",
-    "bitDepth": 10,
-    "chroma": "RGB",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -554,7 +661,9 @@
      30,
      47.95,
      48,
-     50
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -585,7 +694,9 @@
      30,
      47.95,
      48,
-     50
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -726,7 +837,8 @@
   "timecode": {
    "tcIn": true,
    "tcOut": true,
-   "genlock": null,
+   "genlock": true,
+   "genlockRequirement": "Requires a compatible DSMC2 I/O expander or DSMC2 Production Module.",
    "clockDrift": null
   }
  }

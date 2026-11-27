@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,144 @@
    "widthMm": 35.97,
    "heightMm": 23.98,
    "diagonalMm": 43.23,
-   "photosites": [
-    null,
-    null
-   ],
+   "photosites": null,
    "pixelPitchUm": null,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "ZLOG2",
+   "gamut": "Z-Log2 Wide Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "rec709",
+     "label": "Rec.709",
+     "kind": "sdr",
+     "gamma": "Rec.709",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "zlog2",
+     "label": "Z-Log2",
+     "kind": "log",
+     "gamma": "Z-Log2",
+     "gamut": "Z-Log2 Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "flat",
+     "label": "Flat",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "concert",
+     "label": "Concert",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": "0.96"
+    },
+    {
+     "id": "customized_curve",
+     "label": "Customized curve ('Customized 2')",
+     "kind": "sdr",
+     "gamma": "Rec709 / sRGB / Power 2.2 base curve",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "zraw",
+     "label": "ZRAW (partial debayer)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Apple ProRes 422 LT",
+     "raw": false,
+     "options": [
+      "Rec.709",
+      "Z-Log2",
+      "Flat",
+      "HLG",
+      "Concert",
+      "Customized curve ('Customized 2')"
+     ],
+     "restrictions": "Z CAM manuals list Image Profile as a camera-wide setting with no codec exception, so every profile applies to this baked encoder (ProRes)."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Rec.709",
+      "Z-Log2",
+      "Flat",
+      "HLG",
+      "Concert",
+      "Customized curve ('Customized 2')"
+     ],
+     "restrictions": "Z CAM manuals list Image Profile as a camera-wide setting with no codec exception, so every profile applies to this baked encoder (ProRes)."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Rec.709",
+      "Z-Log2",
+      "Flat",
+      "HLG",
+      "Concert",
+      "Customized curve ('Customized 2')"
+     ],
+     "restrictions": "Z CAM manuals list Image Profile as a camera-wide setting with no codec exception, so every profile applies to this baked encoder (10-bit 4:2:0)."
+    },
+    {
+     "codec": "H.264/AVC",
+     "raw": false,
+     "options": [
+      "Rec.709",
+      "Z-Log2",
+      "Flat",
+      "HLG",
+      "Concert",
+      "Customized curve ('Customized 2')"
+     ],
+     "restrictions": "Z CAM manuals list Image Profile as a camera-wide setting with no codec exception, so every profile applies to this baked encoder (8-bit 4:2:0)."
+    },
+    {
+     "codec": "ZRAW",
+     "raw": true,
+     "options": [
+      "ZRAW (partial debayer)"
+     ],
+     "restrictions": "RAW: no Image Profile is baked in (partial debayer ZRAW). WDR, which needs Z-Log2, is not available with the ZRAW encoder (E2 manual section 2.3). Z CAM names no decode-time gamma or gamut for ZRAW."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 60,
@@ -59,6 +191,12 @@
     "accessed": "2026-05-12"
    },
    {
+    "title": "Z CAM E2 Mark II comparison with the original E2 series",
+    "publisher": "Z CAM",
+    "url": "https://www.z-cam.com/products/professional-cameras/e2-mkii/",
+    "accessed": "2026-11-27"
+   },
+   {
     "title": "Z CAM E2 Flagship Series User Manual v0.4 / FW0.98 (2026/07 upload)",
     "publisher": "Z CAM",
     "url": "https://www.z-cam.com/wp-content/uploads/2026/07/Z-CAM-E2-Flagship-Series-User-Manual-v0.4-FW0.98.pdf",
@@ -69,6 +207,13 @@
     "publisher": "Z CAM",
     "url": "https://www.z-cam.com/resources/",
     "accessed": "2026-09-11"
+   },
+   {
+    "title": "Z CAM E2 Firmware Updates (archived 2023-01-26)",
+    "publisher": "Z CAM",
+    "url": "https://web.archive.org/web/20230126214621/http://www.z-cam.com/e2/updates/",
+    "accessed": "2026-11-23",
+    "archived": true
    },
    {
     "title": "Netflix Partner Help - Cameras & Image Capture Requirements",
@@ -103,9 +248,10 @@
     "height": 3456,
     "areaMm": null,
     "aspect": "2.37:1",
-    "codec": "ProRes / H.265 / H.264",
-    "bitDepth": null,
-    "chroma": null,
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.97.1",
+    "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -130,9 +276,10 @@
     "height": 4320,
     "areaMm": null,
     "aspect": "16:9",
-    "codec": "ProRes / H.265 / H.264",
-    "bitDepth": null,
-    "chroma": null,
+    "codec": "Apple ProRes 422 LT",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.97.1",
+    "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -158,9 +305,10 @@
     "height": 3240,
     "areaMm": null,
     "aspect": "1.90:1",
-    "codec": "ProRes / H.265 / H.264",
-    "bitDepth": null,
-    "chroma": null,
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.98.0",
+    "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -186,9 +334,10 @@
     "height": 3240,
     "areaMm": null,
     "aspect": "16:9",
-    "codec": "ProRes / H.265 / H.264",
-    "bitDepth": null,
-    "chroma": null,
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.98.0",
+    "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -209,14 +358,15 @@
     "mbpsByFps": null
    },
    {
-    "mode": "3840 x 2160 4K UHD",
+    "mode": "3840 x 2160 4K UHD (crop)",
     "width": 3840,
     "height": 2160,
     "areaMm": null,
     "aspect": "16:9",
-    "codec": "ProRes / ZRAW / H.265 / H.264",
-    "bitDepth": null,
-    "chroma": null,
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.98.0",
+    "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -245,9 +395,10 @@
     "height": 1908,
     "areaMm": null,
     "aspect": "16:9",
-    "codec": "ProRes / H.265 / H.264",
-    "bitDepth": null,
-    "chroma": null,
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.98.0",
+    "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -267,11 +418,543 @@
      59.94
     ],
     "mbpsByFps": null
+   },
+   {
+    "mode": "8192 x 3456 8K 2.4:1",
+    "width": 8192,
+    "height": 3456,
+    "areaMm": null,
+    "aspect": "2.37:1",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "8192 x 3456 8K 2.4:1",
+    "width": 8192,
+    "height": 3456,
+    "areaMm": null,
+    "aspect": "2.37:1",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "7680 x 4320 8K UHD",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.98.0",
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "7680 x 4320 8K UHD",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "7680 x 4320 8K UHD",
+    "width": 7680,
+    "height": 4320,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     200,
+     500
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "6144 x 3240 6K DCI",
+    "width": 6144,
+    "height": 3240,
+    "areaMm": null,
+    "aspect": "1.90:1",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     250
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "6144 x 3240 6K DCI",
+    "width": 6144,
+    "height": 3240,
+    "areaMm": null,
+    "aspect": "1.90:1",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     250
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5760 x 3240 6K UHD",
+    "width": 5760,
+    "height": 3240,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     250
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5760 x 3240 6K UHD",
+    "width": 5760,
+    "height": 3240,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     100,
+     250
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "ZRAW",
+    "bitDepth": 12,
+    "compression": "8:1",
+    "chroma": "RAW",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     1200,
+     1200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD (crop)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     230
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD (crop)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     230
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30,
+     50,
+     59.94,
+     60
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3392 x 1908 Super16 (16:9)",
+    "width": 3392,
+    "height": 1908,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.93",
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     230
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3392 x 1908 Super16 (16:9)",
+    "width": 3392,
+    "height": 1908,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "firmwareIntroduced": "0.93",
+    "chroma": "4:2:0",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     230
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD (supersampled)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "Apple ProRes 422",
+    "bitDepth": 10,
+    "firmwareIntroduced": "0.98.0",
+    "chroma": "4:2:2",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD (supersampled)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.265/HEVC",
+    "bitDepth": 10,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3840 x 2160 4K UHD (supersampled)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "16:9",
+    "codec": "H.264/AVC",
+    "bitDepth": 8,
+    "chroma": "4:2:0",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": [
+     60,
+     200
+    ],
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
+    "mbpsByFps": null
    }
   ],
   "url": "https://www.openspecs.video/cameras/z_cam_e2_f8",
   "timecode": {
-   "tcIn": false,
+   "tcIn": true,
    "tcOut": false,
    "genlock": null,
    "clockDrift": null

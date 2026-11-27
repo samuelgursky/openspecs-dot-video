@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,109 @@
     1366
    ],
    "pixelPitchUm": 6.5,
-   "readout": "rolling"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Blackmagic Design Film",
+   "gamut": null,
+   "nativeColorSpace": "Blackmagic Design Film",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "cinemadng_raw",
+     "label": "CinemaDNG RAW (film dynamic range)",
+     "kind": "raw",
+     "gamma": "BMD Film",
+     "gamut": "BMD Film",
+     "firmware": null
+    },
+    {
+     "id": "film",
+     "label": "Film",
+     "kind": "log",
+     "gamma": "Blackmagic Design Film",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "video",
+     "label": "Video",
+     "kind": "sdr",
+     "gamma": "REC709",
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "CinemaDNG RAW",
+     "raw": true,
+     "options": [
+      "CinemaDNG RAW (film dynamic range)"
+     ],
+     "restrictions": "Film dynamic range only: the July 2013 manual says only Film is available in CinemaDNG RAW; tech specs list CinemaDNG RAW 'with film dynamic range'."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: ProRes and DNxHD recording at 1920x1080 10-bit YUV 'with choice of Film or Video Dynamic Range'. The dynamic range is baked into the file."
+    },
+    {
+     "codec": "Avid DNxHD",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: ProRes and DNxHD recording at 1920x1080 10-bit YUV 'with choice of Film or Video Dynamic Range'. The dynamic range is baked into the file."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: ProRes and DNxHD recording at 1920x1080 10-bit YUV 'with choice of Film or Video Dynamic Range'. The dynamic range is baked into the file."
+    },
+    {
+     "codec": "Apple ProRes 422 LT",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: ProRes and DNxHD recording at 1920x1080 10-bit YUV 'with choice of Film or Video Dynamic Range'. The dynamic range is baked into the file."
+    },
+    {
+     "codec": "Apple ProRes 422 Proxy",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: ProRes and DNxHD recording at 1920x1080 10-bit YUV 'with choice of Film or Video Dynamic Range'. The dynamic range is baked into the file."
+    },
+    {
+     "codec": "CinemaDNG RAW lossless compressed",
+     "raw": true,
+     "options": [
+      "CinemaDNG RAW (film dynamic range)"
+     ],
+     "restrictions": "Film dynamic range only: the July 2013 manual says only Film is available in CinemaDNG RAW; tech specs list CinemaDNG RAW 'with film dynamic range'."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": null,
+    "userImport": null,
+    "baked": null,
+    "monitoringOnly": null,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 30,
@@ -209,6 +311,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.8.2",
     "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
@@ -240,6 +343,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 LT",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.8.2",
     "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
@@ -271,6 +375,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 Proxy",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.8.2",
     "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
@@ -302,6 +407,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW lossless compressed",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.1",
     "chroma": "RAW Bayer",
     "maxFps": 30,
     "slowQuick": false,

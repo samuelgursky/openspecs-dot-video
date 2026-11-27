@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -19,15 +19,104 @@
   "status": "legacy_supported",
   "sensor": {
    "format": "Full Frame",
-   "widthMm": 36,
-   "heightMm": 24,
-   "diagonalMm": 43.27,
+   "widthMm": null,
+   "heightMm": null,
+   "diagonalMm": null,
    "photosites": [
     6072,
     4056
    ],
    "pixelPitchUm": 5.94,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "L-Log",
+   "gamut": "Rec. 2020",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "rec709",
+     "label": "Rec. 709 (Video Gamma Off)",
+     "kind": "sdr",
+     "gamma": "Rec. 709",
+     "gamut": "Rec. 709",
+     "firmware": null
+    },
+    {
+     "id": "video_style",
+     "label": "Video Style (5 profiles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_rec2020",
+     "label": "HLG Rec. 2020",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "Rec. 2020",
+     "firmware": null
+    },
+    {
+     "id": "llog_rec2020",
+     "label": "L-Log Rec. 2020",
+     "kind": "log",
+     "gamma": "L-Log",
+     "gamut": "Rec. 2020",
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "RAW (HDMI)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. The 8-bit H.264 modes (all MP4 H.264 and the 8-bit MOV rows) are therefore Rec. 709 / Video Style only; HLG and L-Log need a 10-bit MOV H.264 mode."
+    },
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. MP4 H.265 rows are Rec. 709 / Video Style only; HLG and L-Log need MOV."
+    },
+    {
+     "codec": "RAW",
+     "raw": true,
+     "options": [
+      "RAW (HDMI)"
+     ],
+     "restrictions": "RAW output to an external recorder; no Video Gamma or Video Style is baked in."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cub"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 180,
@@ -65,6 +154,12 @@
     "accessed": "2026-05-09"
    },
    {
+    "title": "Leica SL2-S Instruction manual, edition SL2-S/EN/2022/05/3.0/1 (pm-14811)",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-14811-Leica-SL2-S_Instructions_en.pdf",
+    "accessed": "2026-09-11"
+   },
+   {
     "title": "Leica SL2-S",
     "publisher": "Leica",
     "url": "https://leica-camera.com/en-AU/photography/cameras/sl/sl2-s-black",
@@ -92,12 +187,6 @@
     "title": "Leica SL2-S - Technical Data (version date September 2021, pm-14874)",
     "publisher": "Leica",
     "url": "https://leica-camera.com/sites/default/files/pm-14874-Leica-SL2-S_Technical-Data_en--1-.pdf",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "Leica SL2-S - Technical Data (As at November 2020, launch edition, pm-54089)",
-    "publisher": "Leica",
-    "url": "https://leica-camera.com/sites/default/files/pm-54089-201120__SL2-S_technDatas_en_RZ.pdf",
     "accessed": "2026-09-11"
    },
    {
@@ -176,7 +265,8 @@
     "aspect": "17:9",
     "codec": "H.265",
     "bitDepth": 10,
-    "chroma": "4:2:0 / 4:2:2",
+    "firmwareIntroduced": "2.0",
+    "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -206,7 +296,8 @@
     "aspect": "16:9",
     "codec": "H.265",
     "bitDepth": 10,
-    "chroma": "4:2:0 / 4:2:2",
+    "firmwareIntroduced": "2.0",
+    "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -265,7 +356,8 @@
     "aspect": "16:9",
     "codec": "H.265",
     "bitDepth": 10,
-    "chroma": "4:2:0 / 4:2:2",
+    "firmwareIntroduced": "2.0",
+    "chroma": "4:2:0",
     "maxFps": 119.88,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -354,6 +446,7 @@
     "aspect": "16:9",
     "codec": "H.265",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -413,6 +506,7 @@
     "aspect": "1.90:1",
     "codec": "RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "3.0",
     "chroma": "RAW",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -441,7 +535,7 @@
     "aspect": "17:9",
     "codec": "H.264",
     "bitDepth": 8,
-    "chroma": "4:2:0 / 4:2:2",
+    "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -469,7 +563,7 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
-    "chroma": "4:2:0 / 4:2:2",
+    "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
     "sqMaxFps": null,
@@ -497,7 +591,8 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 10,
-    "chroma": "4:2:0 / 4:2:2",
+    "firmwareIntroduced": "2.0",
+    "chroma": "4:2:0",
     "maxFps": 48,
     "slowQuick": false,
     "sqMaxFps": null,

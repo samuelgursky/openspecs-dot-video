@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,66 @@
    "pixelPitchUm": 5,
    "readout": "Global Shutter"
   },
+  "colorScience": {
+   "logCurve": "Log3G10",
+   "gamut": "REDWideGamutRGB",
+   "nativeColorSpace": null,
+   "pipeline": "IPP2 (Image Processing Pipeline 2)",
+   "encodings": [
+    {
+     "id": "r3d_ipp2_log3g10_rwg",
+     "label": "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)",
+     "kind": "raw",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "prores_rwg_log3g10",
+     "label": "ProRes Color Profile: RWG/Log3G10",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "prores_image_lut_sdr",
+     "label": "ProRes Color Profile: Image / LUT (Display Preset SDR)",
+     "kind": "sdr",
+     "gamma": "SDR display gamma (Output Tone Map + Highlight Roll-Off)",
+     "gamut": "Output Color Space: Rec. 709 (default), DCI-P3 or Rec. 2020",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)"
+     ],
+     "restrictions": "Colour is metadata: ISO, White Balance, Output Color Space, Output Tone Map, Highlight Roll-Off, Display Preset and CDL can be changed in post; the active 3D LUT is saved as a sidecar .cube."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": [
+      "ProRes Color Profile: RWG/Log3G10",
+      "ProRes Color Profile: Image / LUT (Display Preset SDR)"
+     ],
+     "restrictions": "ProRes Color Profile is RWG/Log3G10 or Image / LUT; every profile bakes ISO and White Balance. Image / LUT bakes Output Color Space, Display Preset (SDR / HDR PQ / HLG), 3D LUT and CDL. Log View is R3D-only (not ProRes). HDR/HLG recording rests on the ProRes Color Profile wording (Display Preset is described as the SDI preview gamma). ProRes proxy recorded alongside R3D (fixed 2K 17:9 or HD) takes its own colour profile selection (Proxy Record > Color / ProRes Color Profile)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 1000,
   "netflixApproved": true,
@@ -45,6 +105,12 @@
     "publisher": "RED",
     "url": "https://docs.red.com/955-0225/955-0225_V1.7%20Rev-A%20RED%20PS%2C%20V-RAPTOR%20%5BX%5D%208K%20VV%20Operation%20Guide%20HTML/Content/C_TechSpecs/Specs_V-RAPTOR%20%5BX%5D.htm",
     "accessed": "2026-05-12"
+   },
+   {
+    "title": "V-RAPTOR [X] 8K VV Operation Guide, R3D Quality Data Rates",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0225/955-0225_V1.7%20Rev-A%20RED%20PS%2C%20V-RAPTOR%20%5BX%5D%208K%20VV%20Operation%20Guide%20HTML/Content/4_Menus/b_ProjSet/R3D_Quality.htm",
+    "accessed": "2026-11-27"
    },
    {
     "title": "RED V-RAPTOR [X] 8K VV Operation Guide 955-0225 V2.1 Rev. B (HTML)",
@@ -115,6 +181,7 @@
      800,
      3400
     ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -129,7 +196,14 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": [
+      3400,
+      2384,
+      1488,
+      800
+     ]
+    }
    },
    {
     "mode": "4K Apple ProRes dedicated recording family",
@@ -173,6 +247,7 @@
     "aspect": "17:9",
     "codec": "Apple ProRes",
     "bitDepth": null,
+    "firmwareIntroduced": "1.7.5",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -307,6 +382,7 @@
      520,
      1912
     ],
+    "mbpsBasisFps": 24,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -321,7 +397,14 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": [
+      1912,
+      1344,
+      840,
+      520
+     ]
+    }
    },
    {
     "mode": "6K 2.4:1",

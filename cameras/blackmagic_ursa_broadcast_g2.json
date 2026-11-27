@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,169 @@
     3456
    ],
    "pixelPitchUm": 3.76,
-   "readout": "rolling"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Blackmagic Design Film",
+   "gamut": "Blackmagic Wide Gamut",
+   "nativeColorSpace": "Blackmagic Wide Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "braw",
+     "label": "Blackmagic RAW",
+     "kind": "raw",
+     "gamma": "Blackmagic Design Film",
+     "gamut": "Blackmagic Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "film",
+     "label": "Film",
+     "kind": "log",
+     "gamma": "Blackmagic Design Film",
+     "gamut": "Blackmagic Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "extended_video",
+     "label": "Extended Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "Blackmagic Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "video",
+     "label": "Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "Rec.709",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Blackmagic RAW",
+     "raw": true,
+     "options": [
+      "Blackmagic RAW",
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Blackmagic RAW 'with film dynamic range and extended video, video or custom 3D LUT embedded in metadata'. Nothing is baked; gamut compression is adjusted at decode in Resolve."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.265 SDI",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.265 3840x2160 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.264 SDI",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.264 1920x1080 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.265 High",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.265 3840x2160 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.265 Medium",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.265 3840x2160 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.265 Low",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.265 3840x2160 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.264 High",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.264 1920x1080 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.264 Medium",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.264 1920x1080 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    },
+    {
+     "codec": "H.264 Low",
+     "raw": false,
+     "options": [
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: H.264 1920x1080 'with film, video or extended video dynamic range or custom 3D LUT'. Dynamic range is baked in; 'record LUT to clip' (ProRes / H.265 / H.264) can bake the LUT; gamut compression is permanently recorded. No bit-depth restriction on dynamic range is printed (8-bit H.264 included)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 150,
@@ -41,6 +203,12 @@
     "accessed": "2026-05-01"
    },
    {
+    "title": "Blackmagic URSA Broadcast G2 - Tech Specs (W-URSA-38)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/products/blackmagicursabroadcast/techspecs/W-URSA-38",
+    "accessed": "2026-09-11"
+   },
+   {
     "title": "URSA Broadcast - Tech Specs | Blackmagic Design",
     "publisher": "Blackmagic Design",
     "url": "https://www.blackmagicdesign.com/products/blackmagicursabroadcast/techspecs",
@@ -51,12 +219,6 @@
     "publisher": "Blackmagic Design",
     "url": "https://www.blackmagicdesign.com/products/blackmagicursabroadcast/blackmagicos",
     "accessed": "2026-05-01"
-   },
-   {
-    "title": "Blackmagic URSA Broadcast G2 - Tech Specs (W-URSA-38)",
-    "publisher": "Blackmagic Design",
-    "url": "https://www.blackmagicdesign.com/products/blackmagicursabroadcast/techspecs/W-URSA-38",
-    "accessed": "2026-09-11"
    },
    {
     "title": "Blackmagic Design Support Center - Professional Cameras",
@@ -116,6 +278,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -126,6 +289,7 @@
      2584,
      2584
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -148,6 +312,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -158,6 +323,7 @@
      1920,
      1920
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -182,6 +348,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -192,6 +359,7 @@
      1984,
      1984
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -216,6 +384,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -226,6 +395,7 @@
      1416,
      1416
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -250,6 +420,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -260,6 +431,7 @@
      1016,
      1016
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -284,6 +456,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -291,9 +464,10 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     258.24,
-     258.24
+     152,
+     1291.2
     ],
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -308,7 +482,10 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 152,
+     "150": 1291.2
+    }
    },
    {
     "mode": "Ultra HD ProRes",
@@ -328,6 +505,7 @@
      880,
      880
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -362,6 +540,7 @@
      220,
      220
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -396,6 +575,7 @@
      98.4,
      98.4
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -430,6 +610,7 @@
      56,
      56
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -454,6 +635,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "5:1",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -464,6 +646,7 @@
      1552,
      1552
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -486,6 +669,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "8:1",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -496,6 +680,7 @@
      968,
      968
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -518,6 +703,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "12:1",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -528,6 +714,7 @@
      648,
      648
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -550,6 +737,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q0",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -560,6 +748,7 @@
      1936,
      3864
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -582,6 +771,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q1",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -592,6 +782,7 @@
      1296,
      3096
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -614,6 +805,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q3",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -624,6 +816,7 @@
      864,
      2216
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -646,6 +839,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q5",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
@@ -656,6 +850,7 @@
      520,
      1296
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -678,6 +873,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "5:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -688,6 +884,7 @@
      1152,
      1152
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -712,6 +909,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "8:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -722,6 +920,7 @@
      720,
      720
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -746,6 +945,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "12:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -756,6 +956,7 @@
      480,
      480
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -780,6 +981,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -790,6 +992,7 @@
      1440,
      2872
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -814,6 +1017,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -824,6 +1028,7 @@
      960,
      2296
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -848,6 +1053,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q3",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -858,6 +1064,7 @@
      640,
      1640
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -882,6 +1089,7 @@
     "aspect": "2.4:1",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q5",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -892,6 +1100,7 @@
      392,
      960
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -916,6 +1125,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "5:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -926,6 +1136,7 @@
      1192,
      1192
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -950,6 +1161,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "8:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -960,6 +1172,7 @@
      752,
      752
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -984,6 +1197,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "12:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -994,6 +1208,7 @@
      504,
      504
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1018,6 +1233,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1028,6 +1244,7 @@
      1488,
      2968
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1052,6 +1269,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1062,6 +1280,7 @@
      1000,
      2376
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1086,6 +1305,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q3",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1096,6 +1316,7 @@
      672,
      1704
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1120,6 +1341,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q5",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1130,6 +1352,7 @@
      408,
      1000
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1154,6 +1377,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "5:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1164,6 +1388,7 @@
      848,
      848
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1188,6 +1413,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "8:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1198,6 +1424,7 @@
      536,
      536
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1222,6 +1449,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "12:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1232,6 +1460,7 @@
      360,
      360
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1256,6 +1485,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1266,6 +1496,7 @@
      1064,
      2120
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1290,6 +1521,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1300,6 +1532,7 @@
      712,
      1696
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1324,6 +1557,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q3",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1334,6 +1568,7 @@
      480,
      1216
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1358,6 +1593,7 @@
     "aspect": "6:5",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q5",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1368,6 +1604,7 @@
      288,
      712
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1392,6 +1629,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "5:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1402,6 +1640,7 @@
      616,
      616
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1426,6 +1665,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "8:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1436,6 +1676,7 @@
      384,
      384
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1460,6 +1701,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "12:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1470,6 +1712,7 @@
      256,
      256
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1494,6 +1737,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q0",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1504,6 +1748,7 @@
      768,
      1520
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1528,6 +1773,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1538,6 +1784,7 @@
      512,
      1224
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1562,6 +1809,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q3",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1572,6 +1820,7 @@
      344,
      872
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1596,6 +1845,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q5",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -1606,6 +1856,7 @@
      208,
      512
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1630,6 +1881,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "5:1",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1637,9 +1889,10 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     155.52,
-     155.52
+     96,
+     777.6
     ],
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1654,7 +1907,10 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 96,
+     "150": 777.6
+    }
    },
    {
     "mode": "HD",
@@ -1664,6 +1920,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "8:1",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1671,9 +1928,10 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     97.76,
-     97.76
+     62.4,
+     488.8
     ],
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1688,7 +1946,10 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 62.4,
+     "150": 488.8
+    }
    },
    {
     "mode": "HD",
@@ -1698,6 +1959,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "12:1",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1705,9 +1967,10 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     65.6,
-     65.6
+     41.6,
+     328
     ],
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1722,7 +1985,10 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 41.6,
+     "150": 328
+    }
    },
    {
     "mode": "HD",
@@ -1732,6 +1998,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q0",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1742,6 +2009,7 @@
      184,
      376
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1766,6 +2034,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q1",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1776,6 +2045,7 @@
      128,
      296
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1800,6 +2070,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q3",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1810,6 +2081,7 @@
      80,
      216
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1834,6 +2106,7 @@
     "aspect": "16:9",
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
+    "compression": "Q5",
     "chroma": "RAW Bayer",
     "maxFps": 150,
     "slowQuick": false,
@@ -1844,6 +2117,7 @@
      48,
      128
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1878,6 +2152,7 @@
      588.8,
      588.8
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1912,6 +2187,7 @@
      147.2,
      147.2
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1946,6 +2222,7 @@
      86.4,
      86.4
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1980,6 +2257,7 @@
      62.4,
      62.4
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2014,6 +2292,7 @@
      25.6,
      25.6
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2048,6 +2327,7 @@
      44.8,
      44.8
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2082,6 +2362,7 @@
      25.6,
      25.6
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2116,6 +2397,7 @@
      14.4,
      14.4
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,

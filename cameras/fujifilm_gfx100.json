@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,18 +22,101 @@
    "widthMm": 43.8,
    "heightMm": 32.9,
    "diagonalMm": 54.78,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     11648,
     8736
    ],
    "pixelPitchUm": 3.76,
+   "pixelPitchCalculated": true,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "F-Log",
+   "gamut": "F-Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "film_simulation",
+     "label": "Film Simulation (13 modes)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "flog_fgamut",
+     "label": "F-Log",
+     "kind": "log",
+     "gamma": "F-Log",
+     "gamut": "F-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "hlg_bt2100",
+     "label": "HLG",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "ITU-R BT.2100",
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "HDMI RAW output",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "HEVC/H.265 or MPEG-4 AVC/H.264",
+     "raw": false,
+     "options": [
+      "Film Simulation (13 modes)",
+      "F-Log",
+      "HLG"
+     ],
+     "restrictions": "FILE FORMAT table: MOV/H.265(HEVC) LPCM (10-bit 4:2:0 to card) offers film simulation, F-Log and HLG; MOV/H.264 LPCM (8-bit 4:2:0) cannot select HLG."
+    },
+    {
+     "codec": "HDMI RAW output to Atomos Ninja V recorder (Apple ProRes RAW)",
+     "raw": true,
+     "options": [
+      "HDMI RAW output"
+     ],
+     "restrictions": "External recorder only (HDMI RAW); the camera can meanwhile record film simulation, F-Log or HLG footage to its card per the F-Log/HLG/RAW RECORDING setting. ISO is restricted during RAW output."
+    },
+    {
+     "codec": "HDMI RAW output to Blackmagic Design Video Assist recorder (Blackmagic RAW)",
+     "raw": true,
+     "options": [
+      "HDMI RAW output"
+     ],
+     "restrictions": "External recorder only (HDMI RAW); the camera can meanwhile record film simulation, F-Log or HLG footage to its card per the F-Log/HLG/RAW RECORDING setting. ISO is restricted during RAW output."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": null,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 59.94,
   "netflixApproved": false,
   "lastVerified": "2026-09-11",
   "sources": [
+   {
+    "title": "FUJIFILM GFX100 Owner's Manual Version 4.00 (BL00005153-201 EN, PDF) and HTML edition https://fujifilm-dsc.com/en/manual/gfx100_v40/menu_shooting/movie_setting/",
+    "publisher": "Fujifilm",
+    "url": "https://fujifilm-dsc.com/en/manual/gfx100_v40/gfx100_v40_manual_en_s_f.pdf",
+    "accessed": "2026-09-11"
+   },
    {
     "title": "FUJIFILM GFX100 Specifications",
     "publisher": "Fujifilm",
@@ -68,12 +151,6 @@
     "title": "FUJIFILM GFX100 Owner's Manual (HTML, base edition) - Specifications",
     "publisher": "Fujifilm",
     "url": "https://fujifilm-dsc.com/en/manual/gfx100/technical_notes/spec/index.html",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "FUJIFILM GFX100 Owner's Manual Version 4.00 (BL00005153-201 EN, PDF) and HTML edition https://fujifilm-dsc.com/en/manual/gfx100_v40/menu_shooting/movie_setting/",
-    "publisher": "Fujifilm",
-    "url": "https://fujifilm-dsc.com/en/manual/gfx100_v40/gfx100_v40_manual_en_s_f.pdf",
     "accessed": "2026-09-11"
    },
    {
@@ -247,6 +324,7 @@
     "aspect": "16:9",
     "codec": "HDMI RAW output to Atomos Ninja V recorder (Apple ProRes RAW)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.00",
     "chroma": "RAW",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -274,6 +352,7 @@
     "aspect": "16:9",
     "codec": "HDMI RAW output to Blackmagic Design Video Assist recorder (Blackmagic RAW)",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.10",
     "chroma": "RAW",
     "maxFps": 29.97,
     "slowQuick": false,

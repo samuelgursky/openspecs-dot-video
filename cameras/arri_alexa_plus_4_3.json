@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,135 @@
    ],
    "pixelPitchUm": 8.25,
    "readout": "rolling shutter"
+  },
+  "colorScience": {
+   "logCurve": "LogC3",
+   "gamut": "ALEXA Wide Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "log_c",
+     "label": "LOG C",
+     "kind": "log",
+     "gamma": "LogC3",
+     "gamut": "ALEXA Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "rec_709",
+     "label": "REC 709",
+     "kind": "sdr",
+     "gamma": "Rec 709 (ITU-R BT.709)",
+     "gamut": "Rec 709",
+     "firmware": null
+    },
+    {
+     "id": "rec_709_look",
+     "label": "REC 709 + ARRI Look File (burned in)",
+     "kind": "look",
+     "gamma": "Rec 709 (ITU-R BT.709)",
+     "gamut": "Rec 709",
+     "firmware": null
+    },
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to Log C / ALEXA Wide Gamut)",
+     "kind": "raw",
+     "gamma": "LogC3",
+     "gamut": "ALEXA Wide Gamut",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to Log C / ALEXA Wide Gamut)"
+     ],
+     "restrictions": "Raw; gamma/look not applied. CDL server values can be stored in clip metadata but cannot be applied to outputs or recordings in camera. Internal ARRIRAW recording is available only on ALEXA XT cameras and ALEXA Classic cameras with the XR Module upgrade (manual p.17, p.85)."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    },
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    },
+    {
+     "codec": "Apple ProRes 4444 XQ",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    },
+    {
+     "codec": "Avid DNxHD 115/120/145",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    },
+    {
+     "codec": "Avid DNxHD 175x/185x/220x",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    },
+    {
+     "codec": "Avid DNxHD 444",
+     "raw": false,
+     "options": [
+      "LOG C",
+      "REC 709",
+      "REC 709 + ARRI Look File (burned in)"
+     ],
+     "restrictions": "Internal recording gamma LOG C or REC 709; an ARRI Look File can be burned in only on the REC 709 path. The manual applies the same gamma menu to ProRes and DNxHD."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     "ARRI Look File (ALF-1)"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 120,
@@ -135,13 +264,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30,
-     48
+     30
     ],
     "mbpsByFps": null
    },
@@ -171,19 +298,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 48,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60,
-     72,
-     75,
-     90
+     30
     ],
     "mbpsByFps": null
    },
@@ -198,6 +317,7 @@
     "aspect": "1.2:1",
     "codec": "ARRIRAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "10.0",
     "chroma": "RAW Bayer",
     "maxFps": 96,
     "slowQuick": false,
@@ -213,20 +333,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 48,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60,
-     72,
-     75,
-     90,
-     96
+     30
     ],
     "mbpsByFps": null
    },
@@ -256,16 +367,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60
+     30
     ],
     "mbpsByFps": null
    },
@@ -295,22 +401,11 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
      29.97,
-     30,
-     48,
-     50,
-     59.94,
-     60,
-     72,
-     90,
-     96,
-     100,
-     119.88,
-     120
+     30
     ],
     "mbpsByFps": null
    },
@@ -339,7 +434,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -367,7 +468,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -395,7 +502,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -423,7 +536,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -437,6 +556,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -451,7 +571,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -465,6 +591,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -479,7 +606,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -493,6 +626,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "7.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -507,7 +641,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -521,6 +661,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "10.0",
     "chroma": "4:4:4",
     "maxFps": 60,
     "slowQuick": false,
@@ -535,7 +676,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -549,6 +696,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "firmwareIntroduced": "11.0",
     "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
@@ -563,7 +711,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -577,6 +731,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "11.0",
     "chroma": "4:2:2",
     "maxFps": 30,
     "slowQuick": false,
@@ -591,7 +746,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -605,6 +766,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "11.0",
     "chroma": "4:4:4",
     "maxFps": 30,
     "slowQuick": false,
@@ -619,7 +781,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -633,6 +801,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "11.0",
     "chroma": "4:4:4",
     "maxFps": 30,
     "slowQuick": false,
@@ -647,7 +816,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -675,7 +850,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -703,7 +884,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -717,6 +904,7 @@
     "aspect": "16:9",
     "codec": "Avid DNxHD 444",
     "bitDepth": 10,
+    "firmwareIntroduced": "9.0",
     "chroma": "4:4:4",
     "maxFps": 96,
     "slowQuick": false,
@@ -731,7 +919,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -759,7 +953,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -787,7 +987,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -815,7 +1021,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    },
    {
@@ -829,6 +1041,7 @@
     "aspect": "4:3",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "10.0",
     "chroma": "4:4:4",
     "maxFps": 48,
     "slowQuick": false,
@@ -843,7 +1056,13 @@
     "licensed": false,
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
-    "rates": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     30
+    ],
     "mbpsByFps": null
    }
   ],
@@ -851,7 +1070,7 @@
   "timecode": {
    "tcIn": true,
    "tcOut": true,
-   "genlock": true,
+   "genlock": false,
    "clockDrift": null
   }
  }

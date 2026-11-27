@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,129 @@
    "pixelPitchUm": 5.5,
    "readout": "rolling"
   },
+  "colorScience": {
+   "logCurve": "Blackmagic Design Film",
+   "gamut": "Blackmagic Design",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "cinemadng_raw",
+     "label": "CinemaDNG RAW (film dynamic range)",
+     "kind": "raw",
+     "gamma": "Blackmagic Design Film",
+     "gamut": "Blackmagic Design",
+     "firmware": null
+    },
+    {
+     "id": "film",
+     "label": "Film",
+     "kind": "log",
+     "gamma": "Blackmagic Design Film",
+     "gamut": "Blackmagic Design",
+     "firmware": null
+    },
+    {
+     "id": "video",
+     "label": "Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "CinemaDNG RAW",
+     "raw": true,
+     "options": [
+      "CinemaDNG RAW (film dynamic range)"
+     ],
+     "restrictions": "Film dynamic range only: tech specs list CinemaDNG RAW 'with film dynamic range'; the manual says only film is available in CinemaDNG."
+    },
+    {
+     "codec": "Apple ProRes 444 family",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 422 family",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 444 XQ",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 444",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 422 LT",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    },
+    {
+     "codec": "Apple ProRes 422 Proxy",
+     "raw": false,
+     "options": [
+      "Film",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Apple ProRes 'with either film or video dynamic range' (baked). The 'extended video' setting is URSA Mini Pro only. LUTs are preview-only and never baked."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 120,
   "netflixApproved": true,
@@ -39,6 +162,13 @@
     "publisher": "Blackmagic Design",
     "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicURSAMiniManual.pdf",
     "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic URSA Mini Installation and Operation Manual, September 2018 edition (archive.org copy of documents.blackmagicdesign.com/CinemaCamera/20180914-56562b) - Maximum Sensor Frame Rates pp.34-38 with an URSA Mini 4.6K column incl. CinemaDNG",
+    "publisher": "Blackmagic Design",
+    "url": "http://web.archive.org/web/20190103152321id_/https://documents.blackmagicdesign.com/CinemaCamera/20180914-56562b/Blackmagic_URSA_Mini_Manual.pdf",
+    "accessed": "2026-09-11",
+    "archived": true
    },
    {
     "title": "Blackmagic Design announces URSA Mini 4.6K and Micro Cinema Camera now shipping (March 17, 2016)",
@@ -57,13 +187,6 @@
     "publisher": "Blackmagic Design",
     "url": "https://www.blackmagicdesign.com/api/support/us/downloads.json",
     "accessed": "2026-07-13"
-   },
-   {
-    "title": "Blackmagic URSA Mini Installation and Operation Manual, September 2018 edition (archive.org copy of documents.blackmagicdesign.com/CinemaCamera/20180914-56562b) - Maximum Sensor Frame Rates pp.34-38 with an URSA Mini 4.6K column incl. CinemaDNG",
-    "publisher": "Blackmagic Design",
-    "url": "http://web.archive.org/web/20190103152321id_/https://documents.blackmagicdesign.com/CinemaCamera/20180914-56562b/Blackmagic_URSA_Mini_Manual.pdf",
-    "accessed": "2026-09-11",
-    "archived": true
    },
    {
     "title": "Blackmagic URSA Mini tech specs (archived 2016-12-15; W-URSA-09 / W-URSA-11)",
@@ -87,12 +210,6 @@
     "archived": true
    },
    {
-    "title": "Blackmagic Camera per-release readmes (all 127 packages)",
-    "publisher": "Blackmagic Design",
-    "url": "https://www.blackmagicdesign.com/support/content/readme/<release id>",
-    "accessed": "2026-09-11"
-   },
-   {
     "title": "Blackmagic Camera 4.0 Public Beta (16 Aug 2016)",
     "publisher": "Blackmagic Design",
     "url": "https://www.blackmagicdesign.com/media/partial/release/20160816-01",
@@ -102,6 +219,12 @@
     "title": "Blackmagic Camera 4.0 Public Beta 2 (15 Sep 2016)",
     "publisher": "Blackmagic Design",
     "url": "https://www.blackmagicdesign.com/media/partial/release/20160914-01",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Blackmagic media-center product options (eolProducts list)",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/api/media/us/search/options",
     "accessed": "2026-09-11"
    },
    {
@@ -121,6 +244,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "captureCondition": "At the maximum sensor rate, lossless CinemaDNG requires dual-card recording.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -131,6 +255,7 @@
      4104,
      4104
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -155,6 +280,8 @@
     "aspect": "2.4:1",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "At the maximum sensor rate, lossless CinemaDNG requires dual-card recording.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -186,6 +313,8 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "At the maximum sensor rate, lossless CinemaDNG requires dual-card recording.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -217,6 +346,7 @@
     "aspect": "17:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "captureCondition": "At the maximum sensor rate, lossless CinemaDNG requires dual-card recording.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -248,6 +378,8 @@
     "aspect": "6:5",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "At the maximum sensor rate, lossless CinemaDNG requires dual-card recording.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -279,6 +411,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
@@ -341,6 +474,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 30,
     "slowQuick": false,
@@ -369,6 +503,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 40,
     "slowQuick": false,
@@ -400,6 +535,7 @@
     "aspect": "2.4:1",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 40,
     "slowQuick": false,
@@ -428,6 +564,7 @@
     "aspect": "2.4:1",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 50,
     "slowQuick": false,
@@ -459,6 +596,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 30,
     "slowQuick": false,
@@ -487,6 +625,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 50,
     "slowQuick": false,
@@ -518,6 +657,7 @@
     "aspect": "17:9",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 40,
     "slowQuick": false,
@@ -546,6 +686,7 @@
     "aspect": "17:9",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 50,
     "slowQuick": false,
@@ -587,6 +728,7 @@
      2000,
      2000
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -618,6 +760,7 @@
      880,
      880
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -642,6 +785,8 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -673,6 +818,8 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -704,6 +851,8 @@
     "aspect": "17:9",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -735,6 +884,8 @@
     "aspect": "17:9",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -766,6 +917,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 444 XQ",
     "bitDepth": 12,
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -776,6 +928,7 @@
      500,
      500
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -800,6 +953,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -810,6 +964,7 @@
      220,
      220
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -834,6 +989,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "captureCondition": "At the maximum sensor rate, lossless CinemaDNG requires dual-card recording.",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -865,6 +1021,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
@@ -896,6 +1053,7 @@
     "aspect": "6:5",
     "codec": "Apple ProRes 444 family",
     "bitDepth": 12,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:4:4",
     "maxFps": 40,
     "slowQuick": false,
@@ -924,6 +1082,7 @@
     "aspect": "6:5",
     "codec": "Apple ProRes 422 family",
     "bitDepth": 10,
+    "firmwareIntroduced": "4.0",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
@@ -955,6 +1114,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "compression": "3:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -965,6 +1125,7 @@
      1440,
      1440
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -989,6 +1150,7 @@
     "aspect": "16:9",
     "codec": "CinemaDNG RAW",
     "bitDepth": 12,
+    "compression": "4:1",
     "chroma": "RAW Bayer",
     "maxFps": 60,
     "slowQuick": false,
@@ -999,6 +1161,7 @@
      1080,
      1080
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1033,6 +1196,7 @@
      1320,
      1320
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1064,6 +1228,7 @@
      588.8,
      588.8
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1098,6 +1263,7 @@
      408,
      408
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1132,6 +1298,7 @@
      179.2,
      179.2
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1156,6 +1323,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 444",
     "bitDepth": 12,
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -1166,6 +1334,7 @@
      330,
      330
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1190,6 +1359,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422",
     "bitDepth": 10,
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -1200,6 +1370,7 @@
      147.2,
      147.2
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1224,6 +1395,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 LT",
     "bitDepth": 10,
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -1234,6 +1406,7 @@
      102,
      102
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1258,6 +1431,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 Proxy",
     "bitDepth": 10,
+    "captureCondition": "Full sensor scan supports up to 60 fps. Windowed scan supports up to 120 fps.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -1268,6 +1442,7 @@
      44.8,
      44.8
     ],
+    "mbpsBasisFps": 30,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,115 @@
    "pixelPitchUm": 5.93,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": "V-Log",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": "V-Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (9 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d2",
+     "label": "Cinelike D2",
+     "kind": "sdr",
+     "gamma": "Cinelike D2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v2",
+     "label": "Cinelike V2",
+     "kind": "sdr",
+     "gamma": "Cinelike V2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log",
+     "label": "V-Log",
+     "kind": "log",
+     "gamma": "V-Log",
+     "gamut": "V-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "like2100_hlg",
+     "label": "Like2100(HLG)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)",
+     "kind": "raw",
+     "gamma": "V-Log (monitoring and grading reference)",
+     "gamut": "V-Gamut",
+     "firmware": "2.1"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "ProRes RAW / Blackmagic RAW",
+     "raw": true,
+     "options": [
+      "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)"
+     ],
+     "restrictions": "External recorder via HDMI; Photo Style fixed to V-Log while outputting RAW."
+    },
+    {
+     "codec": "H.264/MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "Like2100(HLG) only in 10-bit 4:2:2 qualities; 8-bit MP4/AVCHD/MOV qualities offer the other Photo Styles. Like2100(HLG) needs Creative Video mode and a 10-bit quality; the special-video table marks no 8-bit quality HLG-capable."
+    },
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "All 10-bit 4:2:0. Like2100(HLG) needs Creative Video mode and a 10-bit quality; the special-video table marks no 8-bit quality HLG-capable."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".vlt"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 180,
   "netflixApproved": true,
@@ -44,6 +153,12 @@
     "title": "Panasonic Japan - DC-S1H Specifications",
     "publisher": "Panasonic",
     "url": "https://panasonic.jp/dc/p-db/DC-S1H_spec.html",
+    "accessed": "2026-09-11"
+   },
+   {
+    "title": "Panasonic DC-S1H Operating Instructions DVQP2021ZE (firmware Ver.2.4 edition, P/PP)",
+    "publisher": "Panasonic",
+    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1H/P_PP/DC-S1H_DVQP2021ZE_full_eng.pdf",
     "accessed": "2026-09-11"
    },
    {
@@ -77,12 +192,6 @@
     "accessed": "2026-05-12"
    },
    {
-    "title": "Panasonic DC-S1H Operating Instructions DVQP2021ZE (firmware Ver.2.4 edition, P/PP)",
-    "publisher": "Panasonic",
-    "url": "https://eww.pavc.panasonic.co.jp/dscoi/DC-S1H/P_PP/DC-S1H_DVQP2021ZE_full_eng.pdf",
-    "accessed": "2026-09-11"
-   },
-   {
     "title": "https://panasonic.jp/dc/p-db/DC-S1H.html",
     "publisher": "Panasonic",
     "url": "https://panasonic.jp/dc/p-db/DC-S1H.html",
@@ -109,82 +218,17 @@
   ],
   "modes": [
    {
-    "mode": "MOV high-resolution / anamorphic / C4K / 4K / FHD recording family",
-    "width": 5952,
-    "height": 3968,
-    "areaMm": null,
-    "aspect": "3:2",
-    "codec": "H.264 / H.265",
-    "bitDepth": 10,
-    "chroma": "4:2:0 / 4:2:2",
-    "maxFps": 180,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     50,
-     400
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     47.95,
-     48,
-     50,
-     59.94,
-     100,
-     119.88
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "MP4 / AVCHD internal recording family",
-    "width": 3840,
-    "height": 2160,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "H.264 / H.265",
-    "bitDepth": 10,
-    "chroma": "4:2:0",
-    "maxFps": 59.94,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     17,
-     100
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     25,
-     29.97,
-     50,
-     59.94
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "HDMI RAW output family",
+    "mode": "5.9K 16:9 FULL RAW output",
     "width": 5888,
     "height": 3312,
     "areaMm": null,
     "aspect": "16:9",
     "codec": "ProRes RAW / Blackmagic RAW",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.1",
+    "captureCondition": "12-bit RAW output over HDMI to a compatible external recorder. The selected window supports 23.976p, 25p, 29.97p.",
     "chroma": "RAW",
-    "maxFps": 59.94,
+    "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -197,9 +241,7 @@
     "rates": [
      23.976,
      25,
-     29.97,
-     50,
-     59.94
+     29.97
     ],
     "mbpsByFps": null
    },
@@ -1215,6 +1257,65 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 17:9 S35 RAW output",
+    "width": 4128,
+    "height": 2176,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "ProRes RAW / Blackmagic RAW",
+    "bitDepth": 12,
+    "firmwareIntroduced": "2.1",
+    "captureCondition": "12-bit RAW output over HDMI to a compatible external recorder. The selected window supports 23.976p, 25p, 29.97p, 50p, 59.94p.",
+    "chroma": "RAW",
+    "maxFps": 59.94,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3.5K 4:3 S35 anamorphic RAW output",
+    "width": 3536,
+    "height": 2656,
+    "areaMm": null,
+    "aspect": "4:3",
+    "codec": "ProRes RAW / Blackmagic RAW",
+    "bitDepth": 12,
+    "firmwareIntroduced": "2.1",
+    "captureCondition": "12-bit RAW output over HDMI to a compatible external recorder. The selected window supports 23.976p, 25p, 29.97p, 50p.",
+    "chroma": "RAW",
+    "maxFps": 50,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     25,
+     29.97,
      50
     ],
     "mbpsByFps": null

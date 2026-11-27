@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,56 @@
    "widthMm": 35.9,
    "heightMm": 23.9,
    "diagonalMm": 43.13,
-   "photosites": [
+   "photosites": null,
+   "stillImagePx": [
     6016,
     4016
    ],
    "pixelPitchUm": 5.97,
+   "pixelPitchCalculated": true,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "sdr",
+     "label": "SDR (Picture Control processing)",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "picture_control",
+     "label": "Picture Control",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264/MPEG-4 AVC",
+     "raw": false,
+     "options": [
+      "SDR (Picture Control processing)",
+      "Picture Control"
+     ],
+     "restrictions": "No log or HDR option: Nikon's Z 5 leaflet states movie Log (N-Log) output is not available, and the Reference Manual contains no N-Log or HLG entry."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": false,
+    "userImport": false,
+    "baked": false,
+    "monitoringOnly": false,
+    "formats": []
+   }
   },
   "slowAndQuick": null,
   "maxFps": 59.94,

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,102 @@
    "widthMm": 17.3,
    "heightMm": 13,
    "diagonalMm": 21.64,
-   "photosites": [
-    null,
-    null
-   ],
+   "photosites": null,
    "pixelPitchUm": 4.7,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "V-Log L",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (8 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d",
+     "label": "Cinelike D",
+     "kind": "sdr",
+     "gamma": "Cinelike D",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v",
+     "label": "Cinelike V",
+     "kind": "sdr",
+     "gamma": "Cinelike V",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "Hybrid Log Gamma",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log_l",
+     "label": "V-Log L",
+     "kind": "log",
+     "gamma": "V-Log L",
+     "gamut": "V-Gamut",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Photo Style (8 standard styles)",
+      "Cinelike D",
+      "Cinelike V",
+      "Like709",
+      "Hybrid Log Gamma",
+      "V-Log L"
+     ],
+     "restrictions": "HLG is not available in [AVCHD], [MP4] or 8-bit 4:2:0 qualities; only 10-bit MOV / MP4 (LPCM) qualities marked [HLG available]. AVCHD rows carry no HLG."
+    },
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Photo Style (8 standard styles)",
+      "Cinelike D",
+      "Cinelike V",
+      "Like709",
+      "Hybrid Log Gamma",
+      "V-Log L"
+     ],
+     "restrictions": "[MP4 HEVC] fixes Photo Style to Hybrid Log Gamma."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".vlt"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 240,
@@ -3599,8 +3689,9 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "captureCondition": "AVCHD records the 29.97p project at 59.94 interlaced fields per second.",
     "chroma": "4:2:0",
-    "maxFps": 59.94,
+    "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -3614,7 +3705,7 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     59.94
+     29.97
     ],
     "mbpsByFps": null
    },
@@ -3707,8 +3798,9 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "captureCondition": "AVCHD records the 25p project at 50 interlaced fields per second.",
     "chroma": "4:2:0",
-    "maxFps": 50,
+    "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -3722,7 +3814,7 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     50
+     25
     ],
     "mbpsByFps": null
    },
@@ -4643,6 +4735,7 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "captureCondition": "AVCHD records the 29.97p project at 59.94 interlaced fields per second. Variable Frame Rate allows 2–60 fps capture.",
     "chroma": "4:2:0",
     "maxFps": 60,
     "slowQuick": false,
@@ -4658,7 +4751,7 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     59.94
+     29.97
     ],
     "mbpsByFps": null
    },
@@ -4697,6 +4790,7 @@
     "aspect": "16:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "captureCondition": "AVCHD records the 25p project at 50 interlaced fields per second. Variable Frame Rate allows 2–60 fps capture.",
     "chroma": "4:2:0",
     "maxFps": 60,
     "slowQuick": false,
@@ -4712,7 +4806,7 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     50
+     25
     ],
     "mbpsByFps": null
    }

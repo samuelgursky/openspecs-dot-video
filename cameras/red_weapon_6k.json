@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,6 +29,135 @@
    "pixelPitchUm": 5,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": "RED color science; DRAGON-sensor DRAGONcolor / DRAGONcolor2 profiles in REDCINE-X PRO; IPP2 available in post",
+   "encodings": [
+    {
+     "id": "r3d_raw",
+     "label": "REDCODE RAW (R3D, 16-bit RAW)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "graded",
+     "label": "Graded (Color Space + Graded Gamma Space)",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "rlf_redlogfilm",
+     "label": "RLF (REDLogFilm)",
+     "kind": "log",
+     "gamma": "REDLogFilm",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "log3g12",
+     "label": "LOG3G12",
+     "kind": "log",
+     "gamma": "LOG3G12",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "aces_proxy",
+     "label": "ACES / Graded (ACES) - ACES proxy",
+     "kind": "log",
+     "gamma": "ACESproxy",
+     "gamut": "ACES",
+     "firmware": null
+    },
+    {
+     "id": "acescc_proxy",
+     "label": "ACEScc / Graded (ACEScc) - ACEScc proxy",
+     "kind": "log",
+     "gamma": "ACEScc",
+     "gamut": "ACES",
+     "firmware": null
+    },
+    {
+     "id": "legacy_rwg_log3g10",
+     "label": "REDWideGamutRGB / Log3G10 (Legacy pipeline option)",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (R3D, 16-bit RAW)",
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Colour space / gamma / looks are R3D metadata; nothing is baked. Legacy pipeline only."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": [
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Baked: the Image Pipeline Output Summary shows, for the Intermediate / Proxy file, the Legacy-mode 'color space and gamma curve applied to the file'; the v6.3 guide's RLF and ACES sources apply a neutral look to recorded files while monitors stay graded. Legacy is the only Image Pipeline mode on this body."
+    },
+    {
+     "codec": "Avid DNxHR",
+     "raw": false,
+     "options": [
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Baked: the Image Pipeline Output Summary shows, for the Intermediate / Proxy file, the Legacy-mode 'color space and gamma curve applied to the file'; the v6.3 guide's RLF and ACES sources apply a neutral look to recorded files while monitors stay graded. Legacy is the only Image Pipeline mode on this body."
+    },
+    {
+     "codec": "Avid DNxHR / DNxHD",
+     "raw": false,
+     "options": [
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "Baked: the Image Pipeline Output Summary shows, for the Intermediate / Proxy file, the Legacy-mode 'color space and gamma curve applied to the file'; the v6.3 guide's RLF and ACES sources apply a neutral look to recorded files while monitors stay graded. Legacy is the only Image Pipeline mode on this body."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": null,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube",
+     ".cms"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 300,
   "netflixApproved": true,
@@ -47,16 +176,22 @@
     "accessed": "2026-09-10"
    },
    {
+    "title": "RED DSMC2 DRAGON (Carbon Fiber) Technical Specifications (DSMC2 DRAGON Operation Guide 955-0176_V7.4, REV-A, 2021)",
+    "publisher": "RED",
+    "url": "https://docs.reddigitalcinema.com/955-0177_v7.4/DSMC2_DRAGON_7_4/en-us/Content/A_TechSpecs/Specs_WEAPON_6K_CF.htm",
+    "accessed": "2026-09-10"
+   },
+   {
     "title": "RED Support - Find your Camera's PIN and Serial Number",
     "publisher": "RED",
     "url": "https://support.reddigitalcinema.com/hc/en-us/articles/227131727-Find-your-Camera-s-PIN-and-Serial-Number",
     "accessed": "2026-09-10"
    },
    {
-    "title": "RED DSMC2 DRAGON (Carbon Fiber) Technical Specifications (DSMC2 DRAGON Operation Guide 955-0176_V7.4, REV-A, 2021)",
+    "title": "RED WEAPON 6K (Carbon Fiber) Operation Guide, Genlock",
     "publisher": "RED",
-    "url": "https://docs.reddigitalcinema.com/955-0177_v7.4/DSMC2_DRAGON_7_4/en-us/Content/A_TechSpecs/Specs_WEAPON_6K_CF.htm",
-    "accessed": "2026-09-10"
+    "url": "https://docs.red.com/955-0153_v7.0/WEAPONSCARLETWOperationGuide/en-us/Content/8_TC_Gen_Multi/Genlock.htm",
+    "accessed": "2026-11-27"
    },
    {
     "title": "RED DSMC2 DRAGON Formats (DSMC2 DRAGON Operation Guide 955-0176_V7.4, REV-A)",
@@ -92,12 +227,6 @@
     "title": "RED DSMC2 DRAGON (Magnesium) Technical Specifications (955-0176_V7.4, REV-A)",
     "publisher": "RED",
     "url": "https://docs.reddigitalcinema.com/955-0177_v7.4/DSMC2_DRAGON_7_4/en-us/Content/A_TechSpecs/Specs_WEAPON_6K_MG.htm",
-    "accessed": "2026-09-10"
-   },
-   {
-    "title": "RED WEAPON MG FIRMWARE - release history",
-    "publisher": "RED",
-    "url": "https://www.reddigitalcinema.com/download/weapon-mg-firmware",
     "accessed": "2026-09-10"
    },
    {
@@ -169,7 +298,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -230,7 +364,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -244,39 +383,6 @@
     "bitDepth": 12,
     "chroma": "4:2:2",
     "maxFps": 120,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": null,
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     47.95,
-     48,
-     50,
-     59.94,
-     60
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "REDCINE-X PRO delivery/export formats",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "Delivery/export codec family",
-    "bitDepth": 10,
-    "chroma": "RGB",
-    "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -866,7 +972,8 @@
   "timecode": {
    "tcIn": true,
    "tcOut": true,
-   "genlock": null,
+   "genlock": true,
+   "genlockRequirement": "Requires a compatible DSMC2 I/O expander with a genlock input.",
    "clockDrift": null
   }
  }

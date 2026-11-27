@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,115 @@
    ],
    "pixelPitchUm": 5.93,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "V-Log",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (9 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d2",
+     "label": "Cinelike D2",
+     "kind": "sdr",
+     "gamma": "Cinelike D2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v2",
+     "label": "Cinelike V2",
+     "kind": "sdr",
+     "gamma": "Cinelike V2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log",
+     "label": "V-Log",
+     "kind": "log",
+     "gamma": "V-Log",
+     "gamut": "V-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "like2100_hlg",
+     "label": "Like2100(HLG)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)",
+     "kind": "raw",
+     "gamma": "V-Log (monitoring and grading reference)",
+     "gamut": "V-Gamut",
+     "firmware": "2.0"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "All 10-bit 4:2:0; Like2100(HLG) needs Creative Video mode and a 10-bit quality."
+    },
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Photo Style (9 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "Like2100(HLG)"
+     ],
+     "restrictions": "Like2100(HLG) only in the 10-bit 4:2:2 MOV qualities; the special-video table marks no 8-bit quality HLG-capable."
+    },
+    {
+     "codec": "12-bit RAW via HDMI (Apple ProRes RAW / Blackmagic RAW, recorder-dependent)",
+     "raw": true,
+     "options": [
+      "12-bit RAW video data over HDMI (V-Log / V-Gamut reference)"
+     ],
+     "restrictions": "External recorder via HDMI; Photo Style fixed to V-Log while outputting RAW."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".vlt"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 180,
@@ -339,6 +448,7 @@
     "aspect": "17:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -367,6 +477,7 @@
     "aspect": "17:9",
     "codec": "H.264",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -396,6 +507,7 @@
     "aspect": "17:9",
     "codec": "H.264",
     "bitDepth": 8,
+    "firmwareIntroduced": "2.0",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -756,6 +868,7 @@
     "aspect": "16:9",
     "codec": "12-bit RAW via HDMI (Apple ProRes RAW / Blackmagic RAW, recorder-dependent)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -782,6 +895,7 @@
     "aspect": "17:9",
     "codec": "12-bit RAW via HDMI (Apple ProRes RAW / Blackmagic RAW, recorder-dependent)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -810,6 +924,7 @@
     "aspect": "4:3",
     "codec": "12-bit RAW via HDMI (Apple ProRes RAW / Blackmagic RAW, recorder-dependent)",
     "bitDepth": 12,
+    "firmwareIntroduced": "2.0",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,

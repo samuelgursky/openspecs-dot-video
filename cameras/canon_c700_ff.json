@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,294 @@
     3140
    ],
    "pixelPitchUm": 6.4,
-   "readout": "progressive CMOS readout; full-size, Super 35mm, Super 16mm, and anamorphic readout modes published"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Canon Log 3 / Canon Log 2 / Canon Log",
+   "gamut": "Cinema Gamut, BT.2020 Gamut, DCI-P3 Gamut, BT.709 Gamut",
+   "nativeColorSpace": "Cinema Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "clog3_cgamut",
+     "label": "Canon Log 3 : C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt2020",
+     "label": "Canon Log 3 : BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "clog3_dcip3",
+     "label": "Canon Log 3 : DCI-P3",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "DCI-P3",
+     "firmware": null
+    },
+    {
+     "id": "clog3_bt709",
+     "label": "Canon Log 3 : BT.709",
+     "kind": "log",
+     "gamma": "Canon Log 3",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "clog2_cgamut",
+     "label": "Canon Log 2 : C.Gamut",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "Cinema Gamut",
+     "firmware": null
+    },
+    {
+     "id": "clog2_bt2020",
+     "label": "Canon Log 2 : BT.2020",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "clog2_dcip3",
+     "label": "Canon Log 2 : DCI-P3",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "DCI-P3",
+     "firmware": null
+    },
+    {
+     "id": "clog2_bt709",
+     "label": "Canon Log 2 : BT.709",
+     "kind": "log",
+     "gamma": "Canon Log 2",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "canon_log_bt709",
+     "label": "Canon Log",
+     "kind": "log",
+     "gamma": "Canon Log",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt2020",
+     "label": "BT.2020 (Wide DR)",
+     "kind": "sdr",
+     "gamma": "Wide DR",
+     "gamut": "BT.2020",
+     "firmware": null
+    },
+    {
+     "id": "wide_dr_bt709",
+     "label": "BT.709 (Wide DR)",
+     "kind": "sdr",
+     "gamma": "Wide DR",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "normal_1",
+     "label": "Normal 1 (Standard)",
+     "kind": "sdr",
+     "gamma": "Normal 1 (Standard)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_2",
+     "label": "Normal 2 (x4.0)",
+     "kind": "sdr",
+     "gamma": "Normal 2 (x4.0)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_3",
+     "label": "Normal 3 (BT.709)",
+     "kind": "sdr",
+     "gamma": "Normal 3 (BT.709)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "normal_4",
+     "label": "Normal 4 (x5.0)",
+     "kind": "sdr",
+     "gamma": "Normal 4 (x5.0)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "canon_raw",
+     "label": "Canon RAW (special RAW gamma; developed in Cinema RAW Development)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Canon RAW",
+     "raw": true,
+     "options": [
+      "Canon RAW (special RAW gamma; developed in Cinema RAW Development)"
+     ],
+     "restrictions": "Recorded to the Codex CDX-36150 recorder. When the main recording format is RAW, a special gamma curve optimised for RAW video is used regardless of custom picture settings (p.84, p.131); RAW clips play back with Canon Log 2 / Cinema Gamut / Neutral."
+    },
+    {
+     "codec": "XF-AVC Intra",
+     "raw": false,
+     "options": [
+      "Canon Log 3 : C.Gamut",
+      "Canon Log 3 : BT.2020",
+      "Canon Log 3 : DCI-P3",
+      "Canon Log 3 : BT.709",
+      "Canon Log 2 : C.Gamut",
+      "Canon Log 2 : BT.2020",
+      "Canon Log 2 : DCI-P3",
+      "Canon Log 2 : BT.709",
+      "Canon Log",
+      "BT.2020 (Wide DR)",
+      "BT.709 (Wide DR)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Custom picture gamma / colour space recorded as set; the manual prints no gamma restriction by codec or chroma."
+    },
+    {
+     "codec": "XF-AVC",
+     "raw": false,
+     "options": [
+      "Canon Log 3 : C.Gamut",
+      "Canon Log 3 : BT.2020",
+      "Canon Log 3 : DCI-P3",
+      "Canon Log 3 : BT.709",
+      "Canon Log 2 : C.Gamut",
+      "Canon Log 2 : BT.2020",
+      "Canon Log 2 : DCI-P3",
+      "Canon Log 2 : BT.709",
+      "Canon Log",
+      "BT.2020 (Wide DR)",
+      "BT.709 (Wide DR)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Custom picture gamma / colour space recorded as set; the manual prints no gamma restriction by codec or chroma."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Canon Log 3 : C.Gamut",
+      "Canon Log 3 : BT.2020",
+      "Canon Log 3 : DCI-P3",
+      "Canon Log 3 : BT.709",
+      "Canon Log 2 : C.Gamut",
+      "Canon Log 2 : BT.2020",
+      "Canon Log 2 : DCI-P3",
+      "Canon Log 2 : BT.709",
+      "Canon Log",
+      "BT.2020 (Wide DR)",
+      "BT.709 (Wide DR)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Custom picture gamma / colour space recorded as set; the manual prints no gamma restriction by codec or chroma."
+    },
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "Canon Log 3 : C.Gamut",
+      "Canon Log 3 : BT.2020",
+      "Canon Log 3 : DCI-P3",
+      "Canon Log 3 : BT.709",
+      "Canon Log 2 : C.Gamut",
+      "Canon Log 2 : BT.2020",
+      "Canon Log 2 : DCI-P3",
+      "Canon Log 2 : BT.709",
+      "Canon Log",
+      "BT.2020 (Wide DR)",
+      "BT.709 (Wide DR)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Custom picture gamma / colour space recorded as set; the manual prints no gamma restriction by codec or chroma."
+    },
+    {
+     "codec": "Apple ProRes 4444 XQ",
+     "raw": false,
+     "options": [
+      "Canon Log 3 : C.Gamut",
+      "Canon Log 3 : BT.2020",
+      "Canon Log 3 : DCI-P3",
+      "Canon Log 3 : BT.709",
+      "Canon Log 2 : C.Gamut",
+      "Canon Log 2 : BT.2020",
+      "Canon Log 2 : DCI-P3",
+      "Canon Log 2 : BT.709",
+      "Canon Log",
+      "BT.2020 (Wide DR)",
+      "BT.709 (Wide DR)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Custom picture gamma / colour space recorded as set; the manual prints no gamma restriction by codec or chroma."
+    },
+    {
+     "codec": "XF-AVC Proxy",
+     "raw": false,
+     "options": [
+      "Canon Log 3 : C.Gamut",
+      "Canon Log 3 : BT.2020",
+      "Canon Log 3 : DCI-P3",
+      "Canon Log 3 : BT.709",
+      "Canon Log 2 : C.Gamut",
+      "Canon Log 2 : BT.2020",
+      "Canon Log 2 : DCI-P3",
+      "Canon Log 2 : BT.709",
+      "Canon Log",
+      "BT.2020 (Wide DR)",
+      "BT.709 (Wide DR)",
+      "Normal 1 (Standard)",
+      "Normal 2 (x4.0)",
+      "Normal 3 (BT.709)",
+      "Normal 4 (x5.0)"
+     ],
+     "restrictions": "Sub recording on SD (2K 8-bit 4:2:0): same custom picture as the main clip, or a preset LUT ([BT.709], [BT.2020], [DCI]) burned in via [Sub Rec (XF-AVC)] > [Apply LUT] (p.155-156); user LUTs cannot be applied to sub recording clips (p.157)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 168,
@@ -160,8 +447,9 @@
     "aspect": "17:9",
     "codec": "Canon RAW",
     "bitDepth": 12,
+    "captureCondition": "Canon assigns 12-bit full-frame RAW to 23.98, 24, 25 and 29.97p. The separate 10-bit mode reaches 60 fps.",
     "chroma": "RAW Bayer",
-    "maxFps": 60,
+    "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -187,8 +475,9 @@
     "aspect": "2.35:1",
     "codec": "Canon RAW",
     "bitDepth": 12,
+    "captureCondition": "Canon assigns 12-bit full-frame RAW to 23.98, 24, 25 and 29.97p. The separate 10-bit mode reaches 60 fps.",
     "chroma": "RAW Bayer",
-    "maxFps": 60,
+    "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -214,8 +503,9 @@
     "aspect": "17:9",
     "codec": "Canon RAW",
     "bitDepth": 12,
+    "captureCondition": "Canon lists 12-bit RAW at up to 60 fps for this crop. Its separate 10-bit option reaches 72 fps with a 23.98p project.",
     "chroma": "RAW Bayer",
-    "maxFps": 75,
+    "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -243,8 +533,9 @@
     "aspect": "17:9",
     "codec": "Canon RAW",
     "bitDepth": 12,
+    "captureCondition": "Canon lists 12-bit RAW at up to 60 fps for this crop. Its separate 10-bit option reaches 168 fps with a 23.98p project.",
     "chroma": "RAW Bayer",
-    "maxFps": 168,
+    "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -1034,6 +1325,82 @@
     "rates": [
      50,
      59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 35mm (Cropped) 4K DCI Canon RAW to Codex CDX-36150 — 10-bit",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Canon RAW",
+    "bitDepth": 10,
+    "captureCondition": "10-bit RAW at up to 72 fps with a 23.98p project base on the CDX-36150.",
+    "chroma": "RAW Bayer",
+    "maxFps": 72,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 35mm (Cropped) 4K DCI Canon RAW to Codex CDX-36150 — capture depth unpublished",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Canon RAW",
+    "bitDepth": null,
+    "captureCondition": "The Series Instruction Manual lists 75 fps with a 50p or 25p project base. The bit depth at that specific shooting rate is unpublished.",
+    "chroma": "RAW Bayer",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     25,
+     50
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "Super 16mm (Cropped) 2K DCI Canon RAW to Codex CDX-36150 — 10-bit",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": null,
+    "aspect": "17:9",
+    "codec": "Canon RAW",
+    "bitDepth": 10,
+    "captureCondition": "10-bit RAW at up to 168 fps with a 23.98p project base on the CDX-36150.",
+    "chroma": "RAW Bayer",
+    "maxFps": 168,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976
     ],
     "mbpsByFps": null
    }

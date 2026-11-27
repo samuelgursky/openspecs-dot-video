@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,202 @@
     4856
    ],
    "pixelPitchUm": 4.16,
-   "readout": "rolling"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "S-Gamut3 / S-Gamut3.Cine (selectable)",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-Gamut3.Cine/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-Gamut3/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "s_cinetone",
+     "label": "S-Cinetone",
+     "kind": "sdr",
+     "gamma": "S-Cinetone",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "standard",
+     "label": "Standard",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "still",
+     "label": "Still",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "itu709",
+     "label": "ITU709",
+     "kind": "sdr",
+     "gamma": "ITU709",
+     "gamut": "BT.709",
+     "firmware": null
+    },
+    {
+     "id": "tone709",
+     "label": "709tone",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": "3.0"
+    },
+    {
+     "id": "hlg_live",
+     "label": "HLG Live",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_mild",
+     "label": "HLG Mild",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": "3.0"
+    },
+    {
+     "id": "hlg_natural",
+     "label": "HLG Natural",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "user_base_look",
+     "label": "User1-User16 base look (imported 3D LUT)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "xocn_raw",
+     "label": "X-OCN (16-bit scene linear)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "X-OCN",
+     "raw": true,
+     "options": [
+      "X-OCN (16-bit scene linear)"
+     ],
+     "restrictions": "X-OCN can be selected in Cine EI mode only."
+    },
+    {
+     "codec": "XAVC-H-I",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Mild",
+      "HLG Natural",
+      "User1-User16 base look (imported 3D LUT)"
+     ],
+     "restrictions": "Cine EI records S-Log3 in the selected Color Gamut (monitor LUT goes to SDI/HDMI/LCD/proxy/stream outputs, not to the main clip); Custom records the selected base look (SDR(BT.709) or HDR(HLG)). Sony prints no per-codec gamma restriction."
+    },
+    {
+     "codec": "XAVC-H-L",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Mild",
+      "HLG Natural",
+      "User1-User16 base look (imported 3D LUT)"
+     ],
+     "restrictions": "Cine EI records S-Log3 in the selected Color Gamut (monitor LUT goes to SDI/HDMI/LCD/proxy/stream outputs, not to the main clip); Custom records the selected base look (SDR(BT.709) or HDR(HLG)). Sony prints no per-codec gamma restriction."
+    },
+    {
+     "codec": "XAVC-I",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Mild",
+      "HLG Natural",
+      "User1-User16 base look (imported 3D LUT)"
+     ],
+     "restrictions": "Cine EI records S-Log3 in the selected Color Gamut (monitor LUT goes to SDI/HDMI/LCD/proxy/stream outputs, not to the main clip); Custom records the selected base look (SDR(BT.709) or HDR(HLG)). Sony prints no per-codec gamma restriction."
+    },
+    {
+     "codec": "XAVC-L",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "Standard",
+      "Still",
+      "ITU709",
+      "709tone",
+      "HLG Live",
+      "HLG Mild",
+      "HLG Natural",
+      "User1-User16 base look (imported 3D LUT)"
+     ],
+     "restrictions": "Cine EI records S-Log3 in the selected Color Gamut (monitor LUT goes to SDI/HDMI/LCD/proxy/stream outputs, not to the main clip); Custom records the selected base look (SDR(BT.709) or HDR(HLG)). Sony prints no per-codec gamma restriction."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 240,
@@ -39,6 +234,12 @@
     "publisher": "Sony",
     "url": "https://www.sony.jp/ls-camera/reference/pdf/MPC-2610_OM_5056098061.pdf",
     "accessed": "2026-09-22"
+   },
+   {
+    "title": "BURANO 記録フォーマット (Sony Japan recording-format chart, 2026年2月現在)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/ls-camera/reference/pdf/BURANO_recording_format.pdf",
+    "accessed": "2026-09-11"
    },
    {
     "title": "Sony BURANO Product Page",
@@ -71,18 +272,6 @@
     "accessed": "2026-05-11"
    },
    {
-    "title": "Drivers and Software updates for MPC-2610 | Sony UK",
-    "publisher": "Sony",
-    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/mpc-2610/downloads",
-    "accessed": "2026-09-11"
-   },
-   {
-    "title": "Recording Formats BURANO - Updated with BURANO v2.0",
-    "publisher": "Sony",
-    "url": "https://pro.sony/s3/2024/02/22094311/FL85-BURANO-Recording-Poster_A1_V12.pdf",
-    "accessed": "2026-04-29"
-   },
-   {
     "title": "Sony BURANO Firmware Roadmap",
     "publisher": "Sony",
     "url": "https://pro.sony/ue_US/products/professional-cameras/cinematography-burano-firmware-roadmap",
@@ -95,10 +284,16 @@
     "accessed": "2026-09-11"
    },
    {
-    "title": "Firmware: MPC-2610 V3.00 | Sony UK",
+    "title": "Drivers and Software updates for MPC-2610 | Sony UK",
     "publisher": "Sony",
-    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/mpc-2610/software/00399463",
+    "url": "https://www.sony.co.uk/electronics/support/professional-cameras-digital-cinema-cameras/mpc-2610/downloads",
     "accessed": "2026-09-11"
+   },
+   {
+    "title": "Sony X-OCN White Paper v3.1, Recording Bitrate",
+    "publisher": "Sony",
+    "url": "https://pro.sony/s3/2026/10/28072308/Sony_X-OCN_WhitePaper_v3.1.pdf",
+    "accessed": "2026-11-27"
    },
    {
     "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
@@ -112,10 +307,14 @@
     "mode": "FF 8.6K 17:9",
     "width": 8632,
     "height": 4552,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -123,9 +322,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1730,
-     1730
+     1699,
+     1699
     ],
+    "mbpsBasisFps": 23.976,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -134,17 +335,21 @@
      23.976
     ],
     "mbpsByFps": {
-     "23.976": 1730
+     "23.976": 1699
     }
    },
    {
     "mode": "FF 8.6K 17:9",
     "width": 8632,
     "height": 4552,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -152,9 +357,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1730,
-     1730
+     1699,
+     1699
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -163,27 +370,28 @@
      24
     ],
     "mbpsByFps": {
-     "24": 1730
+     "24": 1699
     }
    },
    {
     "mode": "FF 8.6K 17:9",
     "width": 8632,
     "height": 4552,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1803,
-     1803
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -191,28 +399,27 @@
     "rates": [
      25
     ],
-    "mbpsByFps": {
-     "25": 1803
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FF 8.6K 17:9",
     "width": 8632,
     "height": 4552,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     2169,
-     2169
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -220,18 +427,20 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": {
-     "29.97": 2169
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 8632,
     "height": 4856,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -239,9 +448,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1855,
-     1855
+     1812,
+     1812
     ],
+    "mbpsBasisFps": 23.976,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -250,17 +461,22 @@
      23.976
     ],
     "mbpsByFps": {
-     "23.976": 1855
+     "23.976": 1812
     }
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 8632,
     "height": 4856,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -268,9 +484,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1855,
-     1855
+     1812,
+     1812
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -279,27 +497,28 @@
      24
     ],
     "mbpsByFps": {
-     "24": 1855
+     "24": 1812
     }
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 8632,
     "height": 4856,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1939,
-     1939
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -307,28 +526,27 @@
     "rates": [
      25
     ],
-    "mbpsByFps": {
-     "25": 1939
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 8632,
     "height": 4856,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     2327,
-     2327
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -336,18 +554,20 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": {
-     "29.97": 2327
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 17:9",
     "width": 6052,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     17.7
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -355,9 +575,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     859,
-     859
+     838,
+     838
     ],
+    "mbpsBasisFps": 23.976,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -366,17 +588,21 @@
      23.976
     ],
     "mbpsByFps": {
-     "23.976": 859
+     "23.976": 838
     }
    },
    {
     "mode": "FFc 6K 17:9",
     "width": 6052,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     17.7
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -384,9 +610,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     859,
-     859
+     838,
+     838
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -395,27 +623,28 @@
      24
     ],
     "mbpsByFps": {
-     "24": 859
+     "24": 838
     }
    },
    {
     "mode": "FFc 6K 17:9",
     "width": 6052,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     17.7
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     895,
-     895
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -423,28 +652,27 @@
     "rates": [
      25
     ],
-    "mbpsByFps": {
-     "25": 895
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 17:9",
     "width": 6052,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     17.7
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1076,
-     1076
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -452,28 +680,27 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": {
-     "29.97": 1076
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 17:9",
     "width": 6052,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     17.7
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1803,
-     1803
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -481,18 +708,20 @@
     "rates": [
      50
     ],
-    "mbpsByFps": {
-     "50": 1803
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 17:9",
     "width": 6052,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     17.7
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -500,9 +729,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     2133,
-     2133
+     2094,
+     2094
     ],
+    "mbpsBasisFps": 59.94,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -511,17 +742,21 @@
      59.94
     ],
     "mbpsByFps": {
-     "59.94": 2133
+     "59.94": 2094
     }
    },
    {
     "mode": "FFc 6K 16:9",
     "width": 6052,
     "height": 3404,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     18.9
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -529,9 +764,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     914,
-     914
+     894,
+     894
     ],
+    "mbpsBasisFps": 23.976,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -540,17 +777,22 @@
      23.976
     ],
     "mbpsByFps": {
-     "23.976": 914
+     "23.976": 894
     }
    },
    {
     "mode": "FFc 6K 16:9",
     "width": 6052,
     "height": 3404,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     18.9
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -558,9 +800,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     914,
-     914
+     894,
+     894
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -569,27 +813,28 @@
      24
     ],
     "mbpsByFps": {
-     "24": 914
+     "24": 894
     }
    },
    {
     "mode": "FFc 6K 16:9",
     "width": 6052,
     "height": 3404,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     18.9
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     955,
-     955
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -597,28 +842,27 @@
     "rates": [
      25
     ],
-    "mbpsByFps": {
-     "25": 955
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 16:9",
     "width": 6052,
     "height": 3404,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     18.9
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1143,
-     1143
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -626,28 +870,27 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": {
-     "29.97": 1143
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 16:9",
     "width": 6052,
     "height": 3404,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     18.9
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1910,
-     1910
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -655,18 +898,20 @@
     "rates": [
      50
     ],
-    "mbpsByFps": {
-     "50": 1910
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 6K 16:9",
     "width": 6052,
     "height": 3404,
-    "areaMm": null,
+    "areaMm": [
+     33.6,
+     18.9
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -674,9 +919,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     2286,
-     2286
+     2235,
+     2235
     ],
+    "mbpsBasisFps": 59.94,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -685,27 +932,29 @@
      59.94
     ],
     "mbpsByFps": {
-     "59.94": 2286
+     "59.94": 2235
     }
    },
    {
     "mode": "FFc 3.8K 16:9",
     "width": 3840,
     "height": 2160,
-    "areaMm": null,
+    "areaMm": [
+     32,
+     18
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     374,
-     934
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -716,34 +965,22 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
-    "mbpsByFps": {
-     "24": 375,
-     "25": 390,
-     "50": 776,
-     "23.976": 374,
-     "29.97": 467,
-     "59.94": 934
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 17:9",
     "width": 5760,
     "height": 3036,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     12.6
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -751,9 +988,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     780,
-     780
+     762,
+     762
     ],
+    "mbpsBasisFps": 23.976,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -762,17 +1001,21 @@
      23.976
     ],
     "mbpsByFps": {
-     "23.976": 780
+     "23.976": 762
     }
    },
    {
     "mode": "S35 5.8K 17:9",
     "width": 5760,
     "height": 3036,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     12.6
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -780,9 +1023,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     780,
-     780
+     762,
+     762
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -791,27 +1036,28 @@
      24
     ],
     "mbpsByFps": {
-     "24": 780
+     "24": 762
     }
    },
    {
     "mode": "S35 5.8K 17:9",
     "width": 5760,
     "height": 3036,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     12.6
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     815,
-     815
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -819,28 +1065,27 @@
     "rates": [
      25
     ],
-    "mbpsByFps": {
-     "25": 815
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 17:9",
     "width": 5760,
     "height": 3036,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     12.6
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     977,
-     977
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -848,28 +1093,27 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": {
-     "29.97": 977
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 17:9",
     "width": 5760,
     "height": 3036,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     12.6
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1620,
-     1620
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -877,18 +1121,20 @@
     "rates": [
      50
     ],
-    "mbpsByFps": {
-     "50": 1620
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 17:9",
     "width": 5760,
     "height": 3036,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     12.6
+    ],
     "aspect": "17:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -896,9 +1142,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1969,
-     1969
+     1905,
+     1905
     ],
+    "mbpsBasisFps": 59.94,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -907,17 +1155,21 @@
      59.94
     ],
     "mbpsByFps": {
-     "59.94": 1969
+     "59.94": 1905
     }
    },
    {
     "mode": "S35 5.8K 16:9",
     "width": 5760,
     "height": 3240,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     13.5
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -925,9 +1177,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     831,
-     831
+     813,
+     813
     ],
+    "mbpsBasisFps": 23.976,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -936,17 +1190,22 @@
      23.976
     ],
     "mbpsByFps": {
-     "23.976": 831
+     "23.976": 813
     }
    },
    {
     "mode": "S35 5.8K 16:9",
     "width": 5760,
     "height": 3240,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     13.5
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 24,
     "slowQuick": false,
@@ -954,9 +1213,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     831,
-     831
+     813,
+     813
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -965,27 +1226,28 @@
      24
     ],
     "mbpsByFps": {
-     "24": 831
+     "24": 813
     }
    },
    {
     "mode": "S35 5.8K 16:9",
     "width": 5760,
     "height": 3240,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     13.5
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     871,
-     871
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -993,28 +1255,27 @@
     "rates": [
      25
     ],
-    "mbpsByFps": {
-     "25": 871
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 16:9",
     "width": 5760,
     "height": 3240,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     13.5
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 29.97,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1041,
-     1041
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1022,28 +1283,27 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": {
-     "29.97": 1041
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 16:9",
     "width": 5760,
     "height": 3240,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     13.5
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 50,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1730,
-     1730
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1051,18 +1311,20 @@
     "rates": [
      50
     ],
-    "mbpsByFps": {
-     "50": 1730
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "S35 5.8K 16:9",
     "width": 5760,
     "height": 3240,
-    "areaMm": null,
+    "areaMm": [
+     24,
+     13.5
+    ],
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency.",
     "chroma": "RAW Bayer",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -1070,9 +1332,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     2098,
-     2098
+     2032,
+     2032
     ],
+    "mbpsBasisFps": 59.94,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1081,27 +1345,66 @@
      59.94
     ],
     "mbpsByFps": {
-     "59.94": 2098
+     "59.94": 2032
     }
    },
    {
     "mode": "S35 4.3K 4:3",
     "width": 4256,
     "height": 3192,
-    "areaMm": null,
+    "areaMm": [
+     23.6,
+     17.7
+    ],
     "aspect": "4:3",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "RAW Bayer",
-    "maxFps": 59.94,
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35c 4K 17:9",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     17,
+     9
+    ],
+    "aspect": "17:9",
+    "codec": "X-OCN",
+    "bitDepth": 16,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     607,
-     1524
+     385,
+     962
     ],
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1115,80 +1418,30 @@
      59.94
     ],
     "mbpsByFps": {
-     "24": 607,
-     "25": 634,
-     "50": 1267,
-     "23.976": 607,
-     "29.97": 757,
-     "59.94": 1524
-    }
-   },
-   {
-    "mode": "S35c 4K 17:9",
-    "width": 4096,
-    "height": 2160,
-    "areaMm": null,
-    "aspect": "17:9",
-    "codec": "X-OCN",
-    "bitDepth": 16,
-    "chroma": "RAW Bayer",
-    "maxFps": 120,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     399,
-     992
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
-    ],
-    "mbpsByFps": {
-     "24": 399,
-     "25": 416,
-     "50": 826,
-     "23.976": 399,
-     "29.97": 498,
-     "59.94": 992
+     "24": 385,
+     "23.976": 385,
+     "59.94": 962
     }
    },
    {
     "mode": "FF 8.6K 17:9",
     "width": 8192,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency. The 1200 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
     "maxFps": 23.976,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1200,
-     1200
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1202,10 +1455,14 @@
     "mode": "FF 8.6K 17:9",
     "width": 8192,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency. The 1200 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
     "maxFps": 24,
     "slowQuick": false,
@@ -1213,9 +1470,11 @@
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     1200,
-     1200
+     1056,
+     1056
     ],
+    "mbpsBasisFps": 24,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1223,26 +1482,29 @@
     "rates": [
      24
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1056
+    }
    },
    {
     "mode": "FF 8.6K 17:9",
     "width": 8192,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency. The 1200 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
     "maxFps": 25,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1200,
-     1200
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1256,10 +1518,14 @@
     "mode": "FF 8.6K 17:9",
     "width": 8192,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Fixed FPS recording uses the selected system frequency. The 1200 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -1270,6 +1536,8 @@
      1200,
      1200
     ],
+    "mbpsBasisFps": 29.97,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1277,26 +1545,33 @@
     "rates": [
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "29.97": 1200
+    }
    },
    {
     "mode": "FF 8.6K 17:9",
     "width": 8192,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     18.9
+    ],
     "aspect": "17:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format. The 800 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
-    "maxFps": 29.97,
+    "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
     "mbps": [
-     800,
+     704,
      800
     ],
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1307,18 +1582,25 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 704,
+     "29.97": 800
+    }
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 7680,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format. The 1200 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
-    "maxFps": 29.97,
+    "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -1327,6 +1609,8 @@
      1200,
      1200
     ],
+    "mbpsBasisFps": 29.97,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1336,18 +1620,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "29.97": 1200
+    }
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 7680,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "XAVC-H-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format. The 800 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:2",
-    "maxFps": 29.97,
+    "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -1356,6 +1646,8 @@
      800,
      800
     ],
+    "mbpsBasisFps": 29.97,
+    "mbpsListedFrameRatesOnly": true,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1365,26 +1657,29 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "29.97": 800
+    }
    },
    {
     "mode": "FF 8.6K 16:9",
     "width": 7680,
     "height": 4320,
-    "areaMm": null,
+    "areaMm": [
+     35.9,
+     20.2
+    ],
     "aspect": "16:9",
     "codec": "XAVC-H-L",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format. The 520 Mbps figure is Sony’s nominal encoding class.",
     "chroma": "4:2:0",
-    "maxFps": 29.97,
+    "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     520,
-     520
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1407,16 +1702,14 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1441,16 +1734,14 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     112,
-     172
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1475,16 +1766,14 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1510,16 +1799,14 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     106,
-     251
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1544,16 +1831,14 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     60,
-     68
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1578,16 +1863,15 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1597,16 +1881,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -1621,16 +1896,15 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     112,
-     172
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1640,16 +1914,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -1664,16 +1929,14 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1698,16 +1961,14 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     112,
-     172
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1732,16 +1993,14 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1767,16 +2026,14 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     106,
-     251
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1801,16 +2058,14 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     60,
-     68
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1835,16 +2090,15 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 240,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     106,
-     251
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1854,20 +2108,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120,
-     150,
-     180,
-     200,
-     240
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -1882,16 +2123,15 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 240,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     60,
-     68
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1901,20 +2141,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120,
-     150,
-     180,
-     200,
-     240
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -1929,16 +2156,14 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -1949,16 +2174,41 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "S35c 3.8K 16:9",
+    "width": null,
+    "height": null,
+    "areaMm": [
+     16,
+     9
+    ],
+    "aspect": "16:9",
+    "codec": "X-OCN",
+    "bitDepth": 16,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     50,
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -1971,69 +2221,17 @@
      9
     ],
     "aspect": "16:9",
-    "codec": "X-OCN",
-    "bitDepth": 16,
-    "chroma": "RAW Bayer",
-    "maxFps": 120,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": [
-     374,
-     934
-    ],
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
-    ],
-    "mbpsByFps": {
-     "24": 375,
-     "25": 390,
-     "50": 776,
-     "23.976": 374,
-     "29.97": 467,
-     "59.94": 934
-    }
-   },
-   {
-    "mode": "S35c 3.8K 16:9",
-    "width": 3840,
-    "height": 2160,
-    "areaMm": [
-     16,
-     9
-    ],
-    "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     259,
-     637
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2043,16 +2241,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -2067,16 +2256,15 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     112,
-     172
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2086,16 +2274,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -2110,16 +2289,15 @@
     "aspect": "16:9",
     "codec": "X-OCN",
     "bitDepth": 16,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "RAW Bayer",
     "maxFps": 240,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     102,
-     249
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2130,29 +2308,9 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120,
-     150,
-     180,
-     200,
-     240
+     59.94
     ],
-    "mbpsByFps": {
-     "24": 102,
-     "25": 107,
-     "50": 208,
-     "23.976": 102,
-     "29.97": 127,
-     "59.94": 249
-    }
+    "mbpsByFps": null
    },
    {
     "mode": "FFc 3.8K 16:9",
@@ -2165,16 +2323,15 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     106,
-     251
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2184,16 +2341,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -2208,16 +2356,15 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.01",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     60,
-     68
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2227,16 +2374,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -2251,16 +2389,15 @@
     "aspect": "16:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     106,
-     251
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2270,16 +2407,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -2294,16 +2422,15 @@
     "aspect": "16:9",
     "codec": "XAVC-L",
     "bitDepth": 10,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     60,
-     68
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2313,16 +2440,7 @@
      25,
      29.97,
      50,
-     59.94,
-     66,
-     72,
-     75,
-     88,
-     90,
-     96,
-     100,
-     110,
-     120
+     59.94
     ],
     "mbpsByFps": null
    },
@@ -2336,17 +2454,16 @@
     ],
     "aspect": "6:5",
     "codec": "X-OCN",
-    "bitDepth": null,
+    "bitDepth": 16,
+    "firmwareIntroduced": "3.00",
+    "captureCondition": "Variable FPS availability depends on the system frequency, codec and video format.",
     "chroma": "RAW Bayer",
     "maxFps": 30,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
     "overdriveFpsByMedia": null,
-    "mbps": [
-     1255,
-     1561
-    ],
+    "mbps": null,
     "mbpsScalesWithFps": null,
     "licensed": false,
     "licenses": null,
@@ -2357,12 +2474,7 @@
      25,
      29.97
     ],
-    "mbpsByFps": {
-     "24": 1255,
-     "25": 1306,
-     "23.976": 1255,
-     "29.97": 1561
-    }
+    "mbpsByFps": null
    }
   ],
   "url": "https://www.openspecs.video/cameras/sony_burano",

@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,161 @@
    ],
    "pixelPitchUm": 5.94,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "S-Log3",
+   "gamut": "Cine EI color gamut S-Gamut3.Cine/SLog3 (factory default; 'Easy to adjust color gamut for digital cinema (DCI-P3)') or S-Gamut3/SLog3 ('Wide color space that covers Sony's ITU-R BT.2020'), OI V4.0 p.27 and p.93. SDR default look S-Cinetone; HDR mode HLG.",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "slog3_sg3cine",
+     "label": "S-Gamut3.Cine/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3.Cine",
+     "firmware": null
+    },
+    {
+     "id": "slog3_sg3",
+     "label": "S-Gamut3/SLog3",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": "S-Gamut3",
+     "firmware": null
+    },
+    {
+     "id": "s_cinetone",
+     "label": "S-Cinetone",
+     "kind": "sdr",
+     "gamma": "S-Cinetone",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "std_gamma",
+     "label": "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+     "kind": "sdr",
+     "gamma": "STD1-STD6",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hypergamma",
+     "label": "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+     "kind": "sdr",
+     "gamma": "HG1-HG4, HG7, HG8",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog3_sdr_mode",
+     "label": "S-Log3 (SDR-mode Gamma Category)",
+     "kind": "log",
+     "gamma": "S-Log3",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_natural",
+     "label": "HLG (HLG Look: Natural)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_live",
+     "label": "HLG (HLG Look: Live)",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "mlut_burned_in",
+     "label": "Monitor LUT burned into the main clip (Cine EI)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "XAVC-I",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log3 (SDR-mode Gamma Category)",
+      "HLG (HLG Look: Natural)",
+      "HLG (HLG Look: Live)",
+      "Monitor LUT burned into the main clip (Cine EI)"
+     ],
+     "restrictions": "Shooting Mode SDR, HDR or Cine EI; Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "XAVC-L",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log3 (SDR-mode Gamma Category)",
+      "HLG (HLG Look: Natural)",
+      "HLG (HLG Look: Live)",
+      "Monitor LUT burned into the main clip (Cine EI)"
+     ],
+     "restrictions": "Shooting Mode SDR, HDR or Cine EI; Sony prints no gamma restriction by codec bit depth."
+    },
+    {
+     "codec": "MPEG HD422",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log3 (SDR-mode Gamma Category)",
+      "HLG (HLG Look: Natural)",
+      "HLG (HLG Look: Live)",
+      "Monitor LUT burned into the main clip (Cine EI)"
+     ],
+     "restrictions": "Also the 4K & HD (Sub) sub-clip format (1920x1080P or 1080i). Sony prints no gamma restriction for it."
+    },
+    {
+     "codec": "XAVC Proxy",
+     "raw": false,
+     "options": [
+      "S-Gamut3.Cine/SLog3",
+      "S-Gamut3/SLog3",
+      "S-Cinetone",
+      "STD gamma (STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0)",
+      "HyperGamma (HG1 3250G36 / HG2 4600G30 / HG3 3259G40 / HG4 4609G33 / HG7 8009G40 / HG8 8009G33)",
+      "S-Log3 (SDR-mode Gamma Category)",
+      "HLG (HLG Look: Natural)",
+      "HLG (HLG Look: Live)",
+      "Monitor LUT burned into the main clip (Cine EI)"
+     ],
+     "restrictions": "Proxy on SD card; in Cine EI it follows the Monitor LUT Setting > Monitor Out LUT state."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 59.94,
@@ -119,6 +274,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -146,6 +302,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 50,
     "slowQuick": false,
@@ -173,6 +330,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -200,6 +358,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 25,
     "slowQuick": false,
@@ -227,6 +386,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 24,
     "slowQuick": false,
@@ -254,6 +414,7 @@
     "aspect": "17:9",
     "codec": "XAVC-I",
     "bitDepth": 10,
+    "firmwareIntroduced": "2.00",
     "chroma": "4:2:2",
     "maxFps": 23.976,
     "slowQuick": false,

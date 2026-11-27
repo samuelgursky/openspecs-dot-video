@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,8 +29,97 @@
    "pixelPitchUm": 5.4,
    "readout": "Rolling Shutter"
   },
+  "colorScience": {
+   "logCurve": null,
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": "Legacy (pre-IPP2) RED colour pipeline; in-camera IPP2 not available on MYSTERIUM-X",
+   "encodings": [
+    {
+     "id": "r3d_raw",
+     "label": "REDCODE RAW (R3D, 16-bit RAW)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "graded",
+     "label": "Graded (Color Space + Graded Gamma Space)",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "rlf_redlogfilm",
+     "label": "RLF (REDLogFilm)",
+     "kind": "log",
+     "gamma": "REDLogFilm",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "log3g12",
+     "label": "LOG3G12",
+     "kind": "log",
+     "gamma": "LOG3G12",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "aces_proxy",
+     "label": "ACES / Graded (ACES) - ACES proxy",
+     "kind": "log",
+     "gamma": "ACESproxy",
+     "gamut": "ACES",
+     "firmware": null
+    },
+    {
+     "id": "acescc_proxy",
+     "label": "ACEScc / Graded (ACEScc) - ACEScc proxy",
+     "kind": "log",
+     "gamma": "ACEScc",
+     "gamut": "ACES",
+     "firmware": null
+    },
+    {
+     "id": "legacy_rwg_log3g10",
+     "label": "REDWideGamutRGB / Log3G10 (Legacy pipeline option)",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (R3D, 16-bit RAW)",
+      "Graded (Color Space + Graded Gamma Space)",
+      "RLF (REDLogFilm)",
+      "LOG3G12",
+      "ACES / Graded (ACES) - ACES proxy",
+      "ACEScc / Graded (ACEScc) - ACEScc proxy",
+      "REDWideGamutRGB / Log3G10 (Legacy pipeline option)"
+     ],
+     "restrictions": "R3D is the only in-camera recording. Video menu settings 'affect metadata only, and can be changed in REDCINE-X PRO' (EPIC/SCARLET guide p.92); nothing is baked."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": null,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".RMD"
+    ]
+   }
+  },
   "slowAndQuick": null,
-  "maxFps": 59.94,
+  "maxFps": 120,
   "netflixApproved": false,
   "lastVerified": "2026-09-09",
   "sources": [
@@ -41,15 +130,15 @@
     "accessed": "2026-09-09"
    },
    {
-    "title": "SCARLET MYSTERIUM-X REDCODE (RED DSMC Media Operation Guide 955-0047 Rev-BA)",
-    "publisher": "RED",
-    "url": "https://docs.red.com/955-0047/MediaOperationGuide/Content/B_REDCODE/SCARLET_MX_REDCODE.htm",
-    "accessed": "2026-09-09"
-   },
-   {
     "title": "EPIC MYSTERIUM-X and SCARLET MYSTERIUM-X Formats",
     "publisher": "RED",
     "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Project/FormatMX.htm",
+    "accessed": "2026-09-09"
+   },
+   {
+    "title": "SCARLET MYSTERIUM-X REDCODE (RED DSMC Media Operation Guide 955-0047 Rev-BA)",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0047/MediaOperationGuide/Content/B_REDCODE/SCARLET_MX_REDCODE.htm",
     "accessed": "2026-09-09"
    },
    {
@@ -57,6 +146,12 @@
     "publisher": "RED",
     "url": "https://www.reddigitalcinema.com/download/scarlet-mysterium-x-firmware",
     "accessed": "2026-09-09"
+   },
+   {
+    "title": "RED EPIC/SCARLET Operation Guide v6.3 Rev N — Anamorphic",
+    "publisher": "RED",
+    "url": "https://docs.red.com/955-0156/EPICSCARLETOperationGuide/en-us/Content/5_Advanced_Menus/1_Settings/Project/Anamorphic.htm",
+    "accessed": "2026-11-27"
    },
    {
     "title": "SCARLET MYSTERIUM-X Specs (RED support, updated 2026-09-03)",
@@ -92,15 +187,19 @@
   ],
   "modes": [
    {
-    "mode": "SCARLET MYSTERIUM-X REDCODE RAW acquisition family",
+    "mode": "5K FF",
     "width": 5120,
     "height": 2700,
-    "areaMm": null,
+    "areaMm": [
+     27.65,
+     14.58
+    ],
     "aspect": "1.90:1",
     "codec": "REDCODE RAW",
     "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
     "chroma": "RAW Bayer",
-    "maxFps": 59.94,
+    "maxFps": 12,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -123,15 +222,509 @@
     "mbpsByFps": null
    },
    {
-    "mode": "REDCINE-X PRO delivery/export formats",
+    "mode": "5K 2:1",
+    "width": 5120,
+    "height": 2560,
+    "areaMm": [
+     27.65,
+     13.82
+    ],
+    "aspect": "2:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 12,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5K 2.4:1 (WS)",
+    "width": 5120,
+    "height": 2160,
+    "areaMm": [
+     27.65,
+     11.66
+    ],
+    "aspect": "2.4:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 12,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5K 16:9 (HD)",
+    "width": 4800,
+    "height": 2700,
+    "areaMm": [
+     25.92,
+     14.58
+    ],
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 12,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "5K 1.22:1",
+    "width": 3300,
+    "height": 2700,
+    "areaMm": [
+     17.8,
+     14.58
+    ],
+    "aspect": "1.22:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 12,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K FF",
+    "width": 4096,
+    "height": 2160,
+    "areaMm": [
+     22.12,
+     11.66
+    ],
+    "aspect": "1.90:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 2.4:1 (WS)",
+    "width": 4096,
+    "height": 1708,
+    "areaMm": [
+     22.12,
+     9.22
+    ],
+    "aspect": "2.4:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 36,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "4K 16:9 (HD)",
+    "width": 3840,
+    "height": 2160,
+    "areaMm": [
+     20.74,
+     11.66
+    ],
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 30,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K FF",
+    "width": 3072,
+    "height": 1620,
+    "areaMm": [
+     16.59,
+     8.75
+    ],
+    "aspect": "1.90:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 2.4:1 (WS)",
+    "width": 3072,
+    "height": 1284,
+    "areaMm": [
+     16.59,
+     6.93
+    ],
+    "aspect": "2.4:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "3K 16:9 (HD)",
+    "width": 2880,
+    "height": 1620,
+    "areaMm": [
+     15.55,
+     8.75
+    ],
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 48,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K FF",
+    "width": 2048,
+    "height": 1080,
+    "areaMm": [
+     11.06,
+     5.83
+    ],
+    "aspect": "1.90:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 2.4:1 (WS)",
+    "width": 2048,
+    "height": 854,
+    "areaMm": [
+     11.06,
+     4.61
+    ],
+    "aspect": "2.4:1",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 75,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "2K 16:9 (HD)",
     "width": 1920,
     "height": 1080,
-    "areaMm": null,
+    "areaMm": [
+     10.37,
+     5.83
+    ],
     "aspect": "16:9",
-    "codec": "Delivery/export codec family",
-    "bitDepth": 10,
-    "chroma": "RGB",
-    "maxFps": 59.94,
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 60,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "1K 16:9 (HD)",
+    "width": 1280,
+    "height": 720,
+    "areaMm": [
+     6.91,
+     3.89
+    ],
+    "aspect": "16:9",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 90,
+    "slowQuick": false,
+    "sqMaxFps": null,
+    "fpsByMedia": null,
+    "overdriveFpsByMedia": null,
+    "mbps": null,
+    "mbpsScalesWithFps": null,
+    "licensed": false,
+    "licenses": null,
+    "highSpeedLicenseAboveFps": null,
+    "rates": [
+     23.976,
+     24,
+     25,
+     29.97,
+     47.95,
+     48,
+     50,
+     59.94
+    ],
+    "mbpsByFps": null
+   },
+   {
+    "mode": "1K 2.4:1 (WS)",
+    "width": 1280,
+    "height": 480,
+    "areaMm": [
+     6.91,
+     2.59
+    ],
+    "aspect": "8:3",
+    "codec": "REDCODE RAW",
+    "bitDepth": 16,
+    "captureCondition": "RED firmware v6.2 table, 23.98 fps project rate, REDCODE 8:1 and Lookaround off.",
+    "chroma": "RAW Bayer",
+    "maxFps": 120,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,

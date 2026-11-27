@@ -13,7 +13,7 @@ Browse it at **[openspecs.video](https://www.openspecs.video)**.
 | `cameras/<id>.json` | One camera per file, with the same header. The id matches the page URL: `sony_fx3` → openspecs.video/cameras/sony_fx3. |
 | `SCHEMA.md` | Every field, its unit, and what `null` means. |
 
-The same files are served at `https://www.openspecs.video/data/cameras.json` and `https://www.openspecs.video/data/cameras/<id>.json`.
+CineMath reads the release from the [GitHub catalog](https://raw.githubusercontent.com/samuelgursky/openspecs-dot-video/main/cameras.json). An individual record is available at `https://raw.githubusercontent.com/samuelgursky/openspecs-dot-video/main/cameras/<id>.json`. Open a [camera request or specification correction](https://github.com/samuelgursky/openspecs-dot-video/issues) with the model, recording configuration and manufacturer reference.
 
 Each file starts with a header: `release` (export date + source commit), `format` (bumped only when a field is renamed or removed), `license` and `attribution`.
 

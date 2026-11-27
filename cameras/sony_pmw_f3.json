@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -22,12 +22,110 @@
    "widthMm": 23.6,
    "heightMm": 13.3,
    "diagonalMm": 27.1,
-   "photosites": [
-    null,
-    null
-   ],
+   "photosites": null,
    "pixelPitchUm": 9.61,
    "readout": "rolling"
+  },
+  "colorScience": {
+   "logCurve": "S-Log",
+   "gamut": null,
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "std_gamma",
+     "label": "STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0",
+     "kind": "sdr",
+     "gamma": "STD1-STD6",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cine_hypergamma",
+     "label": "CINE1 / CINE2 / CINE3 / CINE4",
+     "kind": "sdr",
+     "gamma": "CINE1-CINE4",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "slog_pp",
+     "label": "S-Log (Picture Profile gamma)",
+     "kind": "log",
+     "gamma": "S-Log",
+     "gamut": null,
+     "firmware": "1.40"
+    },
+    {
+     "id": "slog_output",
+     "label": "S-Log on HD SDI A/B dual-link (CBK-RGB01)",
+     "kind": "log",
+     "gamma": "S-Log",
+     "gamut": null,
+     "firmware": "1.10"
+    },
+    {
+     "id": "slog_mlut",
+     "label": "S-Log with MLUT applied (camcorder recording and non-dual-link outputs)",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": "1.10"
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "MPEG-2 Long GOP",
+     "raw": false,
+     "options": [
+      "STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "S-Log (Picture Profile gamma)",
+      "S-Log with MLUT applied (camcorder recording and non-dual-link outputs)"
+     ],
+     "restrictions": "Internal 8-bit 4:2:0. S-Log as a Picture Profile gamma from V1.40 (MLUT disabled while selected); with CBK-RGB01 S-Log dual-link output the internal recording carries the MLUT-converted image."
+    },
+    {
+     "codec": "DVCAM",
+     "raw": false,
+     "options": [
+      "STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "S-Log (Picture Profile gamma)",
+      "S-Log with MLUT applied (camcorder recording and non-dual-link outputs)"
+     ],
+     "restrictions": "SD mode; the manual gives STD4 240M as the SD default gamma and prints no further SD-specific gamma restriction."
+    },
+    {
+     "codec": "Uncompressed 4:2:2",
+     "raw": false,
+     "options": [
+      "STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "S-Log (Picture Profile gamma)",
+      "S-Log on HD SDI A/B dual-link (CBK-RGB01)"
+     ],
+     "restrictions": "External recording only. Dual-link 1.5G YPbPr422 & Video carries the picture-profile image; YPbPr422 & S-Log (1.5G / 3G) needs CBK-RGB01 and V1.31 or later."
+    },
+    {
+     "codec": "Uncompressed RGB 4:4:4",
+     "raw": false,
+     "options": [
+      "STD1 DVW / STD2 x4.5 / STD3 x3.5 / STD4 240M / STD5 R709 / STD6 x5.0",
+      "CINE1 / CINE2 / CINE3 / CINE4",
+      "S-Log (Picture Profile gamma)",
+      "S-Log on HD SDI A/B dual-link (CBK-RGB01)"
+     ],
+     "restrictions": "External recording only; RGB444 & Video or RGB444 & S-Log dual-link outputs need CBK-RGB01 (V1.1 or later)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": null,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": null
+   }
   },
   "slowAndQuick": null,
   "maxFps": 60,
@@ -39,6 +137,12 @@
     "publisher": "Sony",
     "url": "https://www.sony.co.uk/electronics/support/res/manuals/4276/b2ec5f141afa270bb92a350d2b96f497/42766261M.pdf",
     "accessed": "2026-09-22"
+   },
+   {
+    "title": "Sony PMW-F3 Release Note 4-295-445-05 (V1.1-V1.45)",
+    "publisher": "Sony",
+    "url": "https://www.sony.jp/xdcam/update/pdf/PMW-F3_1.45_ReleaseNote.pdf",
+    "accessed": "2026-09-11"
    },
    {
     "title": "Sony UK PMW-F3K downloads (Binary Package V1.45, 07/12/2012)",
@@ -71,12 +175,6 @@
     "url": "http://web.archive.org/web/20101116233754/http://pro.sony.com/bbsccms/assets/files/micro/xdcam/pressreleases/Sony_PMW-F3_camcorder-11-8-10.pdf",
     "accessed": "2026-09-11",
     "archived": true
-   },
-   {
-    "title": "Sony PMW-F3 Release Note 4-295-445-05 (V1.1-V1.45)",
-    "publisher": "Sony",
-    "url": "https://www.sony.jp/xdcam/update/pdf/PMW-F3_1.45_ReleaseNote.pdf",
-    "accessed": "2026-09-11"
    },
    {
     "title": "Sony Japan PMW-F3K / PMW-F3L product pages (販売終了)",
@@ -325,6 +423,7 @@
     "aspect": "16:9",
     "codec": "Uncompressed RGB 4:4:4",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.10",
     "chroma": "4:4:4",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -381,6 +480,7 @@
     "aspect": "16:9",
     "codec": "Uncompressed 4:2:2",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.31",
     "chroma": "4:2:2",
     "maxFps": 59.94,
     "slowQuick": false,

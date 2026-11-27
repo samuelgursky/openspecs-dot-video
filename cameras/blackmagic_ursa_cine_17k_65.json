@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27,7 +27,69 @@
     8040
    ],
    "pixelPitchUm": 2.9,
-   "readout": "Rolling Shutter"
+   "readout": null
+  },
+  "colorScience": {
+   "logCurve": "Gen 5 Film",
+   "gamut": "Blackmagic Wide Gamut",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "braw",
+     "label": "Blackmagic RAW",
+     "kind": "raw",
+     "gamma": "Gen 5 Film",
+     "gamut": "Blackmagic Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "film",
+     "label": "Film",
+     "kind": "log",
+     "gamma": "Gen 5 Film",
+     "gamut": "Blackmagic Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "extended_video",
+     "label": "Extended Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "Blackmagic Wide Gamut",
+     "firmware": null
+    },
+    {
+     "id": "video",
+     "label": "Video",
+     "kind": "sdr",
+     "gamma": null,
+     "gamut": "Rec.709",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Blackmagic RAW",
+     "raw": true,
+     "options": [
+      "Blackmagic RAW",
+      "Film",
+      "Extended Video",
+      "Video"
+     ],
+     "restrictions": "Tech specs: Blackmagic RAW 'with film, extended video or video dynamic range or custom 3D LUT embedded in metadata', plus simultaneous H.264 1920x1080 proxies. Nothing is baked. Proxy dynamic range / LUT not stated."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 170,
@@ -608,7 +670,7 @@
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
     "chroma": "RAW",
-    "maxFps": 60,
+    "maxFps": null,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -825,7 +887,7 @@
     "codec": "Blackmagic RAW",
     "bitDepth": 12,
     "chroma": "RAW",
-    "maxFps": 60,
+    "maxFps": null,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,

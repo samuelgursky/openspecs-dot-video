@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,182 @@
    ],
    "pixelPitchUm": 2.99,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "V-Log",
+   "gamut": "V-Gamut",
+   "nativeColorSpace": "V-Gamut",
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "photo_style",
+     "label": "Photo Style (12 standard styles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_d2",
+     "label": "Cinelike D2",
+     "kind": "sdr",
+     "gamma": "Cinelike D2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "cinelike_v2",
+     "label": "Cinelike V2",
+     "kind": "sdr",
+     "gamma": "Cinelike V2",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "like709",
+     "label": "Like709",
+     "kind": "sdr",
+     "gamma": "Rec.709-equivalent gamma with knee",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "v_log",
+     "label": "V-Log",
+     "kind": "log",
+     "gamma": "V-Log",
+     "gamut": "V-Gamut",
+     "firmware": null
+    },
+    {
+     "id": "arri_logc3",
+     "label": "ARRI LogC3",
+     "kind": "log",
+     "gamma": "ARRI LogC3 (EI 800 curve)",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "real_time_lut",
+     "label": "REAL TIME LUT",
+     "kind": "look",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg",
+     "label": "Hybrid Log Gamma",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "prores_raw",
+     "label": "Apple ProRes RAW / RAW video",
+     "kind": "raw",
+     "gamma": "V-Log (monitoring and grading reference)",
+     "gamut": "V-Gamut",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.265/HEVC",
+     "raw": false,
+     "options": [
+      "Photo Style (12 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "REAL TIME LUT",
+      "Hybrid Log Gamma",
+      "ARRI LogC3"
+     ],
+     "restrictions": "All 10-bit 4:2:0. Per the special-video table (List of Recording Qualities That Enable Special Videos to be Recorded): MOV HEVC qualities allow HLG and ARRI LogC3; MP4 HEVC qualities allow HLG but not ARRI LogC3."
+    },
+    {
+     "codec": "H.264/MPEG4-AVC",
+     "raw": false,
+     "options": [
+      "Photo Style (12 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "REAL TIME LUT",
+      "Hybrid Log Gamma",
+      "ARRI LogC3"
+     ],
+     "restrictions": "Per the special-video table (List of Recording Qualities That Enable Special Videos to be Recorded): 10-bit 4:2:2 MOV qualities allow HLG and ARRI LogC3; 8-bit MOV (420/8-L) and 8-bit MP4 qualities allow neither."
+    },
+    {
+     "codec": "Apple ProRes RAW HQ",
+     "raw": true,
+     "options": [
+      "Apple ProRes RAW / RAW video"
+     ],
+     "restrictions": "Internal RAW (not to SD cards). Photo Style fixed to V-Log for monitoring; [Log View Assist] LUT fixed to [Vlog_709]; HLG/ARRI LogC3 not marked for RAW qualities."
+    },
+    {
+     "codec": "Apple ProRes RAW",
+     "raw": true,
+     "options": [
+      "Apple ProRes RAW / RAW video"
+     ],
+     "restrictions": "Internal RAW (not to SD cards). Photo Style fixed to V-Log for monitoring; [Log View Assist] LUT fixed to [Vlog_709]."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "Photo Style (12 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "REAL TIME LUT",
+      "Hybrid Log Gamma",
+      "ARRI LogC3"
+     ],
+     "restrictions": "All ProRes 422 HQ qualities are marked HLG and ARRI LogC3 capable in the special-video table (List of Recording Qualities That Enable Special Videos to be Recorded)."
+    },
+    {
+     "codec": "Apple ProRes 422",
+     "raw": false,
+     "options": [
+      "Photo Style (12 standard styles)",
+      "Cinelike D2",
+      "Cinelike V2",
+      "Like709",
+      "V-Log",
+      "REAL TIME LUT",
+      "Hybrid Log Gamma",
+      "ARRI LogC3"
+     ],
+     "restrictions": "All ProRes 422 qualities are marked HLG and ARRI LogC3 capable in the special-video table (List of Recording Qualities That Enable Special Videos to be Recorded)."
+    },
+    {
+     "codec": "HDMI RAW output",
+     "raw": true,
+     "options": [
+      "Apple ProRes RAW / RAW video"
+     ],
+     "restrictions": "12-bit RAW over HDMI to an external recorder; Photo Style fixed to V-Log on the camera monitor; colour in post via V-Log/V-Gamut."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": [
+     ".vlt",
+     ".cube"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 300,
@@ -6221,6 +6397,7 @@
     "aspect": "4:3",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -6248,6 +6425,7 @@
     "aspect": "4:3",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3",
     "chroma": "4:2:0",
     "maxFps": 25,
     "slowQuick": false,
@@ -6275,6 +6453,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -6302,6 +6481,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -6329,6 +6509,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -6356,6 +6537,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 59.94,
     "slowQuick": false,
@@ -6383,6 +6565,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 29.97,
     "slowQuick": false,
@@ -6410,6 +6593,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 23.976,
     "slowQuick": false,
@@ -6437,6 +6621,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 50,
     "slowQuick": false,
@@ -6464,6 +6649,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 25,
     "slowQuick": false,
@@ -6491,6 +6677,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 50,
     "slowQuick": false,
@@ -6518,6 +6705,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 25,
     "slowQuick": false,
@@ -6545,6 +6733,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 24,
     "slowQuick": false,
@@ -6572,6 +6761,7 @@
     "aspect": "17:9",
     "codec": "H.265/HEVC",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.5",
     "chroma": "4:2:0",
     "maxFps": 24,
     "slowQuick": false,

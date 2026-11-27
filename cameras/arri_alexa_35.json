@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -29,11 +29,85 @@
    "pixelPitchUm": 6.075,
    "readout": "rolling shutter"
   },
+  "colorScience": {
+   "logCurve": "LogC4",
+   "gamut": "ARRI Wide Gamut 4",
+   "nativeColorSpace": null,
+   "pipeline": "ARRI REVEAL Color Science",
+   "encodings": [
+    {
+     "id": "logc4_awg4",
+     "label": "LogC4 (ProRes recording processing)",
+     "kind": "log",
+     "gamma": "LogC4",
+     "gamut": "ARRI Wide Gamut 4",
+     "firmware": null
+    },
+    {
+     "id": "arriraw",
+     "label": "ARRIRAW (decoded to LogC4 / ARRI Wide Gamut 4)",
+     "kind": "raw",
+     "gamma": "LogC4",
+     "gamut": "ARRI Wide Gamut 4",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "Apple ProRes 4444",
+     "raw": false,
+     "options": [
+      "LogC4 (ProRes recording processing)"
+     ],
+     "restrictions": "ProRes is always recorded in LogC4/AWG4. Looks (ALF-4/ALF-4c) and the Display Render Transforms (Rec 709, Rec 2020, Rec 2100 PQ, Rec 2100 HLG) apply to EVF/monitor and SDI outputs only; the look is stored in clip metadata and is not burned in."
+    },
+    {
+     "codec": "Apple ProRes 422 HQ",
+     "raw": false,
+     "options": [
+      "LogC4 (ProRes recording processing)"
+     ],
+     "restrictions": "ProRes is always recorded in LogC4/AWG4. Looks (ALF-4/ALF-4c) and the Display Render Transforms (Rec 709, Rec 2020, Rec 2100 PQ, Rec 2100 HLG) apply to EVF/monitor and SDI outputs only; the look is stored in clip metadata and is not burned in."
+    },
+    {
+     "codec": "Apple ProRes 4444 XQ",
+     "raw": false,
+     "options": [
+      "LogC4 (ProRes recording processing)"
+     ],
+     "restrictions": "ProRes is always recorded in LogC4/AWG4. Looks (ALF-4/ALF-4c) and the Display Render Transforms (Rec 709, Rec 2020, Rec 2100 PQ, Rec 2100 HLG) apply to EVF/monitor and SDI outputs only; the look is stored in clip metadata and is not burned in."
+    },
+    {
+     "codec": "ARRIRAW",
+     "raw": true,
+     "options": [
+      "ARRIRAW (decoded to LogC4 / ARRI Wide Gamut 4)"
+     ],
+     "restrictions": "Raw Bayer: no gamma or look baked in; the active ARRI Look File 4 travels as clip metadata. ARRIRAW is a licensed feature."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     "ARRI Look File ALF-4 (.alf4)",
+     "ARRI Look File ALF-4c (.alf4c, custom colour management)"
+    ]
+   }
+  },
   "slowAndQuick": null,
   "maxFps": 120,
   "netflixApproved": true,
   "lastVerified": "2026-09-09",
   "sources": [
+   {
+    "title": "ARRI ALEXA 35 SUP 6.1 - User Manual EN",
+    "publisher": "ARRI",
+    "url": "https://www.arri.com/resource/blob/406922/b3de0f288676a2665befd33a217fd524/alexa-35-sup-6-1-0-user-manual-en-data.pdf",
+    "accessed": "2026-09-09"
+   },
    {
     "title": "ARRI ALEXA 35 Technical Data (legacy cine cameras page)",
     "publisher": "ARRI",
@@ -75,12 +149,6 @@
     "publisher": "ARRI",
     "url": "https://www.arri.com/en/company/press/press-releases-2025/arri-unveils-new-high-speed-alexa-35-xtreme-and-introduces-arricore-codec-with-lower-data-rates",
     "accessed": "2026-04-29"
-   },
-   {
-    "title": "ARRI ALEXA 35 SUP 6.1 - User Manual EN",
-    "publisher": "ARRI",
-    "url": "https://www.arri.com/resource/blob/406922/b3de0f288676a2665befd33a217fd524/alexa-35-sup-6-1-0-user-manual-en-data.pdf",
-    "accessed": "2026-09-09"
    },
    {
     "title": "ARRI Formats and Resolutions Overview V6.3 (Jul. 15, 2026, \"SUP 6.1 or higher\")",
@@ -134,7 +202,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -143,9 +210,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -175,7 +240,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -184,12 +248,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     105,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -219,7 +278,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -228,11 +286,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -262,7 +316,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -271,11 +324,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -305,7 +354,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -314,11 +362,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -333,6 +377,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:2:2",
     "maxFps": 120,
     "slowQuick": false,
@@ -345,7 +390,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -354,11 +398,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -388,7 +428,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -397,11 +436,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -433,7 +468,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -474,7 +508,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -483,8 +516,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -516,7 +548,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -525,8 +556,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -541,6 +571,7 @@
     "aspect": "2.39:1",
     "codec": "Apple ProRes 422 HQ",
     "bitDepth": 10,
+    "firmwareIntroduced": "5.2.0",
     "chroma": "4:2:2",
     "maxFps": 90,
     "slowQuick": false,
@@ -571,7 +602,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -580,9 +610,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -614,7 +642,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -623,9 +650,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -657,7 +682,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -666,10 +690,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -701,7 +722,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -710,10 +730,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -752,7 +769,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -761,8 +777,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -801,7 +816,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -810,8 +824,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -849,7 +862,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -858,11 +870,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -900,7 +908,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -909,11 +916,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -928,6 +931,7 @@
     "aspect": "16:9",
     "codec": "ARRIRAW",
     "bitDepth": 13,
+    "firmwareIntroduced": "1.1.0",
     "chroma": "RAW Bayer",
     "maxFps": 120,
     "slowQuick": false,
@@ -951,7 +955,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -960,11 +963,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1003,7 +1002,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1012,10 +1010,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1054,7 +1049,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1063,10 +1057,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1098,7 +1089,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1139,7 +1129,6 @@
     ],
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1180,7 +1169,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1189,8 +1177,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1222,7 +1209,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1231,8 +1217,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1262,7 +1247,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1271,9 +1255,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1316,7 +1298,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1325,9 +1306,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -1357,7 +1336,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1366,12 +1344,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     105,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1414,7 +1387,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1423,12 +1395,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     105,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1458,7 +1425,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1467,11 +1433,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1501,7 +1463,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1510,11 +1471,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1544,7 +1501,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1553,11 +1509,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1587,7 +1539,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1596,11 +1547,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1630,7 +1577,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1639,11 +1585,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1686,7 +1628,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1695,11 +1636,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1714,6 +1651,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -1726,7 +1664,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1735,11 +1672,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1754,6 +1687,7 @@
     "aspect": "16:9",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "1.3.0",
     "chroma": "4:4:4",
     "maxFps": 120,
     "slowQuick": false,
@@ -1779,7 +1713,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1788,11 +1721,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -1824,7 +1753,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1833,8 +1761,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1866,7 +1793,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1875,8 +1801,7 @@
      48,
      50,
      59.94,
-     60,
-     75
+     60
     ],
     "mbpsByFps": null
    },
@@ -1891,6 +1816,7 @@
     "aspect": "2.39:1",
     "codec": "Apple ProRes 4444",
     "bitDepth": 12,
+    "firmwareIntroduced": "5.2.0",
     "chroma": "4:4:4",
     "maxFps": 90,
     "slowQuick": false,
@@ -1921,7 +1847,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1930,9 +1855,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -1947,6 +1870,7 @@
     "aspect": "2.39:1",
     "codec": "Apple ProRes 4444 XQ",
     "bitDepth": 12,
+    "firmwareIntroduced": "5.2.0",
     "chroma": "4:4:4",
     "maxFps": 90,
     "slowQuick": false,
@@ -1977,7 +1901,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -1986,9 +1909,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -2020,7 +1941,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2029,9 +1949,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -2063,7 +1981,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2072,9 +1989,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90
+     60
     ],
     "mbpsByFps": null
    },
@@ -2106,7 +2021,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2115,10 +2029,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -2150,7 +2061,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2159,10 +2069,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -2194,7 +2101,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2203,10 +2109,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -2238,7 +2141,6 @@
     ],
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2247,10 +2149,7 @@
      48,
      50,
      59.94,
-     60,
-     75,
-     90,
-     100
+     60
     ],
     "mbpsByFps": null
    },
@@ -2280,7 +2179,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2289,11 +2187,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    },
@@ -2323,7 +2217,6 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": 60,
     "rates": [
-     0.75,
      23.976,
      24,
      25,
@@ -2332,11 +2225,7 @@
      48,
      50,
      59.94,
-     60,
-     90,
-     100,
-     110,
-     120
+     60
     ],
     "mbpsByFps": null
    }

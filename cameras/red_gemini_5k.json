@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -28,6 +28,91 @@
    ],
    "pixelPitchUm": 6,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "Log3G10",
+   "gamut": "REDWideGamutRGB",
+   "nativeColorSpace": null,
+   "pipeline": "IPP2",
+   "encodings": [
+    {
+     "id": "r3d_ipp2_log3g10_rwg",
+     "label": "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)",
+     "kind": "raw",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "ipp2_baked_primary_only",
+     "label": "IPP2 Baked-in Settings: Primary Only",
+     "kind": "log",
+     "gamma": "Log3G10",
+     "gamut": "REDWideGamutRGB",
+     "firmware": null
+    },
+    {
+     "id": "ipp2_baked_all_image_sdr",
+     "label": "IPP2 Baked-in Settings: All Image Settings (SDR)",
+     "kind": "sdr",
+     "gamma": "SDR tone curve (IPP2 output transform)",
+     "gamut": "IPP2 Output Color Space (selected in Image Pipeline)",
+     "firmware": null
+    },
+    {
+     "id": "ipp2_baked_all_image_hdr",
+     "label": "IPP2 Baked-in Settings: All Image Settings (HDR)",
+     "kind": "hdr_pq",
+     "gamma": "HDR tone curve (RED HDR2084 / SMPTE ST 2084 per RED 915-0201)",
+     "gamut": "IPP2 Output Color Space (selected in Image Pipeline)",
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "REDCODE RAW",
+     "raw": true,
+     "options": [
+      "REDCODE RAW (IPP2: REDWideGamutRGB / Log3G10 at decode)"
+     ],
+     "restrictions": "Colour parameters are metadata; 3D LUT name and Output Color Space recorded as R3D metadata (Output Summary)."
+    },
+    {
+     "codec": "Apple ProRes",
+     "raw": false,
+     "options": [
+      "IPP2 Baked-in Settings: Primary Only",
+      "IPP2 Baked-in Settings: All Image Settings (SDR)",
+      "IPP2 Baked-in Settings: All Image Settings (HDR)"
+     ],
+     "restrictions": "IPP2: Baked-in Settings Primary Only or All Image Settings (SDR/HDR). All Image Settings applies only with 2K output; with 4K selected it is flagged and NOT applied, so 4K ProRes carries Primary Only. Legacy mode: the selected Legacy Color Space / Gamma Curve is baked instead (lists not printed in the V7.4 guide)."
+    },
+    {
+     "codec": "Avid DNxHR",
+     "raw": false,
+     "options": [
+      "IPP2 Baked-in Settings: Primary Only"
+     ],
+     "restrictions": "4K DNxHR rows: All Image Settings applies only with 2K output, so IPP2 bakes Primary Only here. Legacy mode: the selected Legacy Color Space / Gamma Curve is baked instead (lists not printed in the V7.4 guide)."
+    },
+    {
+     "codec": "Avid DNxHR / DNxHD",
+     "raw": false,
+     "options": [
+      "IPP2 Baked-in Settings: Primary Only",
+      "IPP2 Baked-in Settings: All Image Settings (SDR)",
+      "IPP2 Baked-in Settings: All Image Settings (HDR)"
+     ],
+     "restrictions": "2K DNxHR / 1080 DNxHD: IPP2 Baked-in Settings Primary Only or All Image Settings (SDR/HDR). Legacy mode: the selected Legacy Color Space / Gamma Curve is baked instead (lists not printed in the V7.4 guide)."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": null,
+    "userImport": true,
+    "baked": true,
+    "monitoringOnly": false,
+    "formats": null
+   }
   },
   "slowAndQuick": null,
   "maxFps": 300,
@@ -165,7 +250,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -226,7 +316,12 @@
      24,
      25,
      29.97,
-     30
+     30,
+     47.95,
+     48,
+     50,
+     59.94,
+     60
     ],
     "mbpsByFps": null
    },
@@ -240,39 +335,6 @@
     "bitDepth": 12,
     "chroma": "4:2:2",
     "maxFps": 120,
-    "slowQuick": false,
-    "sqMaxFps": null,
-    "fpsByMedia": null,
-    "overdriveFpsByMedia": null,
-    "mbps": null,
-    "mbpsScalesWithFps": null,
-    "licensed": false,
-    "licenses": null,
-    "highSpeedLicenseAboveFps": null,
-    "rates": [
-     23.976,
-     24,
-     25,
-     29.97,
-     30,
-     47.95,
-     48,
-     50,
-     59.94,
-     60
-    ],
-    "mbpsByFps": null
-   },
-   {
-    "mode": "REDCINE-X PRO delivery/export formats (NOT AN IN-CAMERA RECORDING MODE)",
-    "width": 1920,
-    "height": 1080,
-    "areaMm": null,
-    "aspect": "16:9",
-    "codec": "Delivery/export codec family",
-    "bitDepth": 10,
-    "chroma": "RGB",
-    "maxFps": 60,
     "slowQuick": false,
     "sqMaxFps": null,
     "fpsByMedia": null,
@@ -796,7 +858,8 @@
   "timecode": {
    "tcIn": true,
    "tcOut": true,
-   "genlock": null,
+   "genlock": true,
+   "genlockRequirement": "Requires a compatible DSMC2 I/O expander or DSMC2 Production Module.",
    "clockDrift": null
   }
  }

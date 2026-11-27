@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-20-7575a7ab",
- "exportedAt": "2026-11-20",
- "sourceCommit": "7575a7ab",
+ "release": "2026-11-27-87f02e0f",
+ "exportedAt": "2026-11-27",
+ "sourceCommit": "87f02e0f",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -19,15 +19,116 @@
   "status": "current_active_sl_body",
   "sensor": {
    "format": "Full Frame",
-   "widthMm": 36,
-   "heightMm": 24,
-   "diagonalMm": 43.27,
-   "photosites": [
+   "widthMm": null,
+   "heightMm": null,
+   "diagonalMm": null,
+   "photosites": null,
+   "stillImagePx": [
     6000,
     4000
    ],
    "pixelPitchUm": null,
    "readout": "Rolling Shutter"
+  },
+  "colorScience": {
+   "logCurve": "L-Log",
+   "gamut": "Rec. 2020",
+   "nativeColorSpace": null,
+   "pipeline": null,
+   "encodings": [
+    {
+     "id": "rec709",
+     "label": "Rec. 709 (Video Gamma Off)",
+     "kind": "sdr",
+     "gamma": "Rec. 709",
+     "gamut": "Rec. 709",
+     "firmware": null
+    },
+    {
+     "id": "video_style",
+     "label": "Video Style (5 profiles)",
+     "kind": "picture_profile",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    },
+    {
+     "id": "hlg_rec2020",
+     "label": "HLG Rec. 2020",
+     "kind": "hdr_hlg",
+     "gamma": "HLG",
+     "gamut": "Rec. 2020",
+     "firmware": null
+    },
+    {
+     "id": "llog_rec2020",
+     "label": "L-Log Rec. 2020",
+     "kind": "log",
+     "gamma": "L-Log",
+     "gamut": "Rec. 2020",
+     "firmware": null
+    },
+    {
+     "id": "hdmi_raw",
+     "label": "RAW (HDMI)",
+     "kind": "raw",
+     "gamma": null,
+     "gamut": null,
+     "firmware": null
+    }
+   ],
+   "byCodec": [
+    {
+     "codec": "H.265",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. MP4 H.265 rows are Rec. 709 / Video Style only; HLG and L-Log need MOV."
+    },
+    {
+     "codec": "H.264",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. The 8-bit H.264 modes (all MP4 H.264 and the 8-bit MOV rows) are therefore Rec. 709 / Video Style only; HLG and L-Log need a 10-bit MOV H.264 mode."
+    },
+    {
+     "codec": "ProRes",
+     "raw": false,
+     "options": [
+      "Rec. 709 (Video Gamma Off)",
+      "Video Style (5 profiles)",
+      "HLG Rec. 2020",
+      "L-Log Rec. 2020"
+     ],
+     "restrictions": "Video Gamma (HLG, L-Log) is not available for MP4 recordings, 8-bit recordings or slow-motion recordings; Video Style (and iDR) are unavailable while a Video Gamma is set. ProRes is 10-bit 4:2:2 MOV, which none of the exclusions cover; Leica prints no ProRes-specific gamma rule."
+    },
+    {
+     "codec": "RAW",
+     "raw": true,
+     "options": [
+      "RAW (HDMI)"
+     ],
+     "restrictions": "RAW output to an external recorder; no Video Gamma or Video Style is baked in."
+    }
+   ],
+   "luts": {
+    "inCameraLooks": true,
+    "userImport": true,
+    "baked": false,
+    "monitoringOnly": true,
+    "formats": [
+     ".cub"
+    ]
+   }
   },
   "slowAndQuick": null,
   "maxFps": 179.82,
@@ -41,15 +142,15 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "NEW: Leica SL3-S (Wetzlar, 16th January 2025)",
-    "publisher": "Leica",
-    "url": "https://leica-camera.com/en-int/press/new-leica-sl3-s",
-    "accessed": "2026-09-10"
-   },
-   {
     "title": "Leica SL3-S - Video Specification (Firmware 4.0.0) (PDF)",
     "publisher": "Leica",
     "url": "https://leica-camera.com/sites/default/files/pm-27314-ALL_SL3-S_VideoSpecs_FW4.0.0.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "NEW: Leica SL3-S (Wetzlar, 16th January 2025)",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/en-int/press/new-leica-sl3-s",
     "accessed": "2026-09-10"
    },
    {
@@ -71,15 +172,15 @@
     "accessed": "2026-09-10"
    },
    {
-    "title": "Leica SL3-S - Video Specification, January 2025 launch edition (PDF, 4 pp.)",
-    "publisher": "Leica",
-    "url": "https://leica-camera.com/sites/default/files/pm-14701-ALL_SL3-S_VideoSpecs.pdf",
-    "accessed": "2026-09-10"
-   },
-   {
     "title": "Leica SL3-S - Instruction Manual (PDF, EN)",
     "publisher": "Leica",
     "url": "https://leica-camera.com/sites/default/files/pm-14669-Leica-SL3-S_Instructions_en_2.1.0.pdf",
+    "accessed": "2026-09-10"
+   },
+   {
+    "title": "Leica SL3-S - Video Specification, January 2025 launch edition (PDF, 4 pp.)",
+    "publisher": "Leica",
+    "url": "https://leica-camera.com/sites/default/files/pm-14701-ALL_SL3-S_VideoSpecs.pdf",
     "accessed": "2026-09-10"
    },
    {
@@ -584,10 +685,8 @@
     "licenses": null,
     "highSpeedLicenseAboveFps": null,
     "rates": [
-     100,
-     119.88,
-     150,
-     179.82
+     25,
+     29.97
     ],
     "mbpsByFps": null
    },
