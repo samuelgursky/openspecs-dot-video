@@ -54,7 +54,7 @@ jobs:
           node-version: 22
       - name: Install WebP decoder and signature verifier
         run: sudo apt-get update -qq && sudo apt-get install -y webp python3-cryptography
-      - name: Verify Browse, glossary and signed CineMath sync
+      - name: Verify Browse, recording settings, glossary and signed CineMath sync
         run: /usr/bin/python3 scripts/check_live_release.py --report live-release.json
       - name: Verify every published product photo
         if: ${{ !cancelled() }}

@@ -5,10 +5,20 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from check_live_release import UnexpectedStatus, published_resource
+from check_live_release import UnexpectedStatus, published_resource, recording_page_matches
 
 
 class PublicationTests(unittest.TestCase):
+    def test_recording_table_must_show_all_settings_for_this_camera(self):
+        body = b"""<h1>Test Camera recording modes</h1><span role="status">Search ready</span>
+            <span role="status"><span>1,200</span> of <!-- -->1,200 settings across 85 recording modes</span>"""
+        camera = {"name": "Test Camera"}
+        counts = {"settings": 1200, "modes": 85}
+        self.assertTrue(recording_page_matches(body, camera, counts))
+        self.assertFalse(recording_page_matches(body.replace(b"1,200</span>", b"36</span>"), camera, counts))
+        self.assertFalse(recording_page_matches(body, {"name": "Other Camera"}, counts))
+        self.assertFalse(recording_page_matches(body, camera, {"settings": 1200, "modes": 84}))
+
     @patch("check_live_release.time.sleep")
     @patch("check_live_release.fetch")
     def test_new_camera_retries_a_cached_404_and_previous_release(self, fetch, sleep):

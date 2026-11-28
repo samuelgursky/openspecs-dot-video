@@ -9,7 +9,9 @@ from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
+import tempfile
 import time
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -67,23 +69,63 @@ class Page(HTMLParser):
         self.anchors = set()
         self.heading = ""
         self.in_heading = False
+        self.status_text = []
+        self.status_tag = None
+        self.status_depth = 0
         self.feed(body.decode())
 
     def handle_starttag(self, tag, attrs):
         attr = dict(attrs)
         self.in_heading |= tag == "h1"
+        if self.status_tag == tag:
+            self.status_depth += 1
+        elif self.status_tag is None and attr.get("role") == "status":
+            self.status_tag, self.status_depth = tag, 1
+            self.status_text.append("")
         if tag == "a" and "href" in attr:
             self.links.add(attr["href"])
         if "id" in attr:
             self.anchors.add(attr["id"])
 
     def handle_endtag(self, tag):
+        if tag == self.status_tag:
+            self.status_depth -= 1
+            if self.status_depth == 0:
+                self.status_tag = None
         if tag == "h1":
             self.in_heading = False
 
     def handle_data(self, data):
+        if self.status_tag is not None:
+            self.status_text[-1] += data
         if self.in_heading:
             self.heading += data
+
+
+def recording_page_matches(body, camera, counts):
+    page = Page(body)
+    if page.heading.casefold() != (camera["name"] + " recording modes").casefold():
+        return False
+    for status in page.status_text:
+        match = re.fullmatch(r"([\d,]+) of ([\d,]+) settings across ([\d,]+) recording modes?", status.strip())
+        if match and tuple(int(n.replace(",", "")) for n in match.groups()) == (
+                counts["settings"], counts["settings"], counts["modes"]):
+            return True
+    return False
+
+
+def recording_counts(root, dataset):
+    with tempfile.TemporaryDirectory() as temp:
+        report = Path(temp) / "recording-field-audit.json"
+        subprocess.run(["node", str(root / "scripts/check-recording-settings.mjs"),
+                        "--catalog", str(root / "cameras.json"), "--report", str(report)],
+                       check=True, stdout=subprocess.DEVNULL)
+        audit = json.loads(report.read_bytes())
+    counts = audit["perCamera"]
+    require(audit["release"] == dataset["release"] and set(counts) == {c["id"] for c in dataset["cameras"]}
+            and all(counts[c["id"]]["modes"] == len(c["modes"]) for c in dataset["cameras"]),
+            "recording audit covers a different camera release")
+    return counts
 
 
 def converge(root, dataset, expected, seconds):
@@ -143,7 +185,7 @@ def published_resource(url, matches, deadline):
         time.sleep(min(10, remaining))
 
 
-def check_camera(camera, release, registry, root, deadline):
+def check_camera(camera, release, registry, root, deadline, counts):
     ident = camera["id"]
     data = published_resource(f"{SITE}/api/camera/{ident}",
                               lambda _, h: h.get("X-OpenSpecs-Release") == release and h.get("X-OpenSpecs-Stale") == "false",
@@ -151,6 +193,11 @@ def check_camera(camera, release, registry, root, deadline):
     api = json.loads(data)
     require(api["id"] == ident and api["modes"] == camera["modes"], f"{ident}: detail API differs from release")
     published_resource(f"{SITE}/cameras/{ident}", lambda body, _: Page(body).heading == camera["name"], deadline)
+    modes_url = f"{SITE}/cameras/{ident}/modes"
+    if camera["modes"]:
+        published_resource(modes_url, lambda body, _: recording_page_matches(body, camera, counts), deadline)
+    else:
+        fetch(modes_url, 404)
     expected_file = (root / "cameras" / f"{ident}.json").read_bytes()
     published_resource(f"{SITE}/data/cameras/{ident}.json",
                        lambda data, headers: data == expected_file and headers.get_content_type() == "application/json",
@@ -220,8 +267,8 @@ def verify(root, wait_seconds):
     vocabulary = json.loads((root / "parameter-values.json").read_bytes())
     registry = index_vocabulary(vocabulary)
     definitions = {term["id"] for term in glossary["terms"] + vocabulary["terms"]}
-    anchors = Page(fetch(f"{SITE}/glossary")[0]).anchors
-    require(definitions <= anchors, f"missing live glossary definitions: {sorted(definitions - anchors)}")
+    published_resource(f"{SITE}/glossary", lambda body, _: definitions <= Page(body).anchors, deadline)
+    settings = recording_counts(root, dataset)
     browse, _, landed = fetch("https://openspecs.video/browse")
     require(landed == f"{SITE}/cameras", f"Browse landed at {landed}")
     wanted_links = {f"/cameras/{camera['id']}" for camera in dataset["cameras"]}
@@ -230,11 +277,12 @@ def verify(root, wait_seconds):
     routes = json.loads((root / "scripts/legacy-browse.json").read_bytes())
     with ThreadPoolExecutor(max_workers=6) as pool:
         signed = check_signed(dataset, digest, pool)
-        counts = list(pool.map(lambda c: check_camera(c, release, registry, root, deadline), dataset["cameras"]))
+        counts = list(pool.map(lambda c: check_camera(c, release, registry, root, deadline, settings[c["id"]]), dataset["cameras"]))
         list(pool.map(legacy_route, routes.items()))
     fetch(f"{SITE}/api/camera/openspecs-qc-unknown-model", 404)
     return {"release": release, "catalogSHA256": digest, **signed, "cameras": len(counts),
             "modes": sum(len(c["modes"]) for c in dataset["cameras"]), "historicBrowseLinks": len(routes),
+            "recordingSettings": sum(camera["settings"] for camera in settings.values()),
             "glossaryTerms": len(definitions), "manufacturerTags": sum(n for n, _ in counts),
             "modeFeatureTags": sum(n for _, n in counts), "checkedAt": datetime.now(timezone.utc).isoformat()}
 
