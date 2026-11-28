@@ -67,6 +67,28 @@ test('rejects a dark or colored backdrop, fake alpha, internal clear holes and b
   assert.throws(() => checkPhoto(id, photo(cutout, 'white'), cutout), /opaque image/);
 });
 
+test('rejects a neutral studio floor and a uniform off-white matte on a white card', () => {
+  for (const backdrop of [(_x, y) => 255 - Math.floor(y / 3), () => 250]) {
+    const bytes = fixture((x, y) => {
+      const grey = backdrop(x, y);
+      return inside(x, y) ? subject : [grey, grey, grey, 255];
+    });
+    assert.throws(() => checkPhoto(id, photo(bytes, 'white'), bytes), /seam on white/);
+  }
+});
+
+test('allows a bounded contact shadow, a silver subject at the edge and neutral transparent pixels', () => {
+  for (const region of [(x, y) => x > 16 && x < 48 && y > 54, (x) => x > 12 && x < 51]) {
+    const bytes = fixture((x, y) => {
+      if (inside(x, y)) return subject;
+      return region(x, y) ? [235, 235, 235, 255] : white;
+    });
+    checkPhoto(id, photo(bytes, 'white'), bytes);
+  }
+  const bytes = fixture((x, y) => (inside(x, y) ? subject : [230, 230, 230, 4]));
+  checkPhoto(id, photo(bytes, 'transparent'), bytes);
+});
+
 test('detects incomplete or substituted bytes and binds tight crops to reviewed bytes', () => {
   const truncated = cutout.subarray(0, -8);
   assert.throws(() => checkPhoto(id, photo(cutout, 'transparent'), truncated), /SHA-256/);

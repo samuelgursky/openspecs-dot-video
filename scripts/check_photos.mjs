@@ -229,6 +229,41 @@ function pixelEvidence({ width, height, depth, pixels }) {
   };
 }
 
+// A white card reveals an off-white rectangle even when a photo has a neutral studio backdrop.
+// Assess complete edges and their ends so a silver camera body or a small contact shadow can
+// reach the edge without counting as a continuous studio wall or floor.
+export function checkPhotoSurface({ width, height, pixels, depth }) {
+  function hasStudioEdge(length, start, stride) {
+    const endLength = Math.ceil(length / 8);
+    let grey = 0;
+    let first = 0;
+    let last = 0;
+    for (let i = 0; i < length; i++) {
+      const offset = depth * (start + i * stride);
+      const alpha = depth === 4 ? pixels[offset + 3] / 255 : 1;
+      const r = pixels[offset],
+        g = pixels[offset + 1],
+        b = pixels[offset + 2];
+      const low = Math.round(255 + (Math.min(r, g, b) - 255) * alpha);
+      const high = Math.round(255 + (Math.max(r, g, b) - 255) * alpha);
+      if (low < 180 || low > 251 || high - low > 12) continue;
+      grey++;
+      if (i < endLength) first++;
+      if (i >= length - endLength) last++;
+    }
+    return grey / length >= 0.5 && Math.max(first, last) / endLength >= 0.7;
+  }
+
+  if (
+    hasStudioEdge(width, 0, 1) ||
+    hasStudioEdge(width, width * (height - 1), 1) ||
+    hasStudioEdge(height, 0, width) ||
+    hasStudioEdge(height, width - 1, width)
+  ) {
+    throw new Error('A grey studio backdrop meets the image edge and leaves a seam on white');
+  }
+}
+
 export function checkPhoto(id, photo, bytes, decodeImage = decode) {
   const hash = createHash('sha256').update(bytes).digest('hex');
   requireCheck(hash === photo.sha256, 'Image bytes differ from the reviewed SHA-256');
@@ -264,6 +299,7 @@ export function checkPhoto(id, photo, bytes, decodeImage = decode) {
       `Backdrop needs visual review (exterior ${(e.exterior * 100).toFixed(1)}%, perimeter ${(e.edge * 100).toFixed(1)}%, ${e.corners}/4 corners)`,
     );
   }
+  checkPhotoSurface(decoded);
 }
 
 async function download(url, limit, expectedType) {

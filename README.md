@@ -1,7 +1,6 @@
 # OpenSpecs.Video camera dataset
 
-Specs for 149 cinema and mirrorless cameras from 13 manufacturers: sensor size and photosites, every recording mode with its resolution, codec,
-bit depth, top frame rate and data rate, plus timecode, Netflix approval and the manufacturer documents each camera was checked against.
+The catalog covers cinema and mirrorless camera sensors, recording modes, timecode, Netflix approval and manufacturer references. The release header gives the current camera total in the `count` field. [Live catalog](https://raw.githubusercontent.com/samuelgursky/openspecs-dot-video/main/cameras.json).
 
 Browse it at **[openspecs.video](https://www.openspecs.video)**.
 
@@ -49,7 +48,7 @@ The [November 27 field review](evidence/field-review-2026-11-27.md) records the 
 
 ### Automatic release checks
 
-Every push and pull request checks the dataset against the individual files, the manufacturer evidence, the glossary, and the current studio photo inventory. Changed technical values need a model-specific manufacturer document and a scoped review of the new value. A new recording-mode field needs a glossary definition. New untagged manufacturer wording appears in the check summary for review. The source-evidence artifact identifies the affected cameras and fields. Photo checks decode each WebP, verify the credited image digest, and test for an exterior white or transparent background. Prepare credited photos on the website before a catalog adds a model.
+Every push and pull request checks the dataset against the individual files, the manufacturer evidence, the glossary, and the current studio photo inventory. Changed technical values need a model-specific manufacturer document and a scoped review of the new value. A new recording-mode field needs a glossary definition. New untagged manufacturer wording appears in the check summary for review. The source-evidence artifact identifies the affected cameras and fields. Photo checks decode each WebP, verify the credited image digest, and test for an exterior white or transparent background. A gray studio floor that reaches the image edge gets flagged for leaving a visible seam on a white card. Prepare credited photos on the website before a catalog adds a model.
 
 After a change reaches `main`, the production workflow follows the old Browse links, checks camera IDs and both model choosers, and compares each published camera and its tags to this revision. It also verifies the Ed25519 signature on CineMath’s matching update and checks the size, hash and ID of every signed camera. A two-hour catch-up checks for a new website deployment or a reissued signed version between catalog pushes. Results and downloadable receipts appear in [camera catalog checks](https://github.com/samuelgursky/openspecs-dot-video/actions/workflows/catalog.yml).
 
