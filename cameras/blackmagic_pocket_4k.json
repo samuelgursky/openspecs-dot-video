@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-fcb41a1e",
- "exportedAt": "2026-11-27",
- "sourceCommit": "fcb41a1e",
+ "release": "2026-11-28-ed29c1b2",
+ "exportedAt": "2026-11-28",
+ "sourceCommit": "ed29c1b2",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -206,6 +206,24 @@
     "title": "Blackmagic RAW technology overview",
     "publisher": "Blackmagic Design",
     "url": "https://www.blackmagicdesign.com/products/blackmagicraw",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "Blackmagic Pocket Cinema Camera Installation and Operation Manual (March 2025)",
+    "publisher": "Blackmagic Design",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicPocketCinemaCamera6KManual.pdf",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "Blackmagic Camera 9.8 Public Beta release notes",
+    "publisher": "Blackmagic Design",
+    "url": "https://www.blackmagicdesign.com/support/content/readme/43818822a4144eed994ae9085736e70d",
+    "accessed": "2026-11-27"
+   },
+   {
+    "title": "DaVinci Resolve 21.1 Reference Manual",
+    "publisher": "Blackmagic Design",
+    "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf",
     "accessed": "2026-11-27"
    },
    {

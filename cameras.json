@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-fcb41a1e",
- "exportedAt": "2026-11-27",
- "sourceCommit": "fcb41a1e",
+ "release": "2026-11-28-ed29c1b2",
+ "exportedAt": "2026-11-28",
+ "sourceCommit": "ed29c1b2",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -27645,6 +27645,24 @@
      "accessed": "2026-11-27"
     },
     {
+     "title": "Blackmagic Pocket Cinema Camera Installation and Operation Manual (March 2025)",
+     "publisher": "Blackmagic Design",
+     "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicPocketCinemaCamera6KManual.pdf",
+     "accessed": "2026-11-27"
+    },
+    {
+     "title": "Blackmagic Camera 9.8 Public Beta release notes",
+     "publisher": "Blackmagic Design",
+     "url": "https://www.blackmagicdesign.com/support/content/readme/43818822a4144eed994ae9085736e70d",
+     "accessed": "2026-11-27"
+    },
+    {
+     "title": "DaVinci Resolve 21.1 Reference Manual",
+     "publisher": "Blackmagic Design",
+     "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf",
+     "accessed": "2026-11-27"
+    },
+    {
      "title": "Cameras & Image Capture: Requirements and Best Practices",
      "publisher": "Netflix",
      "url": "https://studiopartner.netflix.net/studio/branded-cameras-and-image-capture",
@@ -35695,16 +35713,16 @@
      "accessed": "2026-09-11"
     },
     {
+     "title": "Blackmagic Pocket Cinema Camera Installation and Operation Manual (March 2025)",
+     "publisher": "Blackmagic Design",
+     "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicPocketCinemaCamera6KManual.pdf",
+     "accessed": "2026-11-27"
+    },
+    {
      "title": "Blackmagic Design Announces New Blackmagic Pocket Cinema Camera 6K Pro",
      "publisher": "Blackmagic Design",
      "url": "https://www.blackmagicdesign.com/media/release/20210217-02",
      "accessed": "2026-09-11"
-    },
-    {
-     "title": "Blackmagic Pocket Cinema Camera Installation and Operation Manual",
-     "publisher": "Blackmagic Design",
-     "url": "https://documents.blackmagicdesign.com/UserManuals/BlackmagicPocketCinemaCamera6KManual.pdf",
-     "accessed": "2026-05-01"
     },
     {
      "title": "Blackmagic Design Support Center - Professional Cameras (all 127 Blackmagic Camera readmes read)",
@@ -68062,6 +68080,12 @@
      "publisher": "Canon",
      "url": "https://canon.jp/biz/product/camera/pro-imaging/cinema-eos/lineup/old-products",
      "accessed": "2026-09-21"
+    },
+    {
+     "title": "Canon Japan EOS C700 series lens-mount and sensor replacement notice, revised July 20, 2018",
+     "publisher": "Canon",
+     "url": "https://canon.jp/support/support-info/170214c700-lensmount",
+     "accessed": "2026-11-27"
     },
     {
      "title": "Canon Digital Cinema Camera EOS C700 GS PL Firmware Version 1.0.6.1.00 [macOS]",

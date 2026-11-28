@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-27-fcb41a1e",
- "exportedAt": "2026-11-27",
- "sourceCommit": "fcb41a1e",
+ "release": "2026-11-28-ed29c1b2",
+ "exportedAt": "2026-11-28",
+ "sourceCommit": "ed29c1b2",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -374,6 +374,12 @@
     "publisher": "Canon",
     "url": "https://canon.jp/biz/product/camera/pro-imaging/cinema-eos/lineup/old-products",
     "accessed": "2026-09-21"
+   },
+   {
+    "title": "Canon Japan EOS C700 series lens-mount and sensor replacement notice, revised July 20, 2018",
+    "publisher": "Canon",
+    "url": "https://canon.jp/support/support-info/170214c700-lensmount",
+    "accessed": "2026-11-27"
    },
    {
     "title": "Canon Digital Cinema Camera EOS C700 GS PL Firmware Version 1.0.6.1.00 [macOS]",

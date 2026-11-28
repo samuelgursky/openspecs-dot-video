@@ -45,7 +45,7 @@ Please don't send pull requests that edit the JSON: the files are generated, and
 
 The data is regenerated from the source records whenever a verified fix lands. The `release` header identifies a camera data release. Changes to the QC tooling can keep the same release identifier.
 
-The [November 27 field review](evidence/field-review-2026-11-27.md) records the results for 548 previously flagged citations and identifies outstanding questions.
+The [November 27 field review](evidence/field-review-2026-11-27.md) records the results for 548 previously flagged citations and identifies outstanding questions. A [follow-up on the last 58 fields](evidence/field-review-followup-2026-11-27.md) lists the results by camera and explains the claims that remain open.
 
 ### Automatic release checks
 

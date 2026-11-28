@@ -28,7 +28,7 @@ DOMAINS = {
     "Kinefinity": "kinefinity.com",
     "Leica": "leica-camera.com",
     "Nikon": "nikon.com nikonusa.com nikonimglib.com nikon-asia.com",
-    "Panasonic": "panasonic.com panasonic.net panasonic.co.jp panasonic.jp panasonic.ca",
+    "Panasonic": "panasonic.com panasonic.net panasonic.co.jp panasonic.jp panasonic.ca panasonic.com.au",
     "RED": "red.com reddigitalcinema.com",
     "Sigma": "sigma-global.com sigmaphoto.com",
     "Sony": "sony sony.com sony.net sony.jp sony.co.jp sony.co.uk sony-asia.com sony.eu sony.ca sony.com.au sony.fr sony-cinematography.com sony.mediaroom.com",
