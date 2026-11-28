@@ -44,6 +44,8 @@ def mode_feature_tags(mode):
     conditions = {
         "recording.off-speed": mode.get("offSpeed") or mode.get("slowQuick") or mode.get("sqMaxFps") is not None,
         "recording.media-rate": mode.get("fpsByMedia"),
+        "recording.required-media": mode.get("mediaByFpsMbps"),
+        "recording.bitrate": mode.get("bitrateConditions"),
         "arri.sensor-overdrive": mode.get("overdriveFpsByMedia"),
         "recording.license": mode.get("licensed"),
         "recording.rate-license": mode.get("highSpeedLicenseAboveFps") is not None,

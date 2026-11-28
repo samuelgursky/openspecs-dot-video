@@ -1,0 +1,274 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2.8K 16:9 ARRIRAW T-Link",
+      "/codec": "ARRIRAW",
+      "/width": 2880,
+      "/height": 1620
+    },
+    "source": "https://www.arri.com/resource/blob/76240/0a0185ebcbe1c872f87a7f7200f44e12/alexa-classic-sup-11-1-1-user-manual-data.pdf#page=150",
+    "locator": "pages 150 and 158, SUP 11.1.1 User Manual, ARRIRAW format table, ARRIRAW, 2880 × 1620, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1340 Mbps at 24 fps for ARRIRAW at 2880 × 1620. This is the recorded raw payload. Page 158 describes how T-Link carries this 12-bit raster to the external recorder.",
+    "fields": {
+      "/mbpsByFps/24": 1340
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2.8K 16:9 ARRIRAW XR",
+      "/codec": "ARRIRAW",
+      "/width": 2880,
+      "/height": 1620
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, ARRIRAW, 2880 × 1620, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1340 Mbps at 24 fps for ARRIRAW at 2880 × 1620. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 1340
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 ProRes 422",
+      "/codec": "Apple ProRes 422",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, Apple ProRes 422, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 126 Mbps at 24 fps for Apple ProRes 422 at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 126
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 ProRes 422 HQ",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, Apple ProRes 422 HQ, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 188 Mbps at 24 fps for Apple ProRes 422 HQ at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 188
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 ProRes 4444",
+      "/codec": "Apple ProRes 4444",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, Apple ProRes 4444, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 283 Mbps at 24 fps for Apple ProRes 4444 at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 283
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 ProRes 4444 XQ",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, Apple ProRes 4444 XQ, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 424 Mbps at 24 fps for Apple ProRes 4444 XQ at 1920 × 1080. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 424
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K 16:9 ProRes 422",
+      "/codec": "Apple ProRes 422",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, Apple ProRes 422, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 143 Mbps at 24 fps for Apple ProRes 422 at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 143
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K 16:9 ProRes 422 HQ",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, Apple ProRes 422 HQ, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 214 Mbps at 24 fps for Apple ProRes 422 HQ at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 214
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K 16:9 ProRes 4444",
+      "/codec": "Apple ProRes 4444",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, Apple ProRes 4444, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 322 Mbps at 24 fps for Apple ProRes 4444 at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 322
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K 16:9 ProRes 4444 XQ",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, Apple ProRes 4444 XQ, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 482 Mbps at 24 fps for Apple ProRes 4444 XQ at 2048 × 1152. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 482
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.2K 16:9 ProRes 422",
+      "/codec": "Apple ProRes 422",
+      "/width": 3164,
+      "/height": 1778
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, Apple ProRes 422, 3164 × 1778, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 341 Mbps at 24 fps for Apple ProRes 422 at 3164 × 1778. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 341
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.2K 16:9 ProRes 422 HQ",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3164,
+      "/height": 1778
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, Apple ProRes 422 HQ, 3164 × 1778, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 511 Mbps at 24 fps for Apple ProRes 422 HQ at 3164 × 1778. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 511
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.2K 16:9 ProRes 4444",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3164,
+      "/height": 1778
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, Apple ProRes 4444, 3164 × 1778, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 767 Mbps at 24 fps for Apple ProRes 4444 at 3164 × 1778. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 767
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.2K 16:9 ProRes 4444 XQ",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3164,
+      "/height": 1778
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=29",
+    "locator": "PDF page 29, ALEXA XR/XT SUP 11, Apple ProRes 4444 XQ, 3164 × 1778, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1150 Mbps at 24 fps for Apple ProRes 4444 XQ at 3164 × 1778. The XR recording module is required for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/24": 1150
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 DNxHD 115/120/145",
+      "/codec": "Avid DNxHD 115/120/145",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, DNxHD 145, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 120 Mbps at 24 fps for DNxHD 145 at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 120
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 DNxHD 175x/185x/220x",
+      "/codec": "Avid DNxHD 175x/185x/220x",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, DNxHD 220x, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 190 Mbps at 24 fps for DNxHD 220x at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 190
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "HD 16:9 DNxHD 444",
+      "/codec": "Avid DNxHD 444",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/76384/d6b1db4f3ad3742385ef40954b2dc6c7/alexa-classic-sup-11-0-release-notes-data.pdf#page=28",
+    "locator": "PDF page 28, ALEXA Classic SUP 11, DNxHD 444, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 405 Mbps at 24 fps for DNxHD 444 at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 405
+    }
+  }
+]

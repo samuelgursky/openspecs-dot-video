@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -436,7 +436,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Full Frame 4K DCI XF-AVC Long GOP 10-bit",
@@ -678,7 +704,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Full Frame 4K DCI XF-AVC S Long GOP 10-bit",
@@ -1169,7 +1221,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Full Frame 4K UHD XF-AVC Long GOP 10-bit",
@@ -1371,7 +1449,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Full Frame 4K UHD XF-AVC S Long GOP 10-bit",
@@ -1830,7 +1934,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Super 35mm (Crop) 4K DCI XF-AVC Long GOP 10-bit",
@@ -2032,7 +2162,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Super 35mm (Crop) 4K DCI XF-AVC S Long GOP 10-bit",
@@ -2491,7 +2647,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Super 35mm (Crop) 4K UHD XF-AVC Long GOP 10-bit",
@@ -2693,7 +2875,33 @@
       360,
       240
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 300
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 250
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 240
+     },
+     {
+      "condition": "Shooting 1 to 60 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 240
+     }
+    ]
    },
    {
     "mode": "Super 35mm (Crop) 4K UHD XF-AVC S Long GOP 10-bit",

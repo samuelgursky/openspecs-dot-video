@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -271,7 +271,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1790
+    }
    },
    {
     "mode": "2.8K 4:3 ARRIRAW Full XR",
@@ -306,7 +308,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1790
+    }
    },
    {
     "mode": "2.6K 4:3 ARRIRAW Cropped XR",
@@ -341,7 +345,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1600
+    }
    },
    {
     "mode": "2.8K 16:9 ARRIRAW T-Link",
@@ -376,7 +382,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1340
+    }
    },
    {
     "mode": "2.8K 16:9 ARRIRAW XR",
@@ -411,7 +419,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1340
+    }
    },
    {
     "mode": "HD 16:9 ProRes 422",
@@ -446,7 +456,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 126
+    }
    },
    {
     "mode": "HD 16:9 ProRes 422 HQ",
@@ -481,7 +493,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 188
+    }
    },
    {
     "mode": "HD 16:9 ProRes 4444",
@@ -516,7 +530,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 283
+    }
    },
    {
     "mode": "HD 16:9 ProRes 4444 XQ",
@@ -551,7 +567,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 424
+    }
    },
    {
     "mode": "2K 16:9 ProRes 422",
@@ -586,7 +604,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 143
+    }
    },
    {
     "mode": "2K 16:9 ProRes 422 HQ",
@@ -621,7 +641,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 214
+    }
    },
    {
     "mode": "2K 16:9 ProRes 4444",
@@ -656,7 +678,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 322
+    }
    },
    {
     "mode": "2K 16:9 ProRes 4444 XQ",
@@ -691,7 +715,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 482
+    }
    },
    {
     "mode": "3.2K 16:9 ProRes 422",
@@ -727,7 +753,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 341
+    }
    },
    {
     "mode": "3.2K 16:9 ProRes 422 HQ",
@@ -763,7 +791,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 511
+    }
    },
    {
     "mode": "3.2K 16:9 ProRes 4444",
@@ -799,7 +829,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 767
+    }
    },
    {
     "mode": "3.2K 16:9 ProRes 4444 XQ",
@@ -835,7 +867,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1150
+    }
    },
    {
     "mode": "HD 16:9 DNxHD 115/120/145",
@@ -870,7 +904,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 120
+    }
    },
    {
     "mode": "HD 16:9 DNxHD 175x/185x/220x",
@@ -905,7 +941,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 190
+    }
    },
    {
     "mode": "HD 16:9 DNxHD 444",
@@ -940,7 +978,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 405
+    }
    },
    {
     "mode": "2K 4:3 ProRes 422",
@@ -975,7 +1015,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 190
+    }
    },
    {
     "mode": "2K 4:3 ProRes 422 HQ",
@@ -1010,7 +1052,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 286
+    }
    },
    {
     "mode": "2K 4:3 ProRes 4444",
@@ -1045,7 +1089,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 429
+    }
    },
    {
     "mode": "2K 4:3 ProRes 4444 XQ",
@@ -1080,7 +1126,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 643
+    }
    }
   ],
   "url": "https://www.openspecs.video/cameras/arri_alexa_studio",

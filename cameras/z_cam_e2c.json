@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -431,7 +431,24 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "3840 x 2160 UHD",
@@ -463,7 +480,24 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "2880 x 2880 (1:1)",
@@ -523,7 +557,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "2880 x 2880 (1:1)",
@@ -554,7 +605,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "1920 x 1080 FHD",
@@ -622,7 +690,39 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 30
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 20
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 10
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 60
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 30
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 15
+     }
+    ]
    },
    {
     "mode": "1920 x 1080 FHD",
@@ -657,7 +757,39 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 30
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 20
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 10
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 60
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 30
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 15
+     }
+    ]
    },
    {
     "mode": "4096 x 2160 C4K DCI",
@@ -809,7 +941,39 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 30
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 20
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 10
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 60
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 30
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 15
+     }
+    ]
    },
    {
     "mode": "2336 x 1344",
@@ -842,7 +1006,39 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 30
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 20
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 10
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 60
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 30
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 15
+     }
+    ]
    }
   ],
   "url": "https://www.openspecs.video/cameras/z_cam_e2c",

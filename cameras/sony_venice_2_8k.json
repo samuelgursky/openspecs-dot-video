@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -240,7 +240,45 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 5345
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 5345
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 3658
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 3658
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 2155
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 2155
+     }
+    ]
    },
    {
     "mode": "8.6K 17:9 Full Frame",
@@ -274,7 +312,45 @@
      29.97,
      47.95
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 4233
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 4233
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 2897
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 2897
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1706
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1706
+     }
+    ]
    },
    {
     "mode": "8.2K 17:9 Full Frame",
@@ -309,7 +385,59 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 3861
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 3861
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 2642
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 2642
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1556
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1556
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 6606
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3891
+     }
+    ]
    },
    {
     "mode": "8.2K 2.39:1 Full Frame",
@@ -345,7 +473,59 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 3079
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 3079
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 2107
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 2107
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1241
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1241
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 5268
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3102
+     }
+    ]
    },
    {
     "mode": "8.1K 16:9 Full Frame",
@@ -378,7 +558,45 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 4233
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 4233
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 2897
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 2897
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1706
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1706
+     }
+    ]
    },
    {
     "mode": "7.6K 16:9 Full Frame",
@@ -412,7 +630,59 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 3861
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 3861
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 2642
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 2642
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1556
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1556
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 6606
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3891
+     }
+    ]
    },
    {
     "mode": "5.8K 6:5 Anamorphic",
@@ -445,7 +715,45 @@
      29.97,
      47.95
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 3040
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 3040
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 2080
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 2080
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1225
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1225
+     }
+    ]
    },
    {
     "mode": "5.8K 4:3 Anamorphic",
@@ -481,7 +789,66 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 2676
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 2676
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 1832
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 1832
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 1079
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 1079
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 6691
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4579
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2697
+     }
+    ]
    },
    {
     "mode": "5.8K 17:9 Super 35",
@@ -516,7 +883,66 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 1919
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 1919
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 1313
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 1313
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 773
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 773
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4796
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3282
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1934
+     }
+    ]
    },
    {
     "mode": "5.5K 2.39:1 Super 35",
@@ -552,7 +978,66 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 1446
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 1446
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 990
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 990
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 583
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 583
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3616
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2474
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1458
+     }
+    ]
    },
    {
     "mode": "5.4K 16:9 Super 35",
@@ -586,7 +1071,66 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 1919
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 24,
+      "mbps": 1919
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 1313
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 24,
+      "mbps": 1313
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 773
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 24,
+      "mbps": 773
+     },
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4796
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3282
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1934
+     }
+    ]
    }
   ],
   "url": "https://www.openspecs.video/cameras/sony_venice_2_8k",

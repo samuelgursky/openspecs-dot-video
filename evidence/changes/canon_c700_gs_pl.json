@@ -1,0 +1,65 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm - CFast XF-AVC Intra-frame, YCbCr 4:2:2 10 bit, 4096x2160 / 3840x2160",
+      "/codec": "XF-AVC",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 410,
+      "/mbpsByFps/24": 410,
+      "/mbpsByFps/25": 410,
+      "/mbpsByFps/29.97": 410,
+      "/mbpsByFps/50": 810,
+      "/mbpsByFps/59.94": 810
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm - CFast XF-AVC Intra-frame, RGB 4:4:4 12 bit",
+      "/codec": "XF-AVC",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 225,
+      "/mbpsByFps/24": 225,
+      "/mbpsByFps/25": 225,
+      "/mbpsByFps/29.97": 225,
+      "/mbpsByFps/50": 440,
+      "/mbpsByFps/59.94": 440
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm - CFast XF-AVC Intra-frame, RGB 4:4:4 10 bit",
+      "/codec": "XF-AVC",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 210,
+      "/mbpsByFps/24": 210,
+      "/mbpsByFps/25": 210,
+      "/mbpsByFps/29.97": 210,
+      "/mbpsByFps/50": 410,
+      "/mbpsByFps/59.94": 410
+    }
+  }
+]

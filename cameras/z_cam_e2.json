@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -799,7 +799,54 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "4096 x 2160 C4K",
@@ -834,7 +881,54 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "4096 x 2160 C4K Low Noise",
@@ -986,7 +1080,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "4096 x 2160 C4K Low Noise",
@@ -1018,7 +1129,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "3840 x 2160 4K",
@@ -1187,7 +1315,54 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "3840 x 2160 4K",
@@ -1222,7 +1397,54 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "3840 x 2160 4K Low Noise",
@@ -1374,7 +1596,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "3840 x 2160 4K Low Noise",
@@ -1406,7 +1645,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "4096 x 1728 C4K 2.4:1",
@@ -1565,7 +1821,54 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "4096 x 1728 C4K 2.4:1",
@@ -1599,7 +1902,54 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "3840 x 1620 4K 2.4:1",
@@ -1759,7 +2109,54 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "3840 x 1620 4K 2.4:1",
@@ -1793,7 +2190,54 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "3696 x 2772 (4:3)",
@@ -1948,7 +2392,39 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "3696 x 2772 (4:3)",
@@ -1981,7 +2457,39 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "3696 x 2772 (4:3) Low Noise",
@@ -2132,7 +2640,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "3696 x 2772 (4:3) Low Noise",
@@ -2163,7 +2688,24 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "3312 x 2760",
@@ -2319,7 +2861,39 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "3312 x 2760",
@@ -2352,7 +2926,39 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "2704 x 1600 Super 16",
@@ -2513,7 +3119,54 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "2704 x 1600 Super 16",
@@ -2547,7 +3200,54 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 60
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 230
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 150
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 100
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 300
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 160
+     }
+    ]
    },
    {
     "mode": "1920 x 1080 FHD",
@@ -2681,7 +3381,54 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 30
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 20
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 10
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 60
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 30
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 15
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 60
+     }
+    ]
    },
    {
     "mode": "1920 x 1080 FHD",
@@ -2716,7 +3463,54 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "high",
+      "frameGroup": "FR <= 30",
+      "mbps": 30
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR <= 30",
+      "mbps": 20
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR <= 30",
+      "mbps": 10
+     },
+     {
+      "condition": "high",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 60
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 30
+     },
+     {
+      "condition": "low",
+      "frameGroup": "30 < FR <= 60",
+      "mbps": 15
+     },
+     {
+      "condition": "high",
+      "frameGroup": "FR > 60",
+      "mbps": 200
+     },
+     {
+      "condition": "middle",
+      "frameGroup": "FR > 60",
+      "mbps": 130
+     },
+     {
+      "condition": "low",
+      "frameGroup": "FR > 60",
+      "mbps": 60
+     }
+    ]
    }
   ],
   "url": "https://www.openspecs.video/cameras/z_cam_e2",

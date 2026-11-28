@@ -1,0 +1,312 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K DCI XF-AVC Intra YCC422 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3; p. 69, EOS C700 FF slow & fast motion table, notes 1, 3 and 4",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting above 30 fps",
+      "/bitrateConditions/0/frameRate": 23.976,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 360,
+      "/bitrateConditions/1/condition": "Shooting above 30 fps",
+      "/bitrateConditions/1/frameRate": 24,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 360,
+      "/mbpsByFps/23.976": 410,
+      "/mbpsByFps/24": 410,
+      "/mbpsByFps/25": 410,
+      "/mbpsByFps/29.97": 410,
+      "/mbpsByFps/50": 810,
+      "/mbpsByFps/59.94": 810
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "UHD XF-AVC Intra YCC422 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3; p. 69, EOS C700 FF slow & fast motion table, notes 1, 3 and 4",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting above 30 fps",
+      "/bitrateConditions/0/frameRate": 23.976,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 360,
+      "/bitrateConditions/1/condition": "Shooting above 30 fps",
+      "/bitrateConditions/1/frameRate": 24,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 360,
+      "/mbpsByFps/23.976": 410,
+      "/mbpsByFps/24": 410,
+      "/mbpsByFps/25": 410,
+      "/mbpsByFps/29.97": 410,
+      "/mbpsByFps/50": 810,
+      "/mbpsByFps/59.94": 810
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K DCI XF-AVC Intra YCC422 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 160,
+      "/mbpsByFps/24": 160,
+      "/mbpsByFps/25": 160,
+      "/mbpsByFps/29.97": 160,
+      "/mbpsByFps/50": 310,
+      "/mbpsByFps/59.94": 310
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "FHD XF-AVC Intra YCC422 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 160,
+      "/mbpsByFps/24": 160,
+      "/mbpsByFps/25": 160,
+      "/mbpsByFps/29.97": 160,
+      "/mbpsByFps/50": 310,
+      "/mbpsByFps/59.94": 310
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K DCI XF-AVC Intra RGB444 12-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 225,
+      "/mbpsByFps/24": 225,
+      "/mbpsByFps/25": 225,
+      "/mbpsByFps/29.97": 225,
+      "/mbpsByFps/50": 440,
+      "/mbpsByFps/59.94": 440
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "FHD XF-AVC Intra RGB444 12-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 225,
+      "/mbpsByFps/24": 225,
+      "/mbpsByFps/25": 225,
+      "/mbpsByFps/29.97": 225,
+      "/mbpsByFps/50": 440,
+      "/mbpsByFps/59.94": 440
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K/FHD XF-AVC Long GOP 50 Mbps to CFast",
+      "/codec": "XF-AVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Sensor mode other than Full Frame",
+      "/bitrateConditions/0/frameRate": 50,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 50,
+      "/bitrateConditions/1/condition": "Sensor mode other than Full Frame",
+      "/bitrateConditions/1/frameRate": 59.94,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 50,
+      "/mbpsByFps/23.976": 50,
+      "/mbpsByFps/24": 50,
+      "/mbpsByFps/25": 50,
+      "/mbpsByFps/29.97": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K DCI XF-AVC Proxy Long GOP to SD",
+      "/codec": "XF-AVC Proxy",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=71",
+    "locator": "EOS C700 Series Instruction Manual, p. 71, Video configuration of sub recording clips, SD card XF-AVC Proxy, main recording frame rate, bitrate and note 4",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Sensor mode other than Full Frame",
+      "/bitrateConditions/0/frameRate": 50,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 35,
+      "/bitrateConditions/1/condition": "Sensor mode other than Full Frame",
+      "/bitrateConditions/1/frameRate": 59.94,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 35,
+      "/mbpsByFps/23.976": 24,
+      "/mbpsByFps/24": 24,
+      "/mbpsByFps/25": 24,
+      "/mbpsByFps/29.97": 24
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "FHD XF-AVC Proxy Long GOP to SD",
+      "/codec": "XF-AVC Proxy",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=71",
+    "locator": "EOS C700 Series Instruction Manual, p. 71, Video configuration of sub recording clips, SD card XF-AVC Proxy, main recording frame rate, bitrate and note 4",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Sensor mode other than Full Frame",
+      "/bitrateConditions/0/frameRate": 50,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 35,
+      "/bitrateConditions/1/condition": "Sensor mode other than Full Frame",
+      "/bitrateConditions/1/frameRate": 59.94,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 35,
+      "/mbpsByFps/23.976": 24,
+      "/mbpsByFps/24": 24,
+      "/mbpsByFps/25": 24,
+      "/mbpsByFps/29.97": 24
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "2K DCI XF-AVC Intra RGB444 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 210,
+      "/mbpsByFps/24": 210,
+      "/mbpsByFps/25": 210,
+      "/mbpsByFps/29.97": 210,
+      "/mbpsByFps/50": 410,
+      "/mbpsByFps/59.94": 410
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "FHD XF-AVC Intra RGB444 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/mbpsByFps/23.976": 210,
+      "/mbpsByFps/24": 210,
+      "/mbpsByFps/25": 210,
+      "/mbpsByFps/29.97": 210,
+      "/mbpsByFps/50": 410,
+      "/mbpsByFps/59.94": 410
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 16mm (Cropped) 2K DCI XF-AVC Intra YCC422 10-bit to CFast",
+      "/codec": "XF-AVC Intra",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf#page=66",
+    "locator": "EOS C700 Series Instruction Manual, pp. 66–67, Available video configuration settings (XF-AVC), system frequency/frame rate columns, color sampling and bit rate rows and notes 1–3; p. 69, EOS C700 FF slow & fast motion table, notes 1, 3 and 4",
+    "basis": "reported",
+    "statement": "The recording format, sampling and frame-rate column identify the nominal bitrate for this recording configuration.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 125 fps or higher",
+      "/bitrateConditions/0/frameRate": 59.94,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 170,
+      "/bitrateConditions/1/condition": "Shooting 125 fps or higher",
+      "/bitrateConditions/1/frameRate": 50,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 170,
+      "/bitrateConditions/2/condition": "Shooting 125 fps or higher",
+      "/bitrateConditions/2/frameRate": 29.97,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 90,
+      "/bitrateConditions/3/condition": "Shooting 125 fps or higher",
+      "/bitrateConditions/3/frameRate": 25,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 90,
+      "/bitrateConditions/4/condition": "Shooting 125 fps or higher",
+      "/bitrateConditions/4/frameRate": 24,
+      "/bitrateConditions/4/frameRole": "playback",
+      "/bitrateConditions/4/mbps": 90,
+      "/bitrateConditions/5/condition": "Shooting 125 fps or higher",
+      "/bitrateConditions/5/frameRate": 23.976,
+      "/bitrateConditions/5/frameRole": "playback",
+      "/bitrateConditions/5/mbps": 90,
+      "/mbpsByFps/23.976": 160,
+      "/mbpsByFps/24": 160,
+      "/mbpsByFps/25": 160,
+      "/mbpsByFps/29.97": 160,
+      "/mbpsByFps/50": 310,
+      "/mbpsByFps/59.94": 310
+    }
+  }
+]

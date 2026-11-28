@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -313,7 +313,15 @@
     "mbpsByFps": {
      "24": 2631,
      "23.976": 2631
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 6577
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -353,7 +361,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "VENICE 2 6K 4K 4:3 Surround View internal X-OCN",
@@ -384,7 +400,27 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 1342
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 919
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 541
+     }
+    ]
    },
    {
     "mode": "VENICE 2 6K 4K 17:9 Surround View internal X-OCN",
@@ -415,7 +451,27 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 965
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 661
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 389
+     }
+    ]
    },
    {
     "mode": "VENICE 2 6K 3.8K 16:9 Surround View internal X-OCN",
@@ -446,7 +502,27 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "X-OCN XT",
+      "codec": "X-OCN XT",
+      "frameRate": 23.976,
+      "mbps": 965
+     },
+     {
+      "condition": "X-OCN ST",
+      "codec": "X-OCN ST",
+      "frameRate": 23.976,
+      "mbps": 661
+     },
+     {
+      "condition": "X-OCN LT",
+      "codec": "X-OCN LT",
+      "frameRate": 23.976,
+      "mbps": 389
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · X-OCN ST · 6048 × 4032",
@@ -489,7 +565,15 @@
     "mbpsByFps": {
      "24": 1800,
      "23.976": 1800
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4500
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · X-OCN LT · 6048 × 4032",
@@ -532,7 +616,15 @@
     "mbpsByFps": {
      "24": 1061,
      "23.976": 1061
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2651
+     }
+    ]
    },
    {
     "mode": "6K 2.39:1 · X-OCN XT · 6048 × 2536",
@@ -575,7 +667,15 @@
     "mbpsByFps": {
      "24": 1665,
      "23.976": 1665
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4163
+     }
+    ]
    },
    {
     "mode": "6K 2.39:1 · X-OCN ST · 6048 × 2536",
@@ -618,7 +718,15 @@
     "mbpsByFps": {
      "24": 1140,
      "23.976": 1140
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2850
+     }
+    ]
    },
    {
     "mode": "6K 2.39:1 · X-OCN LT · 6048 × 2536",
@@ -661,7 +769,15 @@
     "mbpsByFps": {
      "24": 671,
      "23.976": 671
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1678
+     }
+    ]
    },
    {
     "mode": "6K 17:9 · X-OCN XT · 6054 × 3192",
@@ -704,7 +820,15 @@
     "mbpsByFps": {
      "24": 2091,
      "23.976": 2091
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 5227
+     }
+    ]
    },
    {
     "mode": "6K 17:9 · X-OCN ST · 6054 × 3192",
@@ -747,7 +871,15 @@
     "mbpsByFps": {
      "24": 1431,
      "23.976": 1431
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3577
+     }
+    ]
    },
    {
     "mode": "6K 17:9 · X-OCN LT · 6054 × 3192",
@@ -790,7 +922,15 @@
     "mbpsByFps": {
      "24": 843,
      "23.976": 843
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2108
+     }
+    ]
    },
    {
     "mode": "6K 1.85:1 · X-OCN XT · 6054 × 3272",
@@ -833,7 +973,15 @@
     "mbpsByFps": {
      "24": 2143,
      "23.976": 2143
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 5357
+     }
+    ]
    },
    {
     "mode": "6K 1.85:1 · X-OCN ST · 6054 × 3272",
@@ -876,7 +1024,15 @@
     "mbpsByFps": {
      "24": 1467,
      "23.976": 1467
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3667
+     }
+    ]
    },
    {
     "mode": "6K 1.85:1 · X-OCN LT · 6054 × 3272",
@@ -919,7 +1075,15 @@
     "mbpsByFps": {
      "24": 864,
      "23.976": 864
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2160
+     }
+    ]
    },
    {
     "mode": "5.7K 16:9 · X-OCN XT · 5674 × 3192",
@@ -961,7 +1125,15 @@
     "mbpsByFps": {
      "24": 2091,
      "23.976": 2091
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 5227
+     }
+    ]
    },
    {
     "mode": "5.7K 16:9 · X-OCN ST · 5674 × 3192",
@@ -1003,7 +1175,15 @@
     "mbpsByFps": {
      "24": 1431,
      "23.976": 1431
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3577
+     }
+    ]
    },
    {
     "mode": "5.7K 16:9 · X-OCN LT · 5674 × 3192",
@@ -1045,7 +1225,15 @@
     "mbpsByFps": {
      "24": 843,
      "23.976": 843
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2108
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · X-OCN XT · 4096 × 3024",
@@ -1088,7 +1276,15 @@
     "mbpsByFps": {
      "24": 1342,
      "23.976": 1342
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3355
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · X-OCN ST · 4096 × 3024",
@@ -1131,7 +1327,15 @@
     "mbpsByFps": {
      "24": 919,
      "23.976": 919
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2296
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · X-OCN LT · 4096 × 3024",
@@ -1174,7 +1378,15 @@
     "mbpsByFps": {
      "24": 541,
      "23.976": 541
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1353
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · X-OCN XT · 4096 × 3432",
@@ -1217,7 +1429,15 @@
     "mbpsByFps": {
      "24": 1525,
      "23.976": 1525
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3813
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · X-OCN ST · 4096 × 3432",
@@ -1260,7 +1480,15 @@
     "mbpsByFps": {
      "24": 1044,
      "23.976": 1044
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2610
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · X-OCN LT · 4096 × 3432",
@@ -1303,7 +1531,15 @@
     "mbpsByFps": {
      "24": 615,
      "23.976": 615
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1537
+     }
+    ]
    },
    {
     "mode": "4K 17:9 · X-OCN XT · 4096 × 2160",
@@ -1344,7 +1580,15 @@
     "mbpsByFps": {
      "24": 965,
      "23.976": 965
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2413
+     }
+    ]
    },
    {
     "mode": "4K 17:9 · X-OCN ST · 4096 × 2160",
@@ -1385,7 +1629,15 @@
     "mbpsByFps": {
      "24": 661,
      "23.976": 661
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1652
+     }
+    ]
    },
    {
     "mode": "4K 17:9 · X-OCN LT · 4096 × 2160",
@@ -1426,7 +1678,15 @@
     "mbpsByFps": {
      "24": 389,
      "23.976": 389
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 973
+     }
+    ]
    },
    {
     "mode": "4K 2.39:1 · X-OCN XT · 4096 × 1716",
@@ -1467,7 +1727,15 @@
     "mbpsByFps": {
      "24": 770,
      "23.976": 770
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1924
+     }
+    ]
    },
    {
     "mode": "4K 2.39:1 · X-OCN ST · 4096 × 1716",
@@ -1508,7 +1776,15 @@
     "mbpsByFps": {
      "24": 527,
      "23.976": 527
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1317
+     }
+    ]
    },
    {
     "mode": "4K 2.39:1 · X-OCN LT · 4096 × 1716",
@@ -1549,7 +1825,15 @@
     "mbpsByFps": {
      "24": 310,
      "23.976": 310
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 776
+     }
+    ]
    },
    {
     "mode": "3.8K 16:9 · X-OCN XT · 3840 × 2160",
@@ -1589,7 +1873,15 @@
     "mbpsByFps": {
      "24": 965,
      "23.976": 965
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2413
+     }
+    ]
    },
    {
     "mode": "3.8K 16:9 · X-OCN ST · 3840 × 2160",
@@ -1629,7 +1921,15 @@
     "mbpsByFps": {
      "24": 661,
      "23.976": 661
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1652
+     }
+    ]
    },
    {
     "mode": "3.8K 16:9 · X-OCN LT · 3840 × 2160",
@@ -1669,7 +1969,15 @@
     "mbpsByFps": {
      "24": 389,
      "23.976": 389
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 973
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · Apple ProRes 4444 · 4096 × 2160",
@@ -1708,7 +2016,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -1747,7 +2063,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · Apple ProRes 4444 XQ · 3840 × 2160",
@@ -1787,7 +2111,15 @@
     "mbpsByFps": {
      "24": 1792,
      "23.976": 1792
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4479
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · Apple ProRes 4444 · 3840 × 2160",
@@ -1826,7 +2158,15 @@
     "mbpsByFps": {
      "24": 1194,
      "23.976": 1194
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2986
+     }
+    ]
    },
    {
     "mode": "6K 3:2 · Apple ProRes 422 HQ · 3840 × 2160",
@@ -1865,7 +2205,15 @@
     "mbpsByFps": {
      "24": 797,
      "23.976": 797
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1991
+     }
+    ]
    },
    {
     "mode": "6K 2.39:1 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -1905,7 +2253,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "6K 2.39:1 · Apple ProRes 4444 · 4096 × 2160",
@@ -1944,7 +2300,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "6K 2.39:1 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -1983,7 +2347,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "6K 17:9 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -2023,7 +2395,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "6K 17:9 · Apple ProRes 4444 · 4096 × 2160",
@@ -2062,7 +2442,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "6K 17:9 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -2101,7 +2489,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "5.7K 16:9 · Apple ProRes 4444 XQ · 3840 × 2160",
@@ -2141,7 +2537,15 @@
     "mbpsByFps": {
      "24": 1792,
      "23.976": 1792
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4479
+     }
+    ]
    },
    {
     "mode": "5.7K 16:9 · Apple ProRes 4444 · 3840 × 2160",
@@ -2180,7 +2584,15 @@
     "mbpsByFps": {
      "24": 1194,
      "23.976": 1194
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2986
+     }
+    ]
    },
    {
     "mode": "5.7K 16:9 · Apple ProRes 422 HQ · 3840 × 2160",
@@ -2219,7 +2631,15 @@
     "mbpsByFps": {
      "24": 797,
      "23.976": 797
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1991
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -2259,7 +2679,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · Apple ProRes 4444 · 4096 × 2160",
@@ -2298,7 +2726,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -2337,7 +2773,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · Apple ProRes 4444 XQ · 3840 × 2160",
@@ -2377,7 +2821,15 @@
     "mbpsByFps": {
      "24": 1792,
      "23.976": 1792
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4479
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · Apple ProRes 4444 · 3840 × 2160",
@@ -2416,7 +2868,15 @@
     "mbpsByFps": {
      "24": 1194,
      "23.976": 1194
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2986
+     }
+    ]
    },
    {
     "mode": "4K 4:3 · Apple ProRes 422 HQ · 3840 × 2160",
@@ -2455,7 +2915,15 @@
     "mbpsByFps": {
      "24": 797,
      "23.976": 797
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1991
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -2495,7 +2963,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · Apple ProRes 4444 · 4096 × 2160",
@@ -2534,7 +3010,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -2573,7 +3057,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · Apple ProRes 4444 XQ · 3840 × 2160",
@@ -2613,7 +3105,15 @@
     "mbpsByFps": {
      "24": 1792,
      "23.976": 1792
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4479
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · Apple ProRes 4444 · 3840 × 2160",
@@ -2652,7 +3152,15 @@
     "mbpsByFps": {
      "24": 1194,
      "23.976": 1194
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2986
+     }
+    ]
    },
    {
     "mode": "4K 6:5 · Apple ProRes 422 HQ · 3840 × 2160",
@@ -2691,7 +3199,15 @@
     "mbpsByFps": {
      "24": 797,
      "23.976": 797
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1991
+     }
+    ]
    },
    {
     "mode": "4K 17:9 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -2729,7 +3245,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "4K 17:9 · Apple ProRes 4444 · 4096 × 2160",
@@ -2766,7 +3290,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "4K 17:9 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -2803,7 +3335,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "4K 2.39:1 · Apple ProRes 4444 XQ · 4096 × 2160",
@@ -2841,7 +3381,15 @@
     "mbpsByFps": {
      "24": 1911,
      "23.976": 1911
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4778
+     }
+    ]
    },
    {
     "mode": "4K 2.39:1 · Apple ProRes 4444 · 4096 × 2160",
@@ -2878,7 +3426,15 @@
     "mbpsByFps": {
      "24": 1274,
      "23.976": 1274
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 3185
+     }
+    ]
    },
    {
     "mode": "4K 2.39:1 · Apple ProRes 422 HQ · 4096 × 2160",
@@ -2915,7 +3471,15 @@
     "mbpsByFps": {
      "24": 849,
      "23.976": 849
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2124
+     }
+    ]
    },
    {
     "mode": "3.8K 16:9 · Apple ProRes 4444 XQ · 3840 × 2160",
@@ -2953,7 +3517,15 @@
     "mbpsByFps": {
      "24": 1792,
      "23.976": 1792
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 4479
+     }
+    ]
    },
    {
     "mode": "3.8K 16:9 · Apple ProRes 4444 · 3840 × 2160",
@@ -2990,7 +3562,15 @@
     "mbpsByFps": {
      "24": 1194,
      "23.976": 1194
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 2986
+     }
+    ]
    },
    {
     "mode": "3.8K 16:9 · Apple ProRes 422 HQ · 3840 × 2160",
@@ -3027,7 +3607,15 @@
     "mbpsByFps": {
      "24": 797,
      "23.976": 797
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Published 60p reference",
+      "frameGroup": "60p",
+      "frameRole": "reference",
+      "mbps": 1991
+     }
+    ]
    },
    {
     "mode": "4K 17:9 Surround View · Apple ProRes 4444 XQ · 4096 × 2160",

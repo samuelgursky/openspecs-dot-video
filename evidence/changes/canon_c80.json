@@ -1,0 +1,250 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Full Frame 4K DCI XF-AVC Intra 10-bit",
+      "/codec": "XF-AVC",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=9",
+    "locator": "EOS C80 Full Specifications, p. 9, Available Shooting Frame Rates (XF-AVC), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Full Frame 4K DCI XF-AVC S Intra 10-bit",
+      "/codec": "XF-AVC S",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=10",
+    "locator": "EOS C80 Full Specifications, p. 10, Available Shooting Frame Rates (XF-AVC S), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Full Frame 4K UHD XF-AVC Intra 10-bit",
+      "/codec": "XF-AVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=9",
+    "locator": "EOS C80 Full Specifications, p. 9, Available Shooting Frame Rates (XF-AVC), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Full Frame 4K UHD XF-AVC S Intra 10-bit",
+      "/codec": "XF-AVC S",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=10",
+    "locator": "EOS C80 Full Specifications, p. 10, Available Shooting Frame Rates (XF-AVC S), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm (Crop) 4K DCI XF-AVC Intra 10-bit",
+      "/codec": "XF-AVC",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=9",
+    "locator": "EOS C80 Full Specifications, p. 9, Available Shooting Frame Rates (XF-AVC), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm (Crop) 4K DCI XF-AVC S Intra 10-bit",
+      "/codec": "XF-AVC S",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=10",
+    "locator": "EOS C80 Full Specifications, p. 10, Available Shooting Frame Rates (XF-AVC S), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm (Crop) 4K UHD XF-AVC Intra 10-bit",
+      "/codec": "XF-AVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=9",
+    "locator": "EOS C80 Full Specifications, p. 9, Available Shooting Frame Rates (XF-AVC), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Super 35mm (Crop) 4K UHD XF-AVC S Intra 10-bit",
+      "/codec": "XF-AVC S",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://s7d1.scene7.com/is/content/canon/EOSC80_full_specificationspdf#page=10",
+    "locator": "EOS C80 Full Specifications, p. 10, Available Shooting Frame Rates (XF-AVC S), 4096 × 2160 / 3840 × 2160, 10-bit 4:2:2 Intra rows, shooting range through 60 fps",
+    "basis": "reported",
+    "statement": "Canon ties 300, 250 and 240 Mbps to the indicated playback rates while shooting up to 60 fps.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/0/frameRate": 29.97,
+      "/bitrateConditions/0/frameRole": "playback",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/1/frameRate": 25,
+      "/bitrateConditions/1/frameRole": "playback",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/2/frameRate": 24,
+      "/bitrateConditions/2/frameRole": "playback",
+      "/bitrateConditions/2/mbps": 240,
+      "/bitrateConditions/3/condition": "Shooting 1 to 60 fps",
+      "/bitrateConditions/3/frameRate": 23.976,
+      "/bitrateConditions/3/frameRole": "playback",
+      "/bitrateConditions/3/mbps": 240
+    }
+  }
+]

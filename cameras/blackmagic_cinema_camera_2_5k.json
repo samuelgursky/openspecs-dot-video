@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -304,7 +304,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 220
+    }
    },
    {
     "mode": "HD ProRes 422",
@@ -337,7 +339,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 147.2
+    }
    },
    {
     "mode": "HD ProRes 422 LT",
@@ -370,7 +374,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 102
+    }
    },
    {
     "mode": "HD ProRes 422 Proxy",
@@ -403,7 +409,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 44.8
+    }
    },
    {
     "mode": "2.5K RAW lossless compressed",
@@ -436,7 +444,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "30": 840
+    }
    }
   ],
   "url": "https://www.openspecs.video/cameras/blackmagic_cinema_camera_2_5k",

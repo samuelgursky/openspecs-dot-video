@@ -1,0 +1,658 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes HD",
+      "/codec": "Apple ProRes 422",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 132 Mbps at 24 fps for Apple ProRes 422 at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 132
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes HD",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 198 Mbps at 24 fps for Apple ProRes 422 HQ at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 198
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes HD",
+      "/codec": "Apple ProRes 4444",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 297 Mbps at 24 fps for Apple ProRes 4444 at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 297
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes HD",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 1920 × 1080, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 446 Mbps at 24 fps for Apple ProRes 4444 XQ at 1920 × 1080.",
+    "fields": {
+      "/mbpsByFps/24": 446
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 2K",
+      "/codec": "Apple ProRes 422",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 151 Mbps at 24 fps for Apple ProRes 422 at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 151
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 2K",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 226 Mbps at 24 fps for Apple ProRes 422 HQ at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 226
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 2K",
+      "/codec": "Apple ProRes 4444",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 340 Mbps at 24 fps for Apple ProRes 4444 at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 340
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 2K",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 2048,
+      "/height": 1152
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 2048 × 1152, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 510 Mbps at 24 fps for Apple ProRes 4444 XQ at 2048 × 1152.",
+    "fields": {
+      "/mbpsByFps/24": 510
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 3.2K",
+      "/codec": "Apple ProRes 422",
+      "/width": 3200,
+      "/height": 1800
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 3200 × 1800, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 369 Mbps at 24 fps for Apple ProRes 422 at 3200 × 1800.",
+    "fields": {
+      "/mbpsByFps/24": 369
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 3.2K",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3200,
+      "/height": 1800
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 3200 × 1800, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 553 Mbps at 24 fps for Apple ProRes 422 HQ at 3200 × 1800.",
+    "fields": {
+      "/mbpsByFps/24": 553
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 3.2K",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3200,
+      "/height": 1800
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 3200 × 1800, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 830 Mbps at 24 fps for Apple ProRes 4444 at 3200 × 1800.",
+    "fields": {
+      "/mbpsByFps/24": 830
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 3.2K",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3200,
+      "/height": 1800
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 3200 × 1800, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1244 Mbps at 24 fps for Apple ProRes 4444 XQ at 3200 × 1800.",
+    "fields": {
+      "/mbpsByFps/24": 1244
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 4K UHD",
+      "/codec": "Apple ProRes 422",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 3840 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 531 Mbps at 24 fps for Apple ProRes 422 at 3840 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 531
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 4K UHD",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 3840 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 797 Mbps at 24 fps for Apple ProRes 422 HQ at 3840 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 797
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 4K UHD",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 3840 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1195 Mbps at 24 fps for Apple ProRes 4444 at 3840 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 1195
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ProRes 4K UHD",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 3840 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1791 Mbps at 24 fps for Apple ProRes 4444 XQ at 3840 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 1791
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 2K Anamorphic",
+      "/codec": "Apple ProRes 422",
+      "/width": 2048,
+      "/height": 858
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 2048 × 858, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 112 Mbps at 24 fps for Apple ProRes 422 at 2048 × 858.",
+    "fields": {
+      "/mbpsByFps/24": 112
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 2K Anamorphic",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 2048,
+      "/height": 858
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 2048 × 858, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 169 Mbps at 24 fps for Apple ProRes 422 HQ at 2048 × 858.",
+    "fields": {
+      "/mbpsByFps/24": 169
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 2K Anamorphic",
+      "/codec": "Apple ProRes 4444",
+      "/width": 2048,
+      "/height": 858
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 2048 × 858, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 253 Mbps at 24 fps for Apple ProRes 4444 at 2048 × 858.",
+    "fields": {
+      "/mbpsByFps/24": 253
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 2K Anamorphic",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 2048,
+      "/height": 858
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 2048 × 858, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 380 Mbps at 24 fps for Apple ProRes 4444 XQ at 2048 × 858.",
+    "fields": {
+      "/mbpsByFps/24": 380
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 4K Cine Anamorphic",
+      "/codec": "Apple ProRes 422",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 4096 × 1716, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 450 Mbps at 24 fps for Apple ProRes 422 at 4096 × 1716.",
+    "fields": {
+      "/mbpsByFps/24": 450
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 4K Cine Anamorphic",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 4096 × 1716, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 675 Mbps at 24 fps for Apple ProRes 422 HQ at 4096 × 1716.",
+    "fields": {
+      "/mbpsByFps/24": 675
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 4K Cine Anamorphic",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 4096 × 1716, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1012 Mbps at 24 fps for Apple ProRes 4444 at 4096 × 1716.",
+    "fields": {
+      "/mbpsByFps/24": 1012
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ProRes 4K Cine Anamorphic",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 4096 × 1716, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1519 Mbps at 24 fps for Apple ProRes 4444 XQ at 4096 × 1716.",
+    "fields": {
+      "/mbpsByFps/24": 1519
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4:3 ProRes 2.8K",
+      "/codec": "Apple ProRes 422",
+      "/width": 2880,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 2880 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 398 Mbps at 24 fps for Apple ProRes 422 at 2880 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 398
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4:3 ProRes 2.8K",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 2880,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 2880 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 597 Mbps at 24 fps for Apple ProRes 422 HQ at 2880 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 597
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4:3 ProRes 2.8K",
+      "/codec": "Apple ProRes 4444",
+      "/width": 2880,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 2880 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 896 Mbps at 24 fps for Apple ProRes 4444 at 2880 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 896
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4:3 ProRes 2.8K",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 2880,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 2880 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1344 Mbps at 24 fps for Apple ProRes 4444 XQ at 2880 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 1344
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 3.4K",
+      "/codec": "Apple ProRes 422",
+      "/width": 3424,
+      "/height": 2202
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 3424 × 2202, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 481 Mbps at 24 fps for Apple ProRes 422 at 3424 × 2202.",
+    "fields": {
+      "/mbpsByFps/24": 481
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 3.4K",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3424,
+      "/height": 2202
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 3424 × 2202, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 720 Mbps at 24 fps for Apple ProRes 422 HQ at 3424 × 2202.",
+    "fields": {
+      "/mbpsByFps/24": 720
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 3.4K",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3424,
+      "/height": 2202
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 3424 × 2202, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1081 Mbps at 24 fps for Apple ProRes 4444 at 3424 × 2202.",
+    "fields": {
+      "/mbpsByFps/24": 1081
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 3.4K",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3424,
+      "/height": 2202
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 3424 × 2202, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1621 Mbps at 24 fps for Apple ProRes 4444 XQ at 3424 × 2202.",
+    "fields": {
+      "/mbpsByFps/24": 1621
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 4K Cine",
+      "/codec": "Apple ProRes 422",
+      "/width": 4096,
+      "/height": 2636
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422, 4096 × 2636, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 691 Mbps at 24 fps for Apple ProRes 422 at 4096 × 2636.",
+    "fields": {
+      "/mbpsByFps/24": 691
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 4K Cine",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2636
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 422 HQ, 4096 × 2636, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1037 Mbps at 24 fps for Apple ProRes 422 HQ at 4096 × 2636.",
+    "fields": {
+      "/mbpsByFps/24": 1037
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 4K Cine",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2636
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444, 4096 × 2636, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1555 Mbps at 24 fps for Apple ProRes 4444 at 4096 × 2636.",
+    "fields": {
+      "/mbpsByFps/24": 1555
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ProRes 4K Cine",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2636
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, Apple ProRes 4444 XQ, 4096 × 2636, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 2333 Mbps at 24 fps for Apple ProRes 4444 XQ at 4096 × 2636.",
+    "fields": {
+      "/mbpsByFps/24": 2333
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ARRIRAW 2.8K",
+      "/codec": "ARRIRAW",
+      "/width": 2880,
+      "/height": 1620
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, ARRIRAW, 2880 × 1620, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1386 Mbps at 24 fps for ARRIRAW at 2880 × 1620.",
+    "fields": {
+      "/mbpsByFps/24": 1386
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "16:9 ARRIRAW 3.2K",
+      "/codec": "ARRIRAW",
+      "/width": 3168,
+      "/height": 1782
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, ARRIRAW, 3168 × 1782, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1668 Mbps at 24 fps for ARRIRAW at 3168 × 1782.",
+    "fields": {
+      "/mbpsByFps/24": 1668
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6:5 ARRIRAW 2.6K",
+      "/codec": "ARRIRAW",
+      "/width": 2578,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, ARRIRAW, 2592 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1655 Mbps at 24 fps for ARRIRAW at 2592 × 2160. Footnote 4 specifies a 2592 × 2160 recorded raster with 2578 × 2160 active image pixels.",
+    "fields": {
+      "/mbpsByFps/24": 1655
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4:3 ARRIRAW 2.8K",
+      "/codec": "ARRIRAW",
+      "/width": 2880,
+      "/height": 2160
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, ARRIRAW, 2880 × 2160, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 1834 Mbps at 24 fps for ARRIRAW at 2880 × 2160.",
+    "fields": {
+      "/mbpsByFps/24": 1834
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "Open Gate ARRIRAW 3.4K",
+      "/codec": "ARRIRAW",
+      "/width": 3424,
+      "/height": 2202
+    },
+    "source": "https://www.arri.com/resource/blob/178000/17b5df0a9daa57a1ab753fddae3ace2c/alexa-data-rates-sup-11-and-sup-2-0-data.pdf#page=3",
+    "locator": "PDF page 3, ALEXA SXT SUP 2.0, ARRIRAW, 3424 × 2202, target data rate at 24 fps",
+    "basis": "reported",
+    "statement": "ARRI lists 2214 Mbps at 24 fps for ARRIRAW at 3424 × 2202.",
+    "fields": {
+      "/mbpsByFps/24": 2214
+    }
+  }
+]

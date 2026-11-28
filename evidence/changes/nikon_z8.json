@@ -1,0 +1,264 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 10-bit MOV, 3840x2160",
+      "/codec": "H.265/HEVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_h265_10bit",
+    "locator": "Reference Guide, Video Frame Size and Rate Options, Bit Rate, H.265 table, 3840 × 2160 rows, 10-bit HEVC column; frame-rate conversion footnote under non-RAW formats",
+    "basis": "reported",
+    "statement": "Nikon lists each average bitrate in the raster and bit-depth column. Rounded menu labels use the exact frame rates defined in the same guide.",
+    "fields": {
+      "/mbpsByFps/100": 400,
+      "/mbpsByFps/119.88": 400,
+      "/mbpsByFps/23.976": 190,
+      "/mbpsByFps/25": 190,
+      "/mbpsByFps/29.97": 190,
+      "/mbpsByFps/50": 340,
+      "/mbpsByFps/59.94": 340
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 10-bit MOV, 1920x1080",
+      "/codec": "H.265/HEVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_h265_10bit",
+    "locator": "Reference Guide, Video Frame Size and Rate Options, Bit Rate, H.265 table, 1920 × 1080 rows, 10-bit HEVC column; frame-rate conversion footnote under non-RAW formats",
+    "basis": "reported",
+    "statement": "Nikon lists each average bitrate in the raster and bit-depth column. Rounded menu labels use the exact frame rates defined in the same guide.",
+    "fields": {
+      "/mbpsByFps/100": 190,
+      "/mbpsByFps/119.88": 190,
+      "/mbpsByFps/23.976": 50,
+      "/mbpsByFps/25": 50,
+      "/mbpsByFps/29.97": 50,
+      "/mbpsByFps/50": 100,
+      "/mbpsByFps/59.94": 100
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 8-bit MOV, 3840x2160",
+      "/codec": "H.265/HEVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_h265_10bit",
+    "locator": "Reference Guide, Video Frame Size and Rate Options, Bit Rate, H.265 table, 3840 × 2160 rows, 8-bit HEVC column; frame-rate conversion footnote under non-RAW formats",
+    "basis": "reported",
+    "statement": "Nikon lists each average bitrate in the raster and bit-depth column. Rounded menu labels use the exact frame rates defined in the same guide.",
+    "fields": {
+      "/mbpsByFps/100": 370,
+      "/mbpsByFps/119.88": 370,
+      "/mbpsByFps/23.976": 150,
+      "/mbpsByFps/25": 150,
+      "/mbpsByFps/29.97": 150,
+      "/mbpsByFps/50": 300,
+      "/mbpsByFps/59.94": 300
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 8-bit MOV, 1920x1080",
+      "/codec": "H.265/HEVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_h265_10bit",
+    "locator": "Reference Guide, Video Frame Size and Rate Options, Bit Rate, H.265 table, 1920 × 1080 rows, 8-bit HEVC column; frame-rate conversion footnote under non-RAW formats",
+    "basis": "reported",
+    "statement": "Nikon lists each average bitrate in the raster and bit-depth column. Rounded menu labels use the exact frame rates defined in the same guide.",
+    "fields": {
+      "/mbpsByFps/100": 150,
+      "/mbpsByFps/119.88": 150,
+      "/mbpsByFps/23.976": 40,
+      "/mbpsByFps/25": 40,
+      "/mbpsByFps/29.97": 40,
+      "/mbpsByFps/50": 80,
+      "/mbpsByFps/59.94": 80
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, FX 4128x2322",
+      "/codec": "N-RAW",
+      "/width": 4128,
+      "/height": 2322
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_n_raw_12bit_high",
+    "locator": "Video frame size and rate options, Bit Rate, High-Quality N-RAW 12-Bit NEV table, 4128 × 2322 rows, NEV column; frame labels 120p, 100p, 60p, 50p, 30p, 25p, 24p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 4128 × 2322 at high quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/0/condition": "High quality",
+      "/bitrateConditions/0/frameRate": 119.88,
+      "/bitrateConditions/0/mbps": 3480,
+      "/bitrateConditions/1/condition": "High quality",
+      "/bitrateConditions/1/frameRate": 100,
+      "/bitrateConditions/1/mbps": 2900,
+      "/bitrateConditions/2/condition": "High quality",
+      "/bitrateConditions/2/frameRate": 59.94,
+      "/bitrateConditions/2/mbps": 1740,
+      "/bitrateConditions/3/condition": "High quality",
+      "/bitrateConditions/3/frameRate": 50,
+      "/bitrateConditions/3/mbps": 1450,
+      "/bitrateConditions/4/condition": "High quality",
+      "/bitrateConditions/4/frameRate": 29.97,
+      "/bitrateConditions/4/mbps": 870,
+      "/bitrateConditions/5/condition": "High quality",
+      "/bitrateConditions/5/frameRate": 25,
+      "/bitrateConditions/5/mbps": 730,
+      "/bitrateConditions/6/condition": "High quality",
+      "/bitrateConditions/6/frameRate": 23.976,
+      "/bitrateConditions/6/mbps": 700
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, FX 4128x2322",
+      "/codec": "N-RAW",
+      "/width": 4128,
+      "/height": 2322
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_n_raw_12bit_normal",
+    "locator": "Video frame size and rate options, Bit Rate, Normal-Quality N-RAW 12-Bit NEV table, 4128 × 2322 rows, NEV column; frame labels 120p, 100p, 60p, 50p, 30p, 25p, 24p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 4128 × 2322 at normal quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/7/condition": "Normal quality",
+      "/bitrateConditions/7/frameRate": 119.88,
+      "/bitrateConditions/7/mbps": 1750,
+      "/bitrateConditions/8/condition": "Normal quality",
+      "/bitrateConditions/8/frameRate": 100,
+      "/bitrateConditions/8/mbps": 1460,
+      "/bitrateConditions/9/condition": "Normal quality",
+      "/bitrateConditions/9/frameRate": 59.94,
+      "/bitrateConditions/9/mbps": 880,
+      "/bitrateConditions/10/condition": "Normal quality",
+      "/bitrateConditions/10/frameRate": 50,
+      "/bitrateConditions/10/mbps": 730,
+      "/bitrateConditions/11/condition": "Normal quality",
+      "/bitrateConditions/11/frameRate": 29.97,
+      "/bitrateConditions/11/mbps": 440,
+      "/bitrateConditions/12/condition": "Normal quality",
+      "/bitrateConditions/12/frameRate": 25,
+      "/bitrateConditions/12/mbps": 370,
+      "/bitrateConditions/13/condition": "Normal quality",
+      "/bitrateConditions/13/frameRate": 23.976,
+      "/bitrateConditions/13/mbps": 350
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, DX 5392x3032",
+      "/codec": "N-RAW",
+      "/width": 5392,
+      "/height": 3032
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_n_raw_12bit_high",
+    "locator": "Video frame size and rate options, Bit Rate, High-Quality N-RAW 12-Bit NEV table, 5392 × 3032 rows, NEV column; frame labels 60p, 50p, 30p, 25p, 24p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 5392 × 3032 at high quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/0/condition": "High quality",
+      "/bitrateConditions/0/frameRate": 59.94,
+      "/bitrateConditions/0/mbps": 2960,
+      "/bitrateConditions/1/condition": "High quality",
+      "/bitrateConditions/1/frameRate": 50,
+      "/bitrateConditions/1/mbps": 2470,
+      "/bitrateConditions/2/condition": "High quality",
+      "/bitrateConditions/2/frameRate": 29.97,
+      "/bitrateConditions/2/mbps": 1480,
+      "/bitrateConditions/3/condition": "High quality",
+      "/bitrateConditions/3/frameRate": 25,
+      "/bitrateConditions/3/mbps": 1240,
+      "/bitrateConditions/4/condition": "High quality",
+      "/bitrateConditions/4/frameRate": 23.976,
+      "/bitrateConditions/4/mbps": 1190
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, DX 5392x3032",
+      "/codec": "N-RAW",
+      "/width": 5392,
+      "/height": 3032
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_n_raw_12bit_normal",
+    "locator": "Video frame size and rate options, Bit Rate, Normal-Quality N-RAW 12-Bit NEV table, 5392 × 3032 rows, NEV column; frame labels 60p, 50p, 30p, 25p, 24p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 5392 × 3032 at normal quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/5/condition": "Normal quality",
+      "/bitrateConditions/5/frameRate": 59.94,
+      "/bitrateConditions/5/mbps": 1490,
+      "/bitrateConditions/6/condition": "Normal quality",
+      "/bitrateConditions/6/frameRate": 50,
+      "/bitrateConditions/6/mbps": 1240,
+      "/bitrateConditions/7/condition": "Normal quality",
+      "/bitrateConditions/7/frameRate": 29.97,
+      "/bitrateConditions/7/mbps": 750,
+      "/bitrateConditions/8/condition": "Normal quality",
+      "/bitrateConditions/8/frameRate": 25,
+      "/bitrateConditions/8/mbps": 620,
+      "/bitrateConditions/9/condition": "Normal quality",
+      "/bitrateConditions/9/frameRate": 23.976,
+      "/bitrateConditions/9/mbps": 600
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, 2.3x 3840x2160",
+      "/codec": "N-RAW",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_n_raw_12bit_high",
+    "locator": "Video frame size and rate options, Bit Rate, High-Quality N-RAW 12-Bit NEV table, 3840 × 2160 rows, NEV column; frame labels 120p, 100p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 3840 × 2160 at high quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/0/condition": "High quality",
+      "/bitrateConditions/0/frameRate": 119.88,
+      "/bitrateConditions/0/mbps": 3020,
+      "/bitrateConditions/1/condition": "High quality",
+      "/bitrateConditions/1/frameRate": 100,
+      "/bitrateConditions/1/mbps": 2510
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, 2.3x 3840x2160",
+      "/codec": "N-RAW",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://onlinemanual.nikonimglib.com/z8/en/video_frame_size_and_rate_options_41.html#sub_bit_rate_n_raw_12bit_normal",
+    "locator": "Video frame size and rate options, Bit Rate, Normal-Quality N-RAW 12-Bit NEV table, 3840 × 2160 rows, NEV column; frame labels 120p, 100p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 3840 × 2160 at normal quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/2/condition": "Normal quality",
+      "/bitrateConditions/2/frameRate": 119.88,
+      "/bitrateConditions/2/mbps": 1510,
+      "/bitrateConditions/3/condition": "Normal quality",
+      "/bitrateConditions/3/frameRate": 100,
+      "/bitrateConditions/3/mbps": 1260
+    }
+  }
+]

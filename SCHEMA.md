@@ -88,6 +88,8 @@ Each row describes an acquisition or camera-output option. Its codec, recorded d
 | `mbpsBasisFps` | optional number | Capture speed for the quoted value or range. Use `mbpsByFps` when separate rates are available. |
 | `mbpsListedFrameRatesOnly` | optional boolean | When true, throughput is established only at the individual capture speeds in `mbpsByFps`. |
 | `mbpsByFps` | object \| null | Data rate in Mb/s keyed by frame rate (`"23.976"`, `"24"`; Canon writes `"23.98"`). A value is an array when the manufacturer offers several bit rates at one frame rate. A key can be a slash list (`"29.97/25/24/23.98"`) that shares one rate. |
+| `mediaByFpsMbps` | optional object | Required recording medium, keyed first by frame rate and then by bitrate in Mb/s. |
+| `bitrateConditions` | optional array | Manufacturer table entries with a `condition` and `mbps`. A row can also identify a `codec`, exact `frameRate`, `frameRole`, or named `frameGroup`. Read those qualifiers together. A group such as “60p” retains the reference label used in the document. |
 | `mbpsScalesWithFps` | boolean \| null | The data rate scales with frame rate. |
 | `licensed` | boolean | The mode needs a licence or upgrade at its base rates. |
 | `licenses` | string[] \| null | The licences it always needs. |

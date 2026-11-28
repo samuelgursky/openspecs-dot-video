@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -164,10 +164,10 @@
     "accessed": "2026-05-12"
    },
    {
-    "title": "RED New Release / KOMODO Product Listing",
+    "title": "RED KOMODO Operation Guide v2.1 Rev-A – Project Format, Apple ProRes Description",
     "publisher": "RED",
-    "url": "https://www.red.com/newrelease/camera/KOMODO/newrelease/",
-    "accessed": "2026-05-12"
+    "url": "https://docs.reddigitalcinema.com/955-0196/955-0196_V2.1%20Rev-A%20RED%20PS,%20KOMODO%20Operation%20Guide%20HTML_Barlow/Content/4_Menus/02_ProjSet/Proj_Format.htm",
+    "accessed": "2026-11-28"
    },
    {
     "title": "Netflix Partner Help - Cameras & Image Capture: Requirements and Best Practices",
@@ -215,7 +215,9 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1912
+    }
    },
    {
     "mode": "6K 17:9",
@@ -255,7 +257,9 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1344
+    }
    },
    {
     "mode": "6K 17:9",
@@ -295,7 +299,9 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 840
+    }
    },
    {
     "mode": "6K 17:9",
@@ -336,7 +342,9 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 520
+    }
    },
    {
     "mode": "6K 2:1",
@@ -955,7 +963,9 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 754
+    }
    },
    {
     "mode": "4K 17:9",
@@ -987,7 +997,9 @@
      59.94,
      60
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 503
+    }
    },
    {
     "mode": "2K 17:9",

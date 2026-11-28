@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -322,6 +322,12 @@
   "lastVerified": "2026-05-06",
   "sources": [
    {
+    "title": "Canon EOS C700 series Instruction Manual, PUB. DIE-0494-001C (EOS C700 FF)",
+    "publisher": "Canon",
+    "url": "https://gdlp01.c-wss.com/gds/6/0300028266/07/eosc700series-im11-en.pdf",
+    "accessed": "2026-11-28"
+   },
+   {
     "title": "Introducing Canon’s First Full-Frame Cinema Camera, The EOS C700 FF",
     "publisher": "Canon",
     "url": "https://www.usa.canon.com/newsroom/2018/20180328-cinema-camera",
@@ -622,7 +628,28 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "23.976": 410,
+     "29.97": 410,
+     "59.94": 810
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting above 30 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 360
+     },
+     {
+      "condition": "Shooting above 30 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 360
+     }
+    ]
    },
    {
     "mode": "UHD XF-AVC Intra YCC422 10-bit to CFast",
@@ -658,7 +685,28 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "23.976": 410,
+     "29.97": 410,
+     "59.94": 810
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting above 30 fps",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 360
+     },
+     {
+      "condition": "Shooting above 30 fps",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 360
+     }
+    ]
    },
    {
     "mode": "2K DCI XF-AVC Intra YCC422 10-bit to CFast",
@@ -691,7 +739,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "FHD XF-AVC Intra YCC422 10-bit to CFast",
@@ -727,7 +782,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    }
    },
    {
     "mode": "2K DCI XF-AVC Intra RGB444 12-bit to CFast",
@@ -760,7 +822,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 225,
+     "25": 225,
+     "50": 440,
+     "23.976": 225,
+     "29.97": 225,
+     "59.94": 440
+    }
    },
    {
     "mode": "FHD XF-AVC Intra RGB444 12-bit to CFast",
@@ -796,7 +865,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 225,
+     "25": 225,
+     "50": 440,
+     "23.976": 225,
+     "29.97": 225,
+     "59.94": 440
+    }
    },
    {
     "mode": "2K/FHD XF-AVC Long GOP 50 Mbps to CFast",
@@ -829,7 +905,26 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 50,
+     "25": 50,
+     "23.976": 50,
+     "29.97": 50
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Sensor mode other than Full Frame",
+      "frameRate": 50,
+      "frameRole": "playback",
+      "mbps": 50
+     },
+     {
+      "condition": "Sensor mode other than Full Frame",
+      "frameRate": 59.94,
+      "frameRole": "playback",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "4K DCI ProRes 422 HQ to CFast",
@@ -1134,7 +1229,26 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 24,
+     "25": 24,
+     "23.976": 24,
+     "29.97": 24
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Sensor mode other than Full Frame",
+      "frameRate": 50,
+      "frameRole": "playback",
+      "mbps": 35
+     },
+     {
+      "condition": "Sensor mode other than Full Frame",
+      "frameRate": 59.94,
+      "frameRole": "playback",
+      "mbps": 35
+     }
+    ]
    },
    {
     "mode": "FHD XF-AVC Proxy Long GOP to SD",
@@ -1167,7 +1281,26 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 24,
+     "25": 24,
+     "23.976": 24,
+     "29.97": 24
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Sensor mode other than Full Frame",
+      "frameRate": 50,
+      "frameRole": "playback",
+      "mbps": 35
+     },
+     {
+      "condition": "Sensor mode other than Full Frame",
+      "frameRate": 59.94,
+      "frameRole": "playback",
+      "mbps": 35
+     }
+    ]
    },
    {
     "mode": "2K DCI XF-AVC Intra RGB444 10-bit to CFast",
@@ -1200,7 +1333,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 210,
+     "25": 210,
+     "50": 410,
+     "23.976": 210,
+     "29.97": 210,
+     "59.94": 410
+    }
    },
    {
     "mode": "FHD XF-AVC Intra RGB444 10-bit to CFast",
@@ -1236,7 +1376,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 210,
+     "25": 210,
+     "50": 410,
+     "23.976": 210,
+     "29.97": 210,
+     "59.94": 410
+    }
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI XF-AVC Intra YCC422 10-bit to CFast",
@@ -1269,7 +1416,52 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 160,
+     "25": 160,
+     "50": 310,
+     "23.976": 160,
+     "29.97": 160,
+     "59.94": 310
+    },
+    "bitrateConditions": [
+     {
+      "condition": "Shooting 125 fps or higher",
+      "frameRate": 59.94,
+      "frameRole": "playback",
+      "mbps": 170
+     },
+     {
+      "condition": "Shooting 125 fps or higher",
+      "frameRate": 50,
+      "frameRole": "playback",
+      "mbps": 170
+     },
+     {
+      "condition": "Shooting 125 fps or higher",
+      "frameRate": 29.97,
+      "frameRole": "playback",
+      "mbps": 90
+     },
+     {
+      "condition": "Shooting 125 fps or higher",
+      "frameRate": 25,
+      "frameRole": "playback",
+      "mbps": 90
+     },
+     {
+      "condition": "Shooting 125 fps or higher",
+      "frameRate": 24,
+      "frameRole": "playback",
+      "mbps": 90
+     },
+     {
+      "condition": "Shooting 125 fps or higher",
+      "frameRate": 23.976,
+      "frameRole": "playback",
+      "mbps": 90
+     }
+    ]
    },
    {
     "mode": "Super 16mm (Cropped) 2K DCI ProRes 422 HQ / ProRes 422 to Codex CDX-36150",

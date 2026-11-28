@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -2096,7 +2096,7 @@
     "overdriveFpsByMedia": null,
     "mbps": [
      90,
-     135
+     90
     ],
     "mbpsScalesWithFps": null,
     "licensed": false,
@@ -2106,7 +2106,10 @@
      25,
      29.97
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "25": 90,
+     "29.97": 90
+    }
    },
    {
     "mode": "4K DCI ALL-I - Canon Log Off / HDR PQ Off",

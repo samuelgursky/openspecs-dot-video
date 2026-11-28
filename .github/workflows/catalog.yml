@@ -51,6 +51,22 @@ jobs:
         if: ${{ !cancelled() }}
         with:
           node-version: 22
+      - name: Check out the recording-mode display used for this release
+        uses: actions/checkout@v7
+        with:
+          repository: samuelgursky/openspecs.video-website
+          ref: 310f3e0df6dd3aa4070f511f22db6232f6c5f69f
+          path: .website-qc
+          persist-credentials: false
+      - name: Audit every recording mode and its missing fields
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund --prefix .website-qc
+          node .website-qc/scripts/check-recording-settings.mjs --catalog cameras.json --report recording-field-audit.json
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() && hashFiles('recording-field-audit.json') != '' }}
+        with:
+          name: recording-field-audit
+          path: recording-field-audit.json
       - name: Run QC regression tests
         if: ${{ !cancelled() }}
         run: |

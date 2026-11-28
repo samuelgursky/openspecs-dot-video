@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -227,6 +227,12 @@
     "publisher": "Canon",
     "url": "https://www.usa.canon.com/support/p/eos-c400",
     "accessed": "2026-05-03"
+   },
+   {
+    "title": "Canon EOS C400 Instruction Manual, PUB. DIE-0587-000G (firmware 1.0.7.1)",
+    "publisher": "Canon",
+    "url": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf",
+    "accessed": "2026-11-28"
    },
    {
     "title": "EOS C400 - Canon Camera Museum",
@@ -677,6 +683,16 @@
      50,
      59.94
     ],
+    "mediaByFpsMbps": {
+     "50": {
+      "750": "CFexpress",
+      "1000": "CFexpress"
+     },
+     "59.94": {
+      "900": "CFexpress",
+      "1200": "CFexpress"
+     }
+    },
     "mbpsByFps": {
      "24": [
       480,
@@ -714,7 +730,69 @@
       600,
       250
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 1200
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 1000
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 900
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 750
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 600
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 500
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 480
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 450
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 375
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 360
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 240
+     },
+     {
+      "condition": "long gop",
+      "mbps": 250
+     },
+     {
+      "condition": "long gop",
+      "mbps": 150
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC420 8-bit Family",
@@ -754,7 +832,17 @@
      "23.976": 100,
      "29.97": 100,
      "59.94": 150
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 150
+     },
+     {
+      "condition": "long gop",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit Family",
@@ -794,7 +882,17 @@
      "23.976": 135,
      "29.97": 135,
      "59.94": 225
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 225
+     },
+     {
+      "condition": "long gop",
+      "mbps": 135
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit Family",
@@ -834,7 +932,17 @@
      "23.976": 100,
      "29.97": 100,
      "59.94": 150
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 150
+     },
+     {
+      "condition": "long gop",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC422 10-bit Family",
@@ -867,6 +975,16 @@
      50,
      59.94
     ],
+    "mediaByFpsMbps": {
+     "50": {
+      "750": "CFexpress",
+      "1000": "CFexpress"
+     },
+     "59.94": {
+      "900": "CFexpress",
+      "1200": "CFexpress"
+     }
+    },
     "mbpsByFps": {
      "24": [
       480,
@@ -904,7 +1022,69 @@
       600,
       250
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 1200
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 1000
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 900
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 750
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 600
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 500
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 480
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 450
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 375
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 360
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 240
+     },
+     {
+      "condition": "long gop",
+      "mbps": 250
+     },
+     {
+      "condition": "long gop",
+      "mbps": 150
+     }
+    ]
    },
    {
     "mode": "Full Frame 3:2 Cinema RAW Light HQ",
@@ -1049,6 +1229,16 @@
      50,
      59.94
     ],
+    "mediaByFpsMbps": {
+     "50": {
+      "750": "CFexpress",
+      "1000": "CFexpress"
+     },
+     "59.94": {
+      "900": "CFexpress",
+      "1200": "CFexpress"
+     }
+    },
     "mbpsByFps": {
      "24": [
       480,
@@ -1086,7 +1276,69 @@
       600,
       250
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 1200
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 1000
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 900
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 750
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 600
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 500
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 480
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 450
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 375
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 360
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 240
+     },
+     {
+      "condition": "long gop",
+      "mbps": 250
+     },
+     {
+      "condition": "long gop",
+      "mbps": 150
+     }
+    ]
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 2048x1080",
@@ -1144,7 +1396,33 @@
       300,
       50
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 150
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 125
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 120
+     },
+     {
+      "condition": "long gop",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 1920x1080",
@@ -1202,7 +1480,33 @@
       300,
       50
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 150
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 125
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 120
+     },
+     {
+      "condition": "long gop",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "XF-AVC YCC422 10-bit, 1920x1080i",
@@ -1242,7 +1546,25 @@
       50,
       25
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 150
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 125
+     },
+     {
+      "condition": "long gop",
+      "mbps": 50
+     },
+     {
+      "condition": "long gop",
+      "mbps": 25
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC420 8-bit, 3840x2160",
@@ -1282,7 +1604,17 @@
      "23.976": 100,
      "29.97": 100,
      "59.94": 150
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 150
+     },
+     {
+      "condition": "long gop",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC420 8-bit, 2048x1080",
@@ -1322,7 +1654,13 @@
      "23.976": 35,
      "29.97": 35,
      "59.94": 35
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 35
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC420 8-bit, 1920x1080",
@@ -1362,7 +1700,13 @@
      "23.976": 35,
      "29.97": 35,
      "59.94": 35
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 35
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit, 3840x2160",
@@ -1402,7 +1746,17 @@
      "23.976": 135,
      "29.97": 135,
      "59.94": 225
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 225
+     },
+     {
+      "condition": "long gop",
+      "mbps": 135
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit, 2048x1080",
@@ -1442,7 +1796,13 @@
      "23.976": 50,
      "29.97": 50,
      "59.94": 50
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC422 10-bit, 1920x1080",
@@ -1482,7 +1842,13 @@
      "23.976": 50,
      "29.97": 50,
      "59.94": 50
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit, 3840x2160",
@@ -1522,7 +1888,17 @@
      "23.976": 100,
      "29.97": 100,
      "59.94": 150
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 150
+     },
+     {
+      "condition": "long gop",
+      "mbps": 100
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit, 2048x1080",
@@ -1562,7 +1938,13 @@
      "23.976": 35,
      "29.97": 35,
      "59.94": 35
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 35
+     }
+    ]
    },
    {
     "mode": "XF-HEVC S YCC420 10-bit, 1920x1080",
@@ -1602,7 +1984,13 @@
      "23.976": 35,
      "29.97": 35,
      "59.94": 35
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "long gop",
+      "mbps": 35
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC422 10-bit, 3840x2160",
@@ -1635,6 +2023,16 @@
      50,
      59.94
     ],
+    "mediaByFpsMbps": {
+     "50": {
+      "750": "CFexpress",
+      "1000": "CFexpress"
+     },
+     "59.94": {
+      "900": "CFexpress",
+      "1200": "CFexpress"
+     }
+    },
     "mbpsByFps": {
      "24": [
       480,
@@ -1672,7 +2070,69 @@
       600,
       250
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 1200
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 1000
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 900
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 750
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 600
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 500
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 480
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 450
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 375
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 360
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 240
+     },
+     {
+      "condition": "long gop",
+      "mbps": 250
+     },
+     {
+      "condition": "long gop",
+      "mbps": 150
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC422 10-bit, 2048x1080",
@@ -1730,7 +2190,33 @@
       300,
       50
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 150
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 125
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 120
+     },
+     {
+      "condition": "long gop",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "XF-AVC S YCC422 10-bit, 1920x1080",
@@ -1788,7 +2274,33 @@
       300,
       50
      ]
-    }
+    },
+    "bitrateConditions": [
+     {
+      "condition": "intra frame",
+      "mbps": 300
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 250
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 150
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 125
+     },
+     {
+      "condition": "intra frame",
+      "mbps": 120
+     },
+     {
+      "condition": "long gop",
+      "mbps": 50
+     }
+    ]
    },
    {
     "mode": "Super 35mm (Cropped) 4096x2160 Cinema RAW Light ST (Slow & Fast 120 fps only)",

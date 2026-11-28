@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -204,9 +204,9 @@
     "accessed": "2026-05-10"
    },
    {
-    "title": "Nikon is developing the Nikon Z 9 full-frame flagship mirrorless camera",
+    "title": "Nikon Z 9 Reference Guide - Video Frame Size and Rate Options",
     "publisher": "Nikon",
-    "url": "https://www.nikon.com/company/news/2021/0310_z_01.html",
+    "url": "https://onlinemanual.nikonimglib.com/z9/en/video_frame_size_and_rate_options_33.html",
     "accessed": "2026-05-10"
    },
    {
@@ -434,7 +434,79 @@
      100,
      119.88
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "High quality",
+      "frameRate": 119.88,
+      "mbps": 3480
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 100,
+      "mbps": 2900
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 59.94,
+      "mbps": 1740
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 50,
+      "mbps": 1450
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 29.97,
+      "mbps": 870
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 25,
+      "mbps": 730
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 23.976,
+      "mbps": 700
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 119.88,
+      "mbps": 1750
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 100,
+      "mbps": 1460
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 59.94,
+      "mbps": 880
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 50,
+      "mbps": 730
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 29.97,
+      "mbps": 440
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 25,
+      "mbps": 370
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 23.976,
+      "mbps": 350
+     }
+    ]
    },
    {
     "mode": "N-RAW 12-bit NEV raw video, DX 5392x3032",
@@ -467,7 +539,59 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "High quality",
+      "frameRate": 59.94,
+      "mbps": 2960
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 50,
+      "mbps": 2470
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 29.97,
+      "mbps": 1480
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 25,
+      "mbps": 1240
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 23.976,
+      "mbps": 1190
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 59.94,
+      "mbps": 1490
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 50,
+      "mbps": 1240
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 29.97,
+      "mbps": 750
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 25,
+      "mbps": 620
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 23.976,
+      "mbps": 600
+     }
+    ]
    },
    {
     "mode": "N-RAW 12-bit NEV raw video, 2.3x 3840x2160",
@@ -497,7 +621,29 @@
      100,
      119.88
     ],
-    "mbpsByFps": null
+    "mbpsByFps": null,
+    "bitrateConditions": [
+     {
+      "condition": "High quality",
+      "frameRate": 119.88,
+      "mbps": 3020
+     },
+     {
+      "condition": "High quality",
+      "frameRate": 100,
+      "mbps": 2510
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 119.88,
+      "mbps": 1510
+     },
+     {
+      "condition": "Normal quality",
+      "frameRate": 100,
+      "mbps": 1260
+     }
+    ]
    },
    {
     "mode": "Apple ProRes RAW HQ 12-bit MOV raw video, DX 5392x3032",
@@ -614,7 +760,15 @@
      100,
      119.88
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "25": 190,
+     "50": 340,
+     "100": 400,
+     "119.88": 400,
+     "59.94": 340,
+     "29.97": 190,
+     "23.976": 190
+    }
    },
    {
     "mode": "H.265/HEVC 10-bit MOV, 1920x1080 (Full HD)",
@@ -648,7 +802,15 @@
      100,
      119.88
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "25": 50,
+     "50": 100,
+     "100": 190,
+     "119.88": 190,
+     "59.94": 100,
+     "29.97": 50,
+     "23.976": 50
+    }
    },
    {
     "mode": "H.265/HEVC 8-bit MOV, 3840x2160 (4K UHD)",
@@ -682,7 +844,15 @@
      100,
      119.88
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "25": 150,
+     "50": 300,
+     "100": 370,
+     "119.88": 370,
+     "59.94": 300,
+     "29.97": 150,
+     "23.976": 150
+    }
    },
    {
     "mode": "H.265/HEVC 8-bit MOV, 1920x1080 (Full HD)",
@@ -716,7 +886,15 @@
      100,
      119.88
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "25": 40,
+     "50": 80,
+     "100": 150,
+     "119.88": 150,
+     "59.94": 80,
+     "29.97": 40,
+     "23.976": 40
+    }
    },
    {
     "mode": "H.264/AVC 8-bit MP4 Full HD slow motion, 1920x1080; 30p x4 (slow-motion)",

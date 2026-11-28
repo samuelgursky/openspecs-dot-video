@@ -1,0 +1,268 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "R3D NE 12-bit R3D RAW video, FX 4032x2268",
+      "/codec": "R3D NE",
+      "/width": 4032,
+      "/height": 2268
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, R3D NE 12-bit table, 4032 × 2268 rows, R3D column; frame labels 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream R3D bitrates for 4032 × 2268. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/mbpsByFps/59.94": 1660,
+      "/mbpsByFps/50": 1390,
+      "/mbpsByFps/29.97": 830,
+      "/mbpsByFps/25": 700,
+      "/mbpsByFps/23.976": 670
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "R3D NE 12-bit R3D RAW video, DX 3984x2240",
+      "/codec": "R3D NE",
+      "/width": 3984,
+      "/height": 2240
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, R3D NE 12-bit table, 3984 × 2240 rows, R3D column; frame labels 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream R3D bitrates for 3984 × 2240. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/mbpsByFps/119.88": 3240,
+      "/mbpsByFps/100": 2700,
+      "/mbpsByFps/59.94": 1620,
+      "/mbpsByFps/50": 1350,
+      "/mbpsByFps/29.97": 810,
+      "/mbpsByFps/25": 680,
+      "/mbpsByFps/23.976": 650
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, FX 4032x2268",
+      "/codec": "N-RAW",
+      "/width": 4032,
+      "/height": 2268
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, High-quality N-RAW 12-bit NEV table, 4032 × 2268 rows, NEV column; frame labels 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 4032 × 2268 at high quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/0/condition": "High quality",
+      "/bitrateConditions/0/frameRate": 59.94,
+      "/bitrateConditions/0/mbps": 1660,
+      "/bitrateConditions/1/condition": "High quality",
+      "/bitrateConditions/1/frameRate": 50,
+      "/bitrateConditions/1/mbps": 1390,
+      "/bitrateConditions/2/condition": "High quality",
+      "/bitrateConditions/2/frameRate": 29.97,
+      "/bitrateConditions/2/mbps": 830,
+      "/bitrateConditions/3/condition": "High quality",
+      "/bitrateConditions/3/frameRate": 25,
+      "/bitrateConditions/3/mbps": 700,
+      "/bitrateConditions/4/condition": "High quality",
+      "/bitrateConditions/4/frameRate": 23.976,
+      "/bitrateConditions/4/mbps": 670
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, FX 4032x2268",
+      "/codec": "N-RAW",
+      "/width": 4032,
+      "/height": 2268
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, Normal-quality N-RAW 12-bit NEV table, 4032 × 2268 rows, NEV column; frame labels 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 4032 × 2268 at normal quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/5/condition": "Normal quality",
+      "/bitrateConditions/5/frameRate": 59.94,
+      "/bitrateConditions/5/mbps": 830,
+      "/bitrateConditions/6/condition": "Normal quality",
+      "/bitrateConditions/6/frameRate": 50,
+      "/bitrateConditions/6/mbps": 700,
+      "/bitrateConditions/7/condition": "Normal quality",
+      "/bitrateConditions/7/frameRate": 29.97,
+      "/bitrateConditions/7/mbps": 420,
+      "/bitrateConditions/8/condition": "Normal quality",
+      "/bitrateConditions/8/frameRate": 25,
+      "/bitrateConditions/8/mbps": 350,
+      "/bitrateConditions/9/condition": "Normal quality",
+      "/bitrateConditions/9/frameRate": 23.976,
+      "/bitrateConditions/9/mbps": 340
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, DX 3984x2240",
+      "/codec": "N-RAW",
+      "/width": 3984,
+      "/height": 2240
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, High-quality N-RAW 12-bit NEV table, 3984 × 2240 rows, NEV column; frame labels 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 3984 × 2240 at high quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/0/condition": "High quality",
+      "/bitrateConditions/0/frameRate": 119.88,
+      "/bitrateConditions/0/mbps": 3240,
+      "/bitrateConditions/1/condition": "High quality",
+      "/bitrateConditions/1/frameRate": 100,
+      "/bitrateConditions/1/mbps": 2700,
+      "/bitrateConditions/2/condition": "High quality",
+      "/bitrateConditions/2/frameRate": 59.94,
+      "/bitrateConditions/2/mbps": 1620,
+      "/bitrateConditions/3/condition": "High quality",
+      "/bitrateConditions/3/frameRate": 50,
+      "/bitrateConditions/3/mbps": 1350,
+      "/bitrateConditions/4/condition": "High quality",
+      "/bitrateConditions/4/frameRate": 29.97,
+      "/bitrateConditions/4/mbps": 810,
+      "/bitrateConditions/5/condition": "High quality",
+      "/bitrateConditions/5/frameRate": 25,
+      "/bitrateConditions/5/mbps": 680,
+      "/bitrateConditions/6/condition": "High quality",
+      "/bitrateConditions/6/frameRate": 23.976,
+      "/bitrateConditions/6/mbps": 650
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "N-RAW 12-bit NEV raw video, DX 3984x2240",
+      "/codec": "N-RAW",
+      "/width": 3984,
+      "/height": 2240
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, Normal-quality N-RAW 12-bit NEV table, 3984 × 2240 rows, NEV column; frame labels 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream NEV bitrates for 3984 × 2240 at normal quality. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/bitrateConditions/7/condition": "Normal quality",
+      "/bitrateConditions/7/frameRate": 119.88,
+      "/bitrateConditions/7/mbps": 1630,
+      "/bitrateConditions/8/condition": "Normal quality",
+      "/bitrateConditions/8/frameRate": 100,
+      "/bitrateConditions/8/mbps": 1360,
+      "/bitrateConditions/9/condition": "Normal quality",
+      "/bitrateConditions/9/frameRate": 59.94,
+      "/bitrateConditions/9/mbps": 820,
+      "/bitrateConditions/10/condition": "Normal quality",
+      "/bitrateConditions/10/frameRate": 50,
+      "/bitrateConditions/10/mbps": 680,
+      "/bitrateConditions/11/condition": "Normal quality",
+      "/bitrateConditions/11/frameRate": 29.97,
+      "/bitrateConditions/11/mbps": 410,
+      "/bitrateConditions/12/condition": "Normal quality",
+      "/bitrateConditions/12/frameRate": 25,
+      "/bitrateConditions/12/mbps": 340,
+      "/bitrateConditions/13/condition": "Normal quality",
+      "/bitrateConditions/13/frameRate": 23.976,
+      "/bitrateConditions/13/mbps": 330
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 10-bit MOV, 3840x2160",
+      "/codec": "H.265/HEVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, H.265 10-bit, H.265 8-bit, and H.264 8-bit table, 3840 × 2160 rows, H.265 10-bit column; frame labels 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream H.265 10-bit bitrates for 3840 × 2160. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/mbpsByFps/119.88": 400,
+      "/mbpsByFps/100": 400,
+      "/mbpsByFps/59.94": 340,
+      "/mbpsByFps/50": 340,
+      "/mbpsByFps/29.97": 190,
+      "/mbpsByFps/25": 190,
+      "/mbpsByFps/23.976": 190
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 10-bit MOV, 1920x1080",
+      "/codec": "H.265/HEVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, H.265 10-bit, H.265 8-bit, and H.264 8-bit table, 1920 × 1080 rows, H.265 10-bit column; frame labels 239.76p, 200p, 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream H.265 10-bit bitrates for 1920 × 1080. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/mbpsByFps/239.76": 340,
+      "/mbpsByFps/200": 340,
+      "/mbpsByFps/119.88": 190,
+      "/mbpsByFps/100": 190,
+      "/mbpsByFps/59.94": 100,
+      "/mbpsByFps/50": 100,
+      "/mbpsByFps/29.97": 50,
+      "/mbpsByFps/25": 50,
+      "/mbpsByFps/23.976": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 8-bit MOV, 3840x2160",
+      "/codec": "H.265/HEVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, H.265 10-bit, H.265 8-bit, and H.264 8-bit table, 3840 × 2160 rows, H.265 8-bit column; frame labels 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream H.265 8-bit bitrates for 3840 × 2160. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/mbpsByFps/119.88": 370,
+      "/mbpsByFps/100": 370,
+      "/mbpsByFps/59.94": 300,
+      "/mbpsByFps/50": 300,
+      "/mbpsByFps/29.97": 150,
+      "/mbpsByFps/25": 150,
+      "/mbpsByFps/23.976": 150
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "H.265/HEVC 8-bit MOV, 1920x1080",
+      "/codec": "H.265/HEVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://onlinemanual.nikonimglib.com/zr/en/19-02.html",
+    "locator": "Video frame size and rate options, Bit Rate, H.265 10-bit, H.265 8-bit, and H.264 8-bit table, 1920 × 1080 rows, H.265 8-bit column; frame labels 239.76p, 200p, 119.88p, 100p, 59.94p, 50p, 29.97p, 25p, 23.976p",
+    "basis": "reported",
+    "statement": "Nikon gives these approximate primary-stream H.265 8-bit bitrates for 1920 × 1080. Each value is paired with the camera’s listed frame rate.",
+    "fields": {
+      "/mbpsByFps/239.76": 300,
+      "/mbpsByFps/200": 300,
+      "/mbpsByFps/119.88": 150,
+      "/mbpsByFps/100": 150,
+      "/mbpsByFps/59.94": 80,
+      "/mbpsByFps/50": 80,
+      "/mbpsByFps/29.97": 40,
+      "/mbpsByFps/25": 40,
+      "/mbpsByFps/23.976": 40
+    }
+  }
+]

@@ -1,0 +1,545 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC YCC422 10-bit Family",
+      "/codec": "XF-AVC",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=69",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 69, Available video configuration settings (XF-AVC), 4096 × 2160, 10-bit 4:2:2, bitrate and compression columns and Target recording media, CFexpress-only 4K combinations",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 1200,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 1000,
+      "/bitrateConditions/10/condition": "intra frame",
+      "/bitrateConditions/10/mbps": 300,
+      "/bitrateConditions/11/condition": "intra frame",
+      "/bitrateConditions/11/mbps": 250,
+      "/bitrateConditions/12/condition": "intra frame",
+      "/bitrateConditions/12/mbps": 240,
+      "/bitrateConditions/13/condition": "long gop",
+      "/bitrateConditions/13/mbps": 250,
+      "/bitrateConditions/14/condition": "long gop",
+      "/bitrateConditions/14/mbps": 150,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 900,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 750,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 600,
+      "/bitrateConditions/5/condition": "intra frame",
+      "/bitrateConditions/5/mbps": 500,
+      "/bitrateConditions/6/condition": "intra frame",
+      "/bitrateConditions/6/mbps": 480,
+      "/bitrateConditions/7/condition": "intra frame",
+      "/bitrateConditions/7/mbps": 450,
+      "/bitrateConditions/8/condition": "intra frame",
+      "/bitrateConditions/8/mbps": 375,
+      "/bitrateConditions/9/condition": "intra frame",
+      "/bitrateConditions/9/mbps": 360,
+      "/mediaByFpsMbps/50/1000": "CFexpress",
+      "/mediaByFpsMbps/50/750": "CFexpress",
+      "/mediaByFpsMbps/59.94/1200": "CFexpress",
+      "/mediaByFpsMbps/59.94/900": "CFexpress"
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC420 8-bit Family",
+      "/codec": "XF-AVC S",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 4096 × 2160, 8-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 150,
+      "/bitrateConditions/1/condition": "long gop",
+      "/bitrateConditions/1/mbps": 100
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC422 10-bit Family",
+      "/codec": "XF-HEVC S",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 4096 × 2160, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 225,
+      "/bitrateConditions/1/condition": "long gop",
+      "/bitrateConditions/1/mbps": 135
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC420 10-bit Family",
+      "/codec": "XF-HEVC S",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 4096 × 2160, 10-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 150,
+      "/bitrateConditions/1/condition": "long gop",
+      "/bitrateConditions/1/mbps": 100
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC422 10-bit Family",
+      "/codec": "XF-AVC S",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 4096 × 2160, 10-bit 4:2:2, bitrate and compression columns and Target recording media, CFexpress-only 4K combinations",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 1200,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 1000,
+      "/bitrateConditions/10/condition": "intra frame",
+      "/bitrateConditions/10/mbps": 300,
+      "/bitrateConditions/11/condition": "intra frame",
+      "/bitrateConditions/11/mbps": 250,
+      "/bitrateConditions/12/condition": "intra frame",
+      "/bitrateConditions/12/mbps": 240,
+      "/bitrateConditions/13/condition": "long gop",
+      "/bitrateConditions/13/mbps": 250,
+      "/bitrateConditions/14/condition": "long gop",
+      "/bitrateConditions/14/mbps": 150,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 900,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 750,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 600,
+      "/bitrateConditions/5/condition": "intra frame",
+      "/bitrateConditions/5/mbps": 500,
+      "/bitrateConditions/6/condition": "intra frame",
+      "/bitrateConditions/6/mbps": 480,
+      "/bitrateConditions/7/condition": "intra frame",
+      "/bitrateConditions/7/mbps": 450,
+      "/bitrateConditions/8/condition": "intra frame",
+      "/bitrateConditions/8/mbps": 375,
+      "/bitrateConditions/9/condition": "intra frame",
+      "/bitrateConditions/9/mbps": 360,
+      "/mediaByFpsMbps/50/1000": "CFexpress",
+      "/mediaByFpsMbps/50/750": "CFexpress",
+      "/mediaByFpsMbps/59.94/1200": "CFexpress",
+      "/mediaByFpsMbps/59.94/900": "CFexpress"
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC YCC422 10-bit, 3840x2160",
+      "/codec": "XF-AVC",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=69",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 69, Available video configuration settings (XF-AVC), 3840 × 2160, 10-bit 4:2:2, bitrate and compression columns and Target recording media, CFexpress-only 4K combinations",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 1200,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 1000,
+      "/bitrateConditions/10/condition": "intra frame",
+      "/bitrateConditions/10/mbps": 300,
+      "/bitrateConditions/11/condition": "intra frame",
+      "/bitrateConditions/11/mbps": 250,
+      "/bitrateConditions/12/condition": "intra frame",
+      "/bitrateConditions/12/mbps": 240,
+      "/bitrateConditions/13/condition": "long gop",
+      "/bitrateConditions/13/mbps": 250,
+      "/bitrateConditions/14/condition": "long gop",
+      "/bitrateConditions/14/mbps": 150,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 900,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 750,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 600,
+      "/bitrateConditions/5/condition": "intra frame",
+      "/bitrateConditions/5/mbps": 500,
+      "/bitrateConditions/6/condition": "intra frame",
+      "/bitrateConditions/6/mbps": 480,
+      "/bitrateConditions/7/condition": "intra frame",
+      "/bitrateConditions/7/mbps": 450,
+      "/bitrateConditions/8/condition": "intra frame",
+      "/bitrateConditions/8/mbps": 375,
+      "/bitrateConditions/9/condition": "intra frame",
+      "/bitrateConditions/9/mbps": 360,
+      "/mediaByFpsMbps/50/1000": "CFexpress",
+      "/mediaByFpsMbps/50/750": "CFexpress",
+      "/mediaByFpsMbps/59.94/1200": "CFexpress",
+      "/mediaByFpsMbps/59.94/900": "CFexpress"
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC YCC422 10-bit, 2048x1080",
+      "/codec": "XF-AVC",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=69",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 69, Available video configuration settings (XF-AVC), 2048 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 150,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 125,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 120,
+      "/bitrateConditions/5/condition": "long gop",
+      "/bitrateConditions/5/mbps": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC YCC422 10-bit, 1920x1080",
+      "/codec": "XF-AVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=69",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 69, Available video configuration settings (XF-AVC), 1920 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 150,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 125,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 120,
+      "/bitrateConditions/5/condition": "long gop",
+      "/bitrateConditions/5/mbps": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC YCC422 10-bit, 1920x1080i",
+      "/codec": "XF-AVC",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=69",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 69, Available video configuration settings (XF-AVC), 1920 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 150,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 125,
+      "/bitrateConditions/2/condition": "long gop",
+      "/bitrateConditions/2/mbps": 50,
+      "/bitrateConditions/3/condition": "long gop",
+      "/bitrateConditions/3/mbps": 25
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC420 8-bit, 3840x2160",
+      "/codec": "XF-AVC S",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 3840 × 2160, 8-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 150,
+      "/bitrateConditions/1/condition": "long gop",
+      "/bitrateConditions/1/mbps": 100
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC420 8-bit, 2048x1080",
+      "/codec": "XF-AVC S",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 2048 × 1080, 8-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 35
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC420 8-bit, 1920x1080",
+      "/codec": "XF-AVC S",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 1920 × 1080, 8-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 35
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC422 10-bit, 3840x2160",
+      "/codec": "XF-HEVC S",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 3840 × 2160, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 225,
+      "/bitrateConditions/1/condition": "long gop",
+      "/bitrateConditions/1/mbps": 135
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC422 10-bit, 2048x1080",
+      "/codec": "XF-HEVC S",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 2048 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC422 10-bit, 1920x1080",
+      "/codec": "XF-HEVC S",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 1920 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC420 10-bit, 3840x2160",
+      "/codec": "XF-HEVC S",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 3840 × 2160, 10-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 150,
+      "/bitrateConditions/1/condition": "long gop",
+      "/bitrateConditions/1/mbps": 100
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC420 10-bit, 2048x1080",
+      "/codec": "XF-HEVC S",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 2048 × 1080, 10-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 35
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-HEVC S YCC420 10-bit, 1920x1080",
+      "/codec": "XF-HEVC S",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=71",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 71, Available video configuration settings (XF-HEVC S), 1920 × 1080, 10-bit 4:2:0, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "long gop",
+      "/bitrateConditions/0/mbps": 35
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC422 10-bit, 3840x2160",
+      "/codec": "XF-AVC S",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 3840 × 2160, 10-bit 4:2:2, bitrate and compression columns and Target recording media, CFexpress-only 4K combinations",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 1200,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 1000,
+      "/bitrateConditions/10/condition": "intra frame",
+      "/bitrateConditions/10/mbps": 300,
+      "/bitrateConditions/11/condition": "intra frame",
+      "/bitrateConditions/11/mbps": 250,
+      "/bitrateConditions/12/condition": "intra frame",
+      "/bitrateConditions/12/mbps": 240,
+      "/bitrateConditions/13/condition": "long gop",
+      "/bitrateConditions/13/mbps": 250,
+      "/bitrateConditions/14/condition": "long gop",
+      "/bitrateConditions/14/mbps": 150,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 900,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 750,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 600,
+      "/bitrateConditions/5/condition": "intra frame",
+      "/bitrateConditions/5/mbps": 500,
+      "/bitrateConditions/6/condition": "intra frame",
+      "/bitrateConditions/6/mbps": 480,
+      "/bitrateConditions/7/condition": "intra frame",
+      "/bitrateConditions/7/mbps": 450,
+      "/bitrateConditions/8/condition": "intra frame",
+      "/bitrateConditions/8/mbps": 375,
+      "/bitrateConditions/9/condition": "intra frame",
+      "/bitrateConditions/9/mbps": 360,
+      "/mediaByFpsMbps/50/1000": "CFexpress",
+      "/mediaByFpsMbps/50/750": "CFexpress",
+      "/mediaByFpsMbps/59.94/1200": "CFexpress",
+      "/mediaByFpsMbps/59.94/900": "CFexpress"
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC422 10-bit, 2048x1080",
+      "/codec": "XF-AVC S",
+      "/width": 2048,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 2048 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 150,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 125,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 120,
+      "/bitrateConditions/5/condition": "long gop",
+      "/bitrateConditions/5/mbps": 50
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "XF-AVC S YCC422 10-bit, 1920x1080",
+      "/codec": "XF-AVC S",
+      "/width": 1920,
+      "/height": 1080
+    },
+    "source": "https://gdlp01.c-wss.com/gds/2/0300049872/07/eosc400-im7-en.pdf#page=70",
+    "locator": "EOS C400 Instruction Manual (firmware 1.0.7.1), p. 70, Available video configuration settings (XF-AVC S), 1920 × 1080, 10-bit 4:2:2, bitrate and compression columns",
+    "basis": "reported",
+    "statement": "The compression-specific numbers are discrete settings for this recording family. The system frequency and frame-rate columns determine availability.",
+    "fields": {
+      "/bitrateConditions/0/condition": "intra frame",
+      "/bitrateConditions/0/mbps": 300,
+      "/bitrateConditions/1/condition": "intra frame",
+      "/bitrateConditions/1/mbps": 250,
+      "/bitrateConditions/2/condition": "intra frame",
+      "/bitrateConditions/2/mbps": 150,
+      "/bitrateConditions/3/condition": "intra frame",
+      "/bitrateConditions/3/mbps": 125,
+      "/bitrateConditions/4/condition": "intra frame",
+      "/bitrateConditions/4/mbps": 120,
+      "/bitrateConditions/5/condition": "long gop",
+      "/bitrateConditions/5/mbps": 50
+    }
+  }
+]

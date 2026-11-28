@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -281,7 +281,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1340
+    }
    },
    {
     "mode": "4:3 ARRIRAW (T-Link)",
@@ -316,7 +318,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1790
+    }
    },
    {
     "mode": "16:9 HD ProRes 422 (Proxy)",
@@ -406,7 +410,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 126
+    }
    },
    {
     "mode": "16:9 HD ProRes 422 HQ",
@@ -438,7 +444,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 188
+    }
    },
    {
     "mode": "16:9 HD ProRes 4444",
@@ -470,7 +478,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 283
+    }
    },
    {
     "mode": "16:9 HD DNxHD 145",
@@ -502,7 +512,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 120
+    }
    },
    {
     "mode": "16:9 HD DNxHD 220x",
@@ -534,7 +546,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 190
+    }
    },
    {
     "mode": "16:9 2K ProRes 422",
@@ -570,7 +584,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 143
+    }
    },
    {
     "mode": "16:9 2K ProRes 422 HQ",
@@ -606,7 +622,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 214
+    }
    },
    {
     "mode": "16:9 2K ProRes 4444",
@@ -642,7 +660,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 322
+    }
    },
    {
     "mode": "16:9 HD DNxHD 444",
@@ -678,7 +698,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 405
+    }
    },
    {
     "mode": "4:3 2K ProRes 422",
@@ -713,7 +735,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 190
+    }
    },
    {
     "mode": "4:3 2K ProRes 422 HQ",
@@ -748,7 +772,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 286
+    }
    },
    {
     "mode": "4:3 2K ProRes 4444",
@@ -783,7 +809,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 429
+    }
    }
   ],
   "url": "https://www.openspecs.video/cameras/arri_alexa_m",

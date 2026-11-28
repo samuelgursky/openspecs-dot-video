@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -489,7 +489,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 410,
+     "25": 410,
+     "50": 810,
+     "59.94": 810,
+     "29.97": 410,
+     "23.976": 410
+    }
    },
    {
     "mode": "Super 35mm - CFast XF-AVC Intra-frame, RGB 4:4:4 12 bit",
@@ -522,7 +529,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 225,
+     "25": 225,
+     "50": 440,
+     "59.94": 440,
+     "29.97": 225,
+     "23.976": 225
+    }
    },
    {
     "mode": "Super 35mm / Super 16mm (cropped) - CFast XF-AVC Long GOP, YCbCr 4:2:2 10 bit",
@@ -740,7 +754,14 @@
      50,
      59.94
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 210,
+     "25": 210,
+     "50": 410,
+     "59.94": 410,
+     "29.97": 210,
+     "23.976": 210
+    }
    },
    {
     "mode": "Super 35mm - CFast Apple ProRes 422 HQ, 2K/Full HD",

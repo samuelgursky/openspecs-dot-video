@@ -178,9 +178,10 @@
         "modes[].mbpsBasisFps",
         "modes[].mbpsListedFrameRatesOnly",
         "modes[].mbpsScalesWithFps",
-        "modes[].bitrateSettingsMbps"
+        "modes[].bitrateSettingsMbps",
+        "modes[].bitrateConditions"
       ],
-      "definition": "Amount of encoded data per second. Rate-specific entries retain their frame rate. A range can span several quality settings.",
+      "definition": "Amount of encoded data per second. A conditional data rate applies to the named quality, codec, frame-rate group, medium, or playback setting in its row. Mode-wide bounds describe the whole mode.",
       "unit": "Mb/s",
       "aliases": [
         "bitrate"
@@ -194,6 +195,14 @@
       ],
       "definition": "Capture ceiling for each documented recording medium in the selected mode.",
       "unit": "fps"
+    },
+    {
+      "id": "recording.required-media",
+      "label": "Required recording medium",
+      "fields": [
+        "modes[].mediaByFpsMbps"
+      ],
+      "definition": "The recording medium a manufacturer requires for a particular frame rate and data rate. Other settings in the same mode can have different media requirements."
     },
     {
       "id": "recording.off-speed",

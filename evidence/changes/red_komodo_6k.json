@@ -1,0 +1,102 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9",
+      "/codec": "REDCODE RAW",
+      "/width": 6144,
+      "/height": 3240,
+      "/compression": "HQ"
+    },
+    "source": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/R3D_Quality.htm",
+    "locator": "KOMODO Operation Guide v1.7, R3D Quality Data Rates table, 6K 17:9 row, 24P HQ column",
+    "basis": "reported",
+    "statement": "RED gives 239 MB/s at 24p for 6K 17:9 HQ. Eight bits per byte converts this to 1912 Mbps.",
+    "fields": {
+      "/mbpsByFps/24": 1912
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9",
+      "/codec": "REDCODE RAW",
+      "/width": 6144,
+      "/height": 3240,
+      "/compression": "MQ"
+    },
+    "source": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/R3D_Quality.htm",
+    "locator": "KOMODO Operation Guide v1.7, R3D Quality Data Rates table, 6K 17:9 row, 24P MQ column",
+    "basis": "reported",
+    "statement": "RED gives 168 MB/s at 24p for 6K 17:9 MQ. Eight bits per byte converts this to 1344 Mbps.",
+    "fields": {
+      "/mbpsByFps/24": 1344
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9",
+      "/codec": "REDCODE RAW",
+      "/width": 6144,
+      "/height": 3240,
+      "/compression": "LQ"
+    },
+    "source": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/R3D_Quality.htm",
+    "locator": "KOMODO Operation Guide v1.7, R3D Quality Data Rates table, 6K 17:9 row, 24P LQ column",
+    "basis": "reported",
+    "statement": "RED gives 105 MB/s at 24p for 6K 17:9 LQ. Eight bits per byte converts this to 840 Mbps.",
+    "fields": {
+      "/mbpsByFps/24": 840
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9",
+      "/codec": "REDCODE RAW",
+      "/width": 6144,
+      "/height": 3240,
+      "/compression": "ELQ"
+    },
+    "source": "https://docs.red.com/955-0196/955-0196_V1.7%20Rev-B%20RED%20PS%2C%20KOMODO%20Operation%20Guide%20HTML/Content/4_Menus/02_ProjSet/R3D_Quality.htm",
+    "locator": "KOMODO Operation Guide v1.7, R3D Quality Data Rates table, 6K 17:9 row, 24P ELQ column",
+    "basis": "reported",
+    "statement": "RED gives 65 MB/s at 24p for 6K 17:9 ELQ. Eight bits per byte converts this to 520 Mbps.",
+    "fields": {
+      "/mbpsByFps/24": 520
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://docs.reddigitalcinema.com/955-0196/955-0196_V2.1%20Rev-A%20RED%20PS,%20KOMODO%20Operation%20Guide%20HTML_Barlow/Content/4_Menus/02_ProjSet/Proj_Format.htm",
+    "locator": "KOMODO Operation Guide v2.1, Project Format, Apple ProRes Description table, ProRes 422 HQ row, Data Rate column",
+    "basis": "reported",
+    "statement": "RED publishes 754 Mbps for ProRes 422 HQ at 4K 17:9 and 24 fps.",
+    "fields": {
+      "/mbpsByFps/24": 754
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9",
+      "/codec": "Apple ProRes 422",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://docs.reddigitalcinema.com/955-0196/955-0196_V2.1%20Rev-A%20RED%20PS,%20KOMODO%20Operation%20Guide%20HTML_Barlow/Content/4_Menus/02_ProjSet/Proj_Format.htm",
+    "locator": "KOMODO Operation Guide v2.1, Project Format, Apple ProRes Description table, ProRes 422 row, Data Rate column",
+    "basis": "reported",
+    "statement": "RED publishes 503 Mbps for ProRes 422 at 4K 17:9 and 24 fps.",
+    "fields": {
+      "/mbpsByFps/24": 503
+    }
+  }
+]

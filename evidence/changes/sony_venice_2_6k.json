@@ -1,0 +1,1337 @@
+[
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · X-OCN XT · 6048 × 4032",
+      "/codec": "X-OCN XT",
+      "/width": 6048,
+      "/height": 4032
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 6577
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "VENICE 2 6K 4K 4:3 Surround View internal X-OCN",
+      "/codec": "X-OCN XT / ST / LT",
+      "/width": 4096,
+      "/height": 3024
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 SV column, X-OCN XT, X-OCN ST, X-OCN LT, 23.98/24.0p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "X-OCN XT",
+      "/bitrateConditions/0/codec": "X-OCN XT",
+      "/bitrateConditions/0/frameRate": 23.976,
+      "/bitrateConditions/0/mbps": 1342,
+      "/bitrateConditions/1/condition": "X-OCN ST",
+      "/bitrateConditions/1/codec": "X-OCN ST",
+      "/bitrateConditions/1/frameRate": 23.976,
+      "/bitrateConditions/1/mbps": 919,
+      "/bitrateConditions/2/condition": "X-OCN LT",
+      "/bitrateConditions/2/codec": "X-OCN LT",
+      "/bitrateConditions/2/frameRate": 23.976,
+      "/bitrateConditions/2/mbps": 541
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "VENICE 2 6K 4K 17:9 Surround View internal X-OCN",
+      "/codec": "X-OCN XT / ST / LT",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 SV column, X-OCN XT, X-OCN ST, X-OCN LT, 23.98/24.0p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "X-OCN XT",
+      "/bitrateConditions/0/codec": "X-OCN XT",
+      "/bitrateConditions/0/frameRate": 23.976,
+      "/bitrateConditions/0/mbps": 965,
+      "/bitrateConditions/1/condition": "X-OCN ST",
+      "/bitrateConditions/1/codec": "X-OCN ST",
+      "/bitrateConditions/1/frameRate": 23.976,
+      "/bitrateConditions/1/mbps": 661,
+      "/bitrateConditions/2/condition": "X-OCN LT",
+      "/bitrateConditions/2/codec": "X-OCN LT",
+      "/bitrateConditions/2/frameRate": 23.976,
+      "/bitrateConditions/2/mbps": 389
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "VENICE 2 6K 3.8K 16:9 Surround View internal X-OCN",
+      "/codec": "X-OCN XT / ST / LT",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 SV column, X-OCN XT, X-OCN ST, X-OCN LT, 23.98/24.0p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "X-OCN XT",
+      "/bitrateConditions/0/codec": "X-OCN XT",
+      "/bitrateConditions/0/frameRate": 23.976,
+      "/bitrateConditions/0/mbps": 965,
+      "/bitrateConditions/1/condition": "X-OCN ST",
+      "/bitrateConditions/1/codec": "X-OCN ST",
+      "/bitrateConditions/1/frameRate": 23.976,
+      "/bitrateConditions/1/mbps": 661,
+      "/bitrateConditions/2/condition": "X-OCN LT",
+      "/bitrateConditions/2/codec": "X-OCN LT",
+      "/bitrateConditions/2/frameRate": 23.976,
+      "/bitrateConditions/2/mbps": 389
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · X-OCN ST · 6048 × 4032",
+      "/codec": "X-OCN ST",
+      "/width": 6048,
+      "/height": 4032
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4500
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · X-OCN LT · 6048 × 4032",
+      "/codec": "X-OCN LT",
+      "/width": 6048,
+      "/height": 4032
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2651
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 2.39:1 · X-OCN XT · 6048 × 2536",
+      "/codec": "X-OCN XT",
+      "/width": 6048,
+      "/height": 2536
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 2.39:1 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4163
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 2.39:1 · X-OCN ST · 6048 × 2536",
+      "/codec": "X-OCN ST",
+      "/width": 6048,
+      "/height": 2536
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 2.39:1 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2850
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 2.39:1 · X-OCN LT · 6048 × 2536",
+      "/codec": "X-OCN LT",
+      "/width": 6048,
+      "/height": 2536
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 2.39:1 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1678
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9 · X-OCN XT · 6054 × 3192",
+      "/codec": "X-OCN XT",
+      "/width": 6054,
+      "/height": 3192
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 17:9 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 5227
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9 · X-OCN ST · 6054 × 3192",
+      "/codec": "X-OCN ST",
+      "/width": 6054,
+      "/height": 3192
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 17:9 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3577
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9 · X-OCN LT · 6054 × 3192",
+      "/codec": "X-OCN LT",
+      "/width": 6054,
+      "/height": 3192
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 17:9 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2108
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 1.85:1 · X-OCN XT · 6054 × 3272",
+      "/codec": "X-OCN XT",
+      "/width": 6054,
+      "/height": 3272
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 1.85:1 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 5357
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 1.85:1 · X-OCN ST · 6054 × 3272",
+      "/codec": "X-OCN ST",
+      "/width": 6054,
+      "/height": 3272
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 1.85:1 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3667
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 1.85:1 · X-OCN LT · 6054 × 3272",
+      "/codec": "X-OCN LT",
+      "/width": 6054,
+      "/height": 3272
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 1.85:1 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2160
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "5.7K 16:9 · X-OCN XT · 5674 × 3192",
+      "/codec": "X-OCN XT",
+      "/width": 5674,
+      "/height": 3192
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 5.7K 16:9 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 5227
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "5.7K 16:9 · X-OCN ST · 5674 × 3192",
+      "/codec": "X-OCN ST",
+      "/width": 5674,
+      "/height": 3192
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 5.7K 16:9 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3577
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "5.7K 16:9 · X-OCN LT · 5674 × 3192",
+      "/codec": "X-OCN LT",
+      "/width": 5674,
+      "/height": 3192
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 5.7K 16:9 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2108
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · X-OCN XT · 4096 × 3024",
+      "/codec": "X-OCN XT",
+      "/width": 4096,
+      "/height": 3024
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3355
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · X-OCN ST · 4096 × 3024",
+      "/codec": "X-OCN ST",
+      "/width": 4096,
+      "/height": 3024
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2296
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · X-OCN LT · 4096 × 3024",
+      "/codec": "X-OCN LT",
+      "/width": 4096,
+      "/height": 3024
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1353
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · X-OCN XT · 4096 × 3432",
+      "/codec": "X-OCN XT",
+      "/width": 4096,
+      "/height": 3432
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3813
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · X-OCN ST · 4096 × 3432",
+      "/codec": "X-OCN ST",
+      "/width": 4096,
+      "/height": 3432
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2610
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · X-OCN LT · 4096 × 3432",
+      "/codec": "X-OCN LT",
+      "/width": 4096,
+      "/height": 3432
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1537
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9 · X-OCN XT · 4096 × 2160",
+      "/codec": "X-OCN XT",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2413
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9 · X-OCN ST · 4096 × 2160",
+      "/codec": "X-OCN ST",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1652
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9 · X-OCN LT · 4096 × 2160",
+      "/codec": "X-OCN LT",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 973
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2.39:1 · X-OCN XT · 4096 × 1716",
+      "/codec": "X-OCN XT",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 2.39:1 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1924
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2.39:1 · X-OCN ST · 4096 × 1716",
+      "/codec": "X-OCN ST",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 2.39:1 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1317
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2.39:1 · X-OCN LT · 4096 × 1716",
+      "/codec": "X-OCN LT",
+      "/width": 4096,
+      "/height": 1716
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 2.39:1 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 776
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.8K 16:9 · X-OCN XT · 3840 × 2160",
+      "/codec": "X-OCN XT",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 column, X-OCN XT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2413
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.8K 16:9 · X-OCN ST · 3840 × 2160",
+      "/codec": "X-OCN ST",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 column, X-OCN ST, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1652
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.8K 16:9 · X-OCN LT · 3840 × 2160",
+      "/codec": "X-OCN LT",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 column, X-OCN LT, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 973
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · Apple ProRes 4444 XQ · 3840 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4479
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · Apple ProRes 4444 · 3840 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2986
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 3:2 · Apple ProRes 422 HQ · 3840 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 3:2 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1991
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 2.39:1 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 2.39:1 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 2.39:1 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 2.39:1 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 2.39:1 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 2.39:1 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 17:9 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 17:9 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "6K 17:9 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 6K 17:9 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "5.7K 16:9 · Apple ProRes 4444 XQ · 3840 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 5.7K 16:9 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4479
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "5.7K 16:9 · Apple ProRes 4444 · 3840 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 5.7K 16:9 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2986
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "5.7K 16:9 · Apple ProRes 422 HQ · 3840 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 5.7K 16:9 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1991
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · Apple ProRes 4444 XQ · 3840 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4479
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · Apple ProRes 4444 · 3840 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2986
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 4:3 · Apple ProRes 422 HQ · 3840 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 4:3 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1991
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · Apple ProRes 4444 XQ · 3840 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4479
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · Apple ProRes 4444 · 3840 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2986
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 6:5 · Apple ProRes 422 HQ · 3840 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 6:5 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1991
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 17:9 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 17:9 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2.39:1 · Apple ProRes 4444 XQ · 4096 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 2.39:1 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4778
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2.39:1 · Apple ProRes 4444 · 4096 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 2.39:1 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 3185
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "4K 2.39:1 · Apple ProRes 422 HQ · 4096 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 4096,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 4K 2.39:1 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2124
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.8K 16:9 · Apple ProRes 4444 XQ · 3840 × 2160",
+      "/codec": "Apple ProRes 4444 XQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 column, ProRes 4444 XQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 4479
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.8K 16:9 · Apple ProRes 4444 · 3840 × 2160",
+      "/codec": "Apple ProRes 4444",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 column, ProRes 4444, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 2986
+    }
+  },
+  {
+    "group": "modes",
+    "mode": {
+      "/mode": "3.8K 16:9 · Apple ProRes 422 HQ · 3840 × 2160",
+      "/codec": "Apple ProRes 422 HQ",
+      "/width": 3840,
+      "/height": 2160
+    },
+    "source": "https://pro.sony/s3/2021/11/15105214/MK20467V5_h.pdf#page=13",
+    "locator": "VENICE 2 brochure MK20467V5, printed p. 12 (PDF p. 13), 6K sensor, 3.8K 16:9 column, ProRes 422 HQ, 60p recording-format table",
+    "basis": "reported",
+    "statement": "Sony lists recording data rates in Mbps per imager window and codec profile at its designated reference rates. A dash denotes an unavailable combination.",
+    "fields": {
+      "/bitrateConditions/0/condition": "Published 60p reference",
+      "/bitrateConditions/0/frameGroup": "60p",
+      "/bitrateConditions/0/frameRole": "reference",
+      "/bitrateConditions/0/mbps": 1991
+    }
+  }
+]

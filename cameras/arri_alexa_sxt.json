@@ -1,9 +1,9 @@
 {
  "name": "OpenSpecs.Video camera dataset",
  "format": 1,
- "release": "2026-11-28-ed29c1b2",
+ "release": "2026-11-28-f8b5be4c",
  "exportedAt": "2026-11-28",
- "sourceCommit": "ed29c1b2",
+ "sourceCommit": "f8b5be4c",
  "license": "CC-BY-4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "Camera data: OpenSpecs.Video (https://www.openspecs.video), CC BY 4.0",
@@ -228,7 +228,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 132
+    }
    },
    {
     "mode": "16:9 ProRes HD",
@@ -263,7 +265,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 198
+    }
    },
    {
     "mode": "16:9 ProRes HD",
@@ -298,7 +302,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 297
+    }
    },
    {
     "mode": "16:9 ProRes HD",
@@ -333,7 +339,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 446
+    }
    },
    {
     "mode": "16:9 ProRes 2K",
@@ -368,7 +376,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 151
+    }
    },
    {
     "mode": "16:9 ProRes 2K",
@@ -403,7 +413,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 226
+    }
    },
    {
     "mode": "16:9 ProRes 2K",
@@ -438,7 +450,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 340
+    }
    },
    {
     "mode": "16:9 ProRes 2K",
@@ -473,7 +487,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 510
+    }
    },
    {
     "mode": "16:9 ProRes 3.2K",
@@ -508,7 +524,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 369
+    }
    },
    {
     "mode": "16:9 ProRes 3.2K",
@@ -543,7 +561,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 553
+    }
    },
    {
     "mode": "16:9 ProRes 3.2K",
@@ -578,7 +598,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 830
+    }
    },
    {
     "mode": "16:9 ProRes 3.2K",
@@ -613,7 +635,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1244
+    }
    },
    {
     "mode": "16:9 ProRes 4K UHD",
@@ -648,7 +672,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 531
+    }
    },
    {
     "mode": "16:9 ProRes 4K UHD",
@@ -683,7 +709,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 797
+    }
    },
    {
     "mode": "16:9 ProRes 4K UHD",
@@ -718,7 +746,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1195
+    }
    },
    {
     "mode": "16:9 ProRes 4K UHD",
@@ -753,7 +783,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1791
+    }
    },
    {
     "mode": "6:5 ProRes 2K Anamorphic",
@@ -788,7 +820,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 112
+    }
    },
    {
     "mode": "6:5 ProRes 2K Anamorphic",
@@ -823,7 +857,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 169
+    }
    },
    {
     "mode": "6:5 ProRes 2K Anamorphic",
@@ -858,7 +894,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 253
+    }
    },
    {
     "mode": "6:5 ProRes 2K Anamorphic",
@@ -893,7 +931,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 380
+    }
    },
    {
     "mode": "6:5 ProRes 4K Cine Anamorphic",
@@ -928,7 +968,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 450
+    }
    },
    {
     "mode": "6:5 ProRes 4K Cine Anamorphic",
@@ -963,7 +1005,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 675
+    }
    },
    {
     "mode": "6:5 ProRes 4K Cine Anamorphic",
@@ -998,7 +1042,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1012
+    }
    },
    {
     "mode": "6:5 ProRes 4K Cine Anamorphic",
@@ -1033,7 +1079,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1519
+    }
    },
    {
     "mode": "4:3 ProRes 2.8K",
@@ -1068,7 +1116,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 398
+    }
    },
    {
     "mode": "4:3 ProRes 2.8K",
@@ -1103,7 +1153,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 597
+    }
    },
    {
     "mode": "4:3 ProRes 2.8K",
@@ -1138,7 +1190,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 896
+    }
    },
    {
     "mode": "4:3 ProRes 2.8K",
@@ -1173,7 +1227,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1344
+    }
    },
    {
     "mode": "Open Gate ProRes 3.4K",
@@ -1208,7 +1264,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 481
+    }
    },
    {
     "mode": "Open Gate ProRes 3.4K",
@@ -1243,7 +1301,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 720
+    }
    },
    {
     "mode": "Open Gate ProRes 3.4K",
@@ -1278,7 +1338,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1081
+    }
    },
    {
     "mode": "Open Gate ProRes 3.4K",
@@ -1313,7 +1375,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1621
+    }
    },
    {
     "mode": "Open Gate ProRes 4K Cine",
@@ -1348,7 +1412,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 691
+    }
    },
    {
     "mode": "Open Gate ProRes 4K Cine",
@@ -1383,7 +1449,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1037
+    }
    },
    {
     "mode": "Open Gate ProRes 4K Cine",
@@ -1418,7 +1486,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1555
+    }
    },
    {
     "mode": "Open Gate ProRes 4K Cine",
@@ -1453,7 +1523,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 2333
+    }
    },
    {
     "mode": "16:9 ARRIRAW 2.8K",
@@ -1488,7 +1560,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1386
+    }
    },
    {
     "mode": "16:9 ARRIRAW 3.2K",
@@ -1523,7 +1597,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1668
+    }
    },
    {
     "mode": "6:5 ARRIRAW 2.6K",
@@ -1558,7 +1634,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1655
+    }
    },
    {
     "mode": "4:3 ARRIRAW 2.8K",
@@ -1593,7 +1671,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 1834
+    }
    },
    {
     "mode": "Open Gate ARRIRAW 3.4K",
@@ -1628,7 +1708,9 @@
      29.97,
      30
     ],
-    "mbpsByFps": null
+    "mbpsByFps": {
+     "24": 2214
+    }
    }
   ],
   "url": "https://www.openspecs.video/cameras/arri_alexa_sxt",
